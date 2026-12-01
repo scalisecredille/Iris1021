@@ -1,0 +1,2089 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": ".analysis-tools/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3920
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,000",
+				"to": "00:00:28,840"
+			},
+			"offsets": {
+				"from": 28000,
+				"to": 28840
+			},
+			"text": " - Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,840",
+				"to": "00:00:46,840"
+			},
+			"offsets": {
+				"from": 28840,
+				"to": 46840
+			},
+			"text": " There's also other way how you can implement some rules to reposition the same column elements in different structure."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,840",
+				"to": "00:00:55,840"
+			},
+			"offsets": {
+				"from": 46840,
+				"to": 55840
+			},
+			"text": " Right. So in HTML, it's going to be remain the same. But if you apply the special CSS rules, you will be able to modify the flow."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,840",
+				"to": "00:01:08,840"
+			},
+			"offsets": {
+				"from": 55840,
+				"to": 68840
+			},
+			"text": " So in this case, you see here, so the flow, the boxes in the flow, they see each other. Right. So the next attack sees another one and it's pushes down to like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,840",
+				"to": "00:01:29,840"
+			},
+			"offsets": {
+				"from": 68840,
+				"to": 89840
+			},
+			"text": " So to visually represent this, I'm actually going to do it here. Over here. Let's try out."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,840",
+				"to": "00:01:48,840"
+			},
+			"offsets": {
+				"from": 89840,
+				"to": 108840
+			},
+			"text": " So we have the desktop over here. Right. Imagine this is our website. Then inside of that, I'm going to position several elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,840",
+				"to": "00:01:55,840"
+			},
+			"offsets": {
+				"from": 108840,
+				"to": 115840
+			},
+			"text": " I'm going to position several elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,840",
+				"to": "00:02:12,840"
+			},
+			"offsets": {
+				"from": 115840,
+				"to": 132840
+			},
+			"text": " This is the main container. This is going to be our body. I'll technically hand still like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,840",
+				"to": "00:02:22,840"
+			},
+			"offsets": {
+				"from": 132840,
+				"to": 142840
+			},
+			"text": " So the color."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,840",
+				"to": "00:02:26,840"
+			},
+			"offsets": {
+				"from": 142840,
+				"to": 146840
+			},
+			"text": " This one is one."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,840",
+				"to": "00:02:33,840"
+			},
+			"offsets": {
+				"from": 146840,
+				"to": 153840
+			},
+			"text": " Let's keep them also strokes."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,840",
+				"to": "00:02:41,840"
+			},
+			"offsets": {
+				"from": 153840,
+				"to": 161840
+			},
+			"text": " So here we have the footer, we have the main and we have a header."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,840",
+				"to": "00:02:50,840"
+			},
+			"offsets": {
+				"from": 161840,
+				"to": 170840
+			},
+			"text": " And now I add the typical flow column."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,840",
+				"to": "00:02:58,840"
+			},
+			"offsets": {
+				"from": 170840,
+				"to": 178840
+			},
+			"text": " Over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,840",
+				"to": "00:03:05,840"
+			},
+			"offsets": {
+				"from": 178840,
+				"to": 185840
+			},
+			"text": " So now I'm going to do this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,840",
+				"to": "00:03:10,840"
+			},
+			"offsets": {
+				"from": 185840,
+				"to": 190840
+			},
+			"text": " I'm going to add the outer layout here."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,840",
+				"to": "00:03:20,840"
+			},
+			"offsets": {
+				"from": 190840,
+				"to": 200840
+			},
+			"text": " Until I should."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,840",
+				"to": "00:03:25,840"
+			},
+			"offsets": {
+				"from": 200840,
+				"to": 205840
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,840",
+				"to": "00:03:39,840"
+			},
+			"offsets": {
+				"from": 205840,
+				"to": 219840
+			},
+			"text": " So now."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,840",
+				"to": "00:03:44,840"
+			},
+			"offsets": {
+				"from": 219840,
+				"to": 224840
+			},
+			"text": " So we have several ways of creating the same thing."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,840",
+				"to": "00:03:46,840"
+			},
+			"offsets": {
+				"from": 224840,
+				"to": 226840
+			},
+			"text": " Right. So in Figma."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,840",
+				"to": "00:04:14,840"
+			},
+			"offsets": {
+				"from": 226840,
+				"to": 254840
+			},
+			"text": " There's a special rule that called out to lay out. So technically it's a flex box. Right. So in this case, as soon as we start minimizing it."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,840",
+				"to": "00:04:31,840"
+			},
+			"offsets": {
+				"from": 254840,
+				"to": 271840
+			},
+			"text": " So this is the first stage, we have like the flow. So we have our header, we have our main, and we have our footer. And inside of that you have deep, deep, deep."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,840",
+				"to": "00:04:33,840"
+			},
+			"offsets": {
+				"from": 271840,
+				"to": 273840
+			},
+			"text": " Right."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:33,840",
+				"to": "00:04:41,840"
+			},
+			"offsets": {
+				"from": 273840,
+				"to": 281840
+			},
+			"text": " So then, basically what you do, you apply certain CSS in order to start to change the flow."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,840",
+				"to": "00:04:47,840"
+			},
+			"offsets": {
+				"from": 281840,
+				"to": 287840
+			},
+			"text": " In this case, I change the direction of it like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,840",
+				"to": "00:04:53,840"
+			},
+			"offsets": {
+				"from": 287840,
+				"to": 293840
+			},
+			"text": " See, so in this case you create the columns, or even better."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,840",
+				"to": "00:05:04,840"
+			},
+			"offsets": {
+				"from": 293840,
+				"to": 304840
+			},
+			"text": " If you introduce a special like with the certain with the minimum width."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,840",
+				"to": "00:05:32,840"
+			},
+			"offsets": {
+				"from": 304840,
+				"to": 332840
+			},
+			"text": " Say, 400."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,840",
+				"to": "00:05:39,840"
+			},
+			"offsets": {
+				"from": 332840,
+				"to": 339840
+			},
+			"text": " So now."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,840",
+				"to": "00:05:43,840"
+			},
+			"offsets": {
+				"from": 339840,
+				"to": 343840
+			},
+			"text": " I basically."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,840",
+				"to": "00:05:50,840"
+			},
+			"offsets": {
+				"from": 343840,
+				"to": 350840
+			},
+			"text": " If I start shrinking the certain things, it takes more space."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:50,840",
+				"to": "00:06:03,840"
+			},
+			"offsets": {
+				"from": 350840,
+				"to": 363840
+			},
+			"text": " It takes."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,840",
+				"to": "00:06:22,840"
+			},
+			"offsets": {
+				"from": 363840,
+				"to": 382840
+			},
+			"text": " It takes more space."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,840",
+				"to": "00:06:44,840"
+			},
+			"offsets": {
+				"from": 382840,
+				"to": 404840
+			},
+			"text": " So the most important thing is even though if you adapt your layout to mobile, to the tablet, and to the desktop."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,840",
+				"to": "00:07:02,840"
+			},
+			"offsets": {
+				"from": 404840,
+				"to": 422840
+			},
+			"text": " It only changes what changes is CSS, but HTML structure remains the same because as you remember HTML is only responsible for the structure and for the content."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,840",
+				"to": "00:07:30,840"
+			},
+			"offsets": {
+				"from": 422840,
+				"to": 450840
+			},
+			"text": " So it's possible for the structure and for the content."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,840",
+				"to": "00:07:55,840"
+			},
+			"offsets": {
+				"from": 450840,
+				"to": 475840
+			},
+			"text": " So it's basically the rule is the same HTML code, but different layout."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,840",
+				"to": "00:08:19,840"
+			},
+			"offsets": {
+				"from": 475840,
+				"to": 499840
+			},
+			"text": " So in order to modify the way how they're like elements, the blocks in the flow change, right, there's a special CSS property called display."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:19,840",
+				"to": "00:08:30,840"
+			},
+			"offsets": {
+				"from": 499840,
+				"to": 510840
+			},
+			"text": " There are such things as like default one to have display block display in line block display none when we hide everything display flex."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:30,840",
+				"to": "00:08:46,840"
+			},
+			"offsets": {
+				"from": 510840,
+				"to": 526840
+			},
+			"text": " This is like the flex box and display grid."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:46,840",
+				"to": "00:08:49,840"
+			},
+			"offsets": {
+				"from": 526840,
+				"to": 529840
+			},
+			"text": " All right."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,840",
+				"to": "00:08:56,840"
+			},
+			"offsets": {
+				"from": 529840,
+				"to": 536840
+			},
+			"text": " So the one that we're going to work on it today is going to be our display flaps."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,840",
+				"to": "00:09:19,840"
+			},
+			"offsets": {
+				"from": 536840,
+				"to": 559840
+			},
+			"text": " This one, oh, no, sorry, let's box."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:19,840",
+				"to": "00:09:48,840"
+			},
+			"offsets": {
+				"from": 559840,
+				"to": 588840
+			},
+			"text": " Let's, let's, let's, let's, let's, let's second piece."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:48,840",
+				"to": "00:10:10,840"
+			},
+			"offsets": {
+				"from": 588840,
+				"to": 610840
+			},
+			"text": " So the flex box, like the default, as I told you the default rule when you create your HTML file and you start adding HTML elements by default display is going to be a block or in line depends on the element."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:10,840",
+				"to": "00:10:23,840"
+			},
+			"offsets": {
+				"from": 610840,
+				"to": 623840
+			},
+			"text": " So as you remember, like display blocks how you identify which is the block or in line element, like for example, each one, as you remember, is take entire way for the screen."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:23,840",
+				"to": "00:10:41,840"
+			},
+			"offsets": {
+				"from": 623840,
+				"to": 641840
+			},
+			"text": " It means that by default it is display block, but there are such elements like for example links and buttons, you see, they don't take the entire way of the container of the viewport, but instead it just takes it like enough space for the content in order to preserve the content inside."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:41,840",
+				"to": "00:10:49,840"
+			},
+			"offsets": {
+				"from": 641840,
+				"to": 649840
+			},
+			"text": " And so this one is by default display in line."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:49,840",
+				"to": "00:11:07,840"
+			},
+			"offsets": {
+				"from": 649840,
+				"to": 667840
+			},
+			"text": " Let me repeat again display block is the elements that take entire way for the viewport display in line is the elements that take only the way that it needs it for its content."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:07,840",
+				"to": "00:11:26,840"
+			},
+			"offsets": {
+				"from": 667840,
+				"to": 686840
+			},
+			"text": " So here display block, you can read it here is takes the entire way for the screen display in line takes only this way like the space needed for the, for the content inside."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:26,840",
+				"to": "00:11:27,840"
+			},
+			"offsets": {
+				"from": 686840,
+				"to": 687840
+			},
+			"text": " Right."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:27,840",
+				"to": "00:11:36,840"
+			},
+			"offsets": {
+				"from": 687840,
+				"to": 696840
+			},
+			"text": " So for example, each one is display block is takes entire with you see is takes entire with."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:36,840",
+				"to": "00:11:52,840"
+			},
+			"offsets": {
+				"from": 696840,
+				"to": 712840
+			},
+			"text": " You see, it's takes entirely from left to right in line is only for the content inside. So it doesn't take the entire thing because the entire thing here is li as you can see."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:52,840",
+				"to": "00:12:16,840"
+			},
+			"offsets": {
+				"from": 712840,
+				"to": 736840
+			},
+			"text": " But if you open and select the link, it's only text in line."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:16,840",
+				"to": "00:12:29,840"
+			},
+			"offsets": {
+				"from": 736840,
+				"to": 749840
+			},
+			"text": " But as soon as you add the modification display and change it to the flex right all elements would change its position."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:29,840",
+				"to": "00:12:42,840"
+			},
+			"offsets": {
+				"from": 749840,
+				"to": 762840
+			},
+			"text": " So for example, before you had this, for example, for the block elements, you see they are on top of each other. As soon as you apply display flex on its parent and the parents going to be section that contains inside."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:42,840",
+				"to": "00:12:49,840"
+			},
+			"offsets": {
+				"from": 762840,
+				"to": 769840
+			},
+			"text": " You see here, you have the section inside you have three articles."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:49,840",
+				"to": "00:13:07,840"
+			},
+			"offsets": {
+				"from": 769840,
+				"to": 787840
+			},
+			"text": " See, and when you apply display flex on the section, all the elements become flexed elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:07,840",
+				"to": "00:13:16,840"
+			},
+			"offsets": {
+				"from": 787840,
+				"to": 796840
+			},
+			"text": " In the same way, if I come here, you see my elements over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:16,840",
+				"to": "00:13:18,840"
+			},
+			"offsets": {
+				"from": 796840,
+				"to": 798840
+			},
+			"text": " These ones."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:18,840",
+				"to": "00:13:19,840"
+			},
+			"offsets": {
+				"from": 798840,
+				"to": 799840
+			},
+			"text": " Right."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:19,840",
+				"to": "00:13:33,840"
+			},
+			"offsets": {
+				"from": 799840,
+				"to": 813840
+			},
+			"text": " You look at that you have li li li and li."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:33,840",
+				"to": "00:13:44,840"
+			},
+			"offsets": {
+				"from": 813840,
+				"to": 824840
+			},
+			"text": " If I apply for the parent element, which is an order list, and I type display flex, you see, they become in one line."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:44,840",
+				"to": "00:13:51,840"
+			},
+			"offsets": {
+				"from": 824840,
+				"to": 831840
+			},
+			"text": " Okay, because I apply display flex there."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:51,840",
+				"to": "00:14:02,840"
+			},
+			"offsets": {
+				"from": 831840,
+				"to": 842840
+			},
+			"text": " Without display, they're going to be on top of each other with the display, the default, they're going to change the axis to the left to right."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:02,840",
+				"to": "00:14:31,840"
+			},
+			"offsets": {
+				"from": 842840,
+				"to": 871840
+			},
+			"text": " Okay, so you basically, if you want to position change the elements of the flow, you apply display flex on the parent."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:31,840",
+				"to": "00:14:35,840"
+			},
+			"offsets": {
+				"from": 871840,
+				"to": 875840
+			},
+			"text": " So for example, you see here, we have the bottles."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:35,840",
+				"to": "00:14:39,840"
+			},
+			"offsets": {
+				"from": 875840,
+				"to": 879840
+			},
+			"text": " We have our links and we have the logo."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:39,840",
+				"to": "00:14:44,840"
+			},
+			"offsets": {
+				"from": 879840,
+				"to": 884840
+			},
+			"text": " So you look at here how we actually position everything. So we have navigation."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:44,840",
+				"to": "00:14:47,840"
+			},
+			"offsets": {
+				"from": 884840,
+				"to": 887840
+			},
+			"text": " We have you L with the buttons."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:47,840",
+				"to": "00:14:55,840"
+			},
+			"offsets": {
+				"from": 887840,
+				"to": 895840
+			},
+			"text": " Inside you have the two lives, which are buttons, and inside the navigation have a logo and the style."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:55,840",
+				"to": "00:15:02,840"
+			},
+			"offsets": {
+				"from": 895840,
+				"to": 902840
+			},
+			"text": " So you have the flex. So if I apply the flex here, we position these elements like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:02,840",
+				"to": "00:15:11,840"
+			},
+			"offsets": {
+				"from": 902840,
+				"to": 911840
+			},
+			"text": " Right. So now, if I apply the next one to the nav, because navigation contains both the logo and your L. So here, I do the same thing."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:11,840",
+				"to": "00:15:26,840"
+			},
+			"offsets": {
+				"from": 911840,
+				"to": 926840
+			},
+			"text": " Let's. So now they are next to each other."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:26,840",
+				"to": "00:15:52,840"
+			},
+			"offsets": {
+				"from": 926840,
+				"to": 952840
+			},
+			"text": " Okay, then I proceed, for example, the header contains both navigation and the buttons. I can apply the same element display."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:52,840",
+				"to": "00:16:02,840"
+			},
+			"offsets": {
+				"from": 952840,
+				"to": 962840
+			},
+			"text": " I can display flex and they become like next to each other."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:02,840",
+				"to": "00:16:10,840"
+			},
+			"offsets": {
+				"from": 962840,
+				"to": 970840
+			},
+			"text": " Then inside of the buttons because I have a UL, or is it the buttons over here, they contain two buttons."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:10,840",
+				"to": "00:16:20,840"
+			},
+			"offsets": {
+				"from": 970840,
+				"to": 980840
+			},
+			"text": " I also apply display flex, so like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:20,840",
+				"to": "00:16:23,840"
+			},
+			"offsets": {
+				"from": 980840,
+				"to": 983840
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:23,840",
+				"to": "00:16:29,840"
+			},
+			"offsets": {
+				"from": 983840,
+				"to": 989840
+			},
+			"text": " So then I start to boy beautify in them. As you can see right now."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:29,840",
+				"to": "00:16:39,840"
+			},
+			"offsets": {
+				"from": 989840,
+				"to": 999840
+			},
+			"text": " They're like ugly a bit. So we need to position them in correct way. So for example, we need move these ones to the right side."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:39,840",
+				"to": "00:16:49,840"
+			},
+			"offsets": {
+				"from": 999840,
+				"to": 1009840
+			},
+			"text": " Then we have a logo on the left side, and we have the rest of the elements in the middle. Right. So, and then we need to understand how we can manipulate this thing."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:49,840",
+				"to": "00:16:59,840"
+			},
+			"offsets": {
+				"from": 1009840,
+				"to": 1019840
+			},
+			"text": " There's one thing besides giving the display flex, you see, you can update the direction."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:59,840",
+				"to": "00:17:16,840"
+			},
+			"offsets": {
+				"from": 1019840,
+				"to": 1036840
+			},
+			"text": " By default, the flex direction is a row and justify content is start. So by default, as you can see here, all my elements, the buttons, the links, the logo are positioned on the left side of the screen."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:16,840",
+				"to": "00:17:28,840"
+			},
+			"offsets": {
+				"from": 1036840,
+				"to": 1048840
+			},
+			"text": " See, in the same way, if here on this diagram, all the elements are going to position on the left side by default."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:28,840",
+				"to": "00:17:47,840"
+			},
+			"offsets": {
+				"from": 1048840,
+				"to": 1067840
+			},
+			"text": " We can see the problem here. Because we can see that the elements are going to be placed on the left side of the screen."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:47,840",
+				"to": "00:18:16,840"
+			},
+			"offsets": {
+				"from": 1067840,
+				"to": 1096840
+			},
+			"text": " Okay, so you see here, there's one thing that changes you see display flex over here in our inspector."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:16,840",
+				"to": "00:18:23,840"
+			},
+			"offsets": {
+				"from": 1096840,
+				"to": 1103840
+			},
+			"text": " There's like these six, like cubes over here. This is the button that you can click."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:23,840",
+				"to": "00:18:30,840"
+			},
+			"offsets": {
+				"from": 1103840,
+				"to": 1110840
+			},
+			"text": " And you can see here, it gives you all the parameters of the flex box."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:30,840",
+				"to": "00:18:57,840"
+			},
+			"offsets": {
+				"from": 1110840,
+				"to": 1137840
+			},
+			"text": " In our case, it's going to be justify content and like content, flex wrap, flex direction and light items."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:57,840",
+				"to": "00:19:26,840"
+			},
+			"offsets": {
+				"from": 1137840,
+				"to": 1166840
+			},
+			"text": " Okay, so by default, normal or the flex start if I, for example, select, let's end, you see, our elements move all the way to the right."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:26,840",
+				"to": "00:19:55,840"
+			},
+			"offsets": {
+				"from": 1166840,
+				"to": 1195840
+			},
+			"text": " So by default, it's start, but then we can modify and add the justify content flex and for example, as you can see, as soon as like pressed on any of them, it added the extra rule of CSS extra, like here justify content, flex and as you can see by manipulating these things, you're able to change the way how they position."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:55,840",
+				"to": "00:20:05,840"
+			},
+			"offsets": {
+				"from": 1195840,
+				"to": 1205840
+			},
+			"text": " Okay, so you can see here, we're going to do this."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:05,840",
+				"to": "00:20:28,840"
+			},
+			"offsets": {
+				"from": 1205840,
+				"to": 1228840
+			},
+			"text": " Okay, so you can see here, we're going to do this."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:28,840",
+				"to": "00:20:57,840"
+			},
+			"offsets": {
+				"from": 1228840,
+				"to": 1257840
+			},
+			"text": " Okay, so there are like five types of them. There's a flex and you move all the elements to the right side."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:57,840",
+				"to": "00:21:14,840"
+			},
+			"offsets": {
+				"from": 1257840,
+				"to": 1274840
+			},
+			"text": " Yeah, space around, you give the equal space between each element, then you have the center, when you position all the men to the center space evenly, it means you have like equal space over here, and over here, and here."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:14,840",
+				"to": "00:21:30,840"
+			},
+			"offsets": {
+				"from": 1274840,
+				"to": 1290840
+			},
+			"text": " So the difference between the space around and space evenly is, as you can see here, we have the left side, and the right side, yeah, space, equally to the left side, and the right side of a second, and left side, and the right side of a third."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:30,840",
+				"to": "00:21:46,840"
+			},
+			"offsets": {
+				"from": 1290840,
+				"to": 1306840
+			},
+			"text": " But here, the space evenly, they have even space over here. Okay, and the last one is a space between. You don't have this margin, so I would say on the left and the right side but you just basically position the space between the elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:46,840",
+				"to": "00:22:01,840"
+			},
+			"offsets": {
+				"from": 1306840,
+				"to": 1321840
+			},
+			"text": " Okay, so this is just five types of the element, so you go to the right side of the space, and you just move all the elements to the right side of the space."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:01,840",
+				"to": "00:22:17,840"
+			},
+			"offsets": {
+				"from": 1321840,
+				"to": 1337840
+			},
+			"text": " And then you move all the elements to the right side of the space, and you just move all the elements to the right side of the space."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:17,840",
+				"to": "00:22:45,840"
+			},
+			"offsets": {
+				"from": 1337840,
+				"to": 1365840
+			},
+			"text": " So the next element, like the next rule is a line element."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:45,840",
+				"to": "00:22:54,840"
+			},
+			"offsets": {
+				"from": 1365840,
+				"to": 1374840
+			},
+			"text": " For example, if here we align elements that just like by the main axis over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:54,840",
+				"to": "00:23:15,840"
+			},
+			"offsets": {
+				"from": 1374840,
+				"to": 1395840
+			},
+			"text": " This one will allow us to do the cross axis over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:15,840",
+				"to": "00:23:25,840"
+			},
+			"offsets": {
+				"from": 1395840,
+				"to": 1405840
+			},
+			"text": " And they also have different parameters, such as the start, the end, center, and the baseline."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:25,840",
+				"to": "00:23:45,840"
+			},
+			"offsets": {
+				"from": 1405840,
+				"to": 1425840
+			},
+			"text": " So, over here, as you can see, again, I press the thing and by default, let's say I go with the justify space between the space around, then the next one is a line content. So if this is positioned there, the horizontally, this is the vertically."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:45,840",
+				"to": "00:23:58,840"
+			},
+			"offsets": {
+				"from": 1425840,
+				"to": 1438840
+			},
+			"text": " And if I put the center, right, I see no changes, because right now, everything's your center but, as you can see here, if I highlight."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:58,840",
+				"to": "00:24:16,840"
+			},
+			"offsets": {
+				"from": 1438840,
+				"to": 1456840
+			},
+			"text": " I'm going to press center. Center. Center. You out."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:16,840",
+				"to": "00:24:26,840"
+			},
+			"offsets": {
+				"from": 1456840,
+				"to": 1466840
+			},
+			"text": " [BLANK_AUDIO]"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:26,840",
+				"to": "00:24:42,840"
+			},
+			"offsets": {
+				"from": 1466840,
+				"to": 1482840
+			},
+			"text": " Thanks. Thanks."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:42,840",
+				"to": "00:25:10,840"
+			},
+			"offsets": {
+				"from": 1482840,
+				"to": 1510840
+			},
+			"text": " One second, please."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:10,840",
+				"to": "00:25:32,840"
+			},
+			"offsets": {
+				"from": 1510840,
+				"to": 1532840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:32,840",
+				"to": "00:25:58,840"
+			},
+			"offsets": {
+				"from": 1532840,
+				"to": 1558840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:58,840",
+				"to": "00:26:06,840"
+			},
+			"offsets": {
+				"from": 1558840,
+				"to": 1566840
+			},
+			"text": " Oh, the item. The items, not the content. Yeah, so here I clip on the wrong one."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:06,840",
+				"to": "00:26:17,840"
+			},
+			"offsets": {
+				"from": 1566840,
+				"to": 1577840
+			},
+			"text": " So the ones that we're looking for, the items, as you can see by default is again the flat start, but when you press on a center, it's centered like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:17,840",
+				"to": "00:26:18,840"
+			},
+			"offsets": {
+				"from": 1577840,
+				"to": 1578840
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:18,840",
+				"to": "00:26:26,840"
+			},
+			"offsets": {
+				"from": 1578840,
+				"to": 1586840
+			},
+			"text": " So in this case, we have the entire header."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:26,840",
+				"to": "00:26:28,840"
+			},
+			"offsets": {
+				"from": 1586840,
+				"to": 1588840
+			},
+			"text": " Like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:28,840",
+				"to": "00:26:34,840"
+			},
+			"offsets": {
+				"from": 1588840,
+				"to": 1594840
+			},
+			"text": " Then, inside of the navigation, we have aligned items."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:34,840",
+				"to": "00:26:37,840"
+			},
+			"offsets": {
+				"from": 1594840,
+				"to": 1597840
+			},
+			"text": " Okay, so everything aligned to the center."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:37,840",
+				"to": "00:26:39,840"
+			},
+			"offsets": {
+				"from": 1597840,
+				"to": 1599840
+			},
+			"text": " Like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:39,840",
+				"to": "00:27:03,840"
+			},
+			"offsets": {
+				"from": 1599840,
+				"to": 1623840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:27:03,840",
+				"to": "00:27:14,840"
+			},
+			"offsets": {
+				"from": 1623840,
+				"to": 1634840
+			},
+			"text": " Okay, you're going to cover many things right now after the playing games, but the most important are these ones. So right now, as you can see, everything is displayed evenly like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:14,840",
+				"to": "00:27:18,840"
+			},
+			"offsets": {
+				"from": 1634840,
+				"to": 1638840
+			},
+			"text": " So the only thing that remain is beautification."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:18,840",
+				"to": "00:27:23,840"
+			},
+			"offsets": {
+				"from": 1638840,
+				"to": 1643840
+			},
+			"text": " So in our case, let's say, for example, you have the UL."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:23,840",
+				"to": "00:27:31,840"
+			},
+			"offsets": {
+				"from": 1643840,
+				"to": 1651840
+			},
+			"text": " What it gives it also there, the rules that are going to like play game understand like such as gap."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:31,840",
+				"to": "00:27:34,840"
+			},
+			"offsets": {
+				"from": 1651840,
+				"to": 1654840
+			},
+			"text": " See."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:34,840",
+				"to": "00:27:38,840"
+			},
+			"offsets": {
+				"from": 1654840,
+				"to": 1658840
+			},
+			"text": " The increases the gap between elements."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:38,840",
+				"to": "00:27:47,840"
+			},
+			"offsets": {
+				"from": 1658840,
+				"to": 1667840
+			},
+			"text": " See."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:47,840",
+				"to": "00:27:58,840"
+			},
+			"offsets": {
+				"from": 1667840,
+				"to": 1678840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:27:58,840",
+				"to": "00:28:05,840"
+			},
+			"offsets": {
+				"from": 1678840,
+				"to": 1685840
+			},
+			"text": " Okay, in terms of the styling, what else you can do, you can just basically remove everything."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:05,840",
+				"to": "00:28:10,840"
+			},
+			"offsets": {
+				"from": 1685840,
+				"to": 1690840
+			},
+			"text": " Like, for example, you see these dots because we're dealing with the unordered list."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:10,840",
+				"to": "00:28:16,840"
+			},
+			"offsets": {
+				"from": 1690840,
+				"to": 1696840
+			},
+			"text": " There is a special rule that it can remove. It's called text declaration."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:16,840",
+				"to": "00:28:19,840"
+			},
+			"offsets": {
+				"from": 1696840,
+				"to": 1699840
+			},
+			"text": " I send in the chat."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:19,840",
+				"to": "00:28:27,840"
+			},
+			"offsets": {
+				"from": 1699840,
+				"to": 1707840
+			},
+			"text": " And I send it here."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:27,840",
+				"to": "00:28:29,840"
+			},
+			"offsets": {
+				"from": 1707840,
+				"to": 1709840
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:29,840",
+				"to": "00:28:34,840"
+			},
+			"offsets": {
+				"from": 1709840,
+				"to": 1714840
+			},
+			"text": " So there's a rule text declaration now."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:34,840",
+				"to": "00:28:39,840"
+			},
+			"offsets": {
+				"from": 1714840,
+				"to": 1719840
+			},
+			"text": " Because this is just a list."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:39,840",
+				"to": "00:28:42,840"
+			},
+			"offsets": {
+				"from": 1719840,
+				"to": 1722840
+			},
+			"text": " I just apply to the UL."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:42,840",
+				"to": "00:28:44,840"
+			},
+			"offsets": {
+				"from": 1722840,
+				"to": 1724840
+			},
+			"text": " Text."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:44,840",
+				"to": "00:28:46,840"
+			},
+			"offsets": {
+				"from": 1724840,
+				"to": 1726840
+			},
+			"text": " Decoration."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:46,840",
+				"to": "00:28:48,840"
+			},
+			"offsets": {
+				"from": 1726840,
+				"to": 1728840
+			},
+			"text": " None."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:48,840",
+				"to": "00:28:55,840"
+			},
+			"offsets": {
+				"from": 1728840,
+				"to": 1735840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:28:55,840",
+				"to": "00:28:58,840"
+			},
+			"offsets": {
+				"from": 1735840,
+				"to": 1738840
+			},
+			"text": " And to every single."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:58,840",
+				"to": "00:29:08,840"
+			},
+			"offsets": {
+				"from": 1738840,
+				"to": 1748840
+			},
+			"text": " [BLANK_AUDIO]"
+		},
+		{
+			"timestamps": {
+				"from": "00:29:08,840",
+				"to": "00:29:30,840"
+			},
+			"offsets": {
+				"from": 1748840,
+				"to": 1770840
+			},
+			"text": " [ Pause ]"
+		},
+		{
+			"timestamps": {
+				"from": "00:29:30,840",
+				"to": "00:29:49,480"
+			},
+			"offsets": {
+				"from": 1770840,
+				"to": 1789480
+			},
+			"text": " Okay, so text operation, sorry, I misspoke, the text operation, it removes underline,"
+		},
+		{
+			"timestamps": {
+				"from": "00:29:49,480",
+				"to": "00:29:56,280"
+			},
+			"offsets": {
+				"from": 1789480,
+				"to": 1796280
+			},
+			"text": " that's why you need to apply to A, yeah, and in order to remove these dots, you need to"
+		},
+		{
+			"timestamps": {
+				"from": "00:29:56,280",
+				"to": "00:30:08,880"
+			},
+			"offsets": {
+				"from": 1796280,
+				"to": 1808880
+			},
+			"text": " apply to the list, the list style none. All right, so list style none, over here, so text"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:08,880",
+				"to": "00:30:24,360"
+			},
+			"offsets": {
+				"from": 1808880,
+				"to": 1824360
+			},
+			"text": " operation is to remove this underline for the links, and list style none, it removes these"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:24,360",
+				"to": "00:30:25,200"
+			},
+			"offsets": {
+				"from": 1824360,
+				"to": 1825200
+			},
+			"text": " is that."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:25,200",
+				"to": "00:30:29,120"
+			},
+			"offsets": {
+				"from": 1825200,
+				"to": 1829120
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:29,120",
+				"to": "00:30:33,040"
+			},
+			"offsets": {
+				"from": 1829120,
+				"to": 1833040
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:33,040",
+				"to": "00:30:36,960"
+			},
+			"offsets": {
+				"from": 1833040,
+				"to": 1836960
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:36,960",
+				"to": "00:30:40,880"
+			},
+			"offsets": {
+				"from": 1836960,
+				"to": 1840880
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:31:03,360",
+				"to": "00:31:06,940"
+			},
+			"offsets": {
+				"from": 1863360,
+				"to": 1866940
+			},
+			"text": " - Okay, so we removed"
+		},
+		{
+			"timestamps": {
+				"from": "00:31:06,940",
+				"to": "00:31:10,600"
+			},
+			"offsets": {
+				"from": 1866940,
+				"to": 1870600
+			},
+			"text": " the underline like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:10,600",
+				"to": "00:31:12,040"
+			},
+			"offsets": {
+				"from": 1870600,
+				"to": 1872040
+			},
+			"text": " And then the only thing that remains"
+		},
+		{
+			"timestamps": {
+				"from": "00:31:12,040",
+				"to": "00:31:13,800"
+			},
+			"offsets": {
+				"from": 1872040,
+				"to": 1873800
+			},
+			"text": " is just to add the color."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:13,800",
+				"to": "00:31:16,900"
+			},
+			"offsets": {
+				"from": 1873800,
+				"to": 1876900
+			},
+			"text": " Say, for example, black for now."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:23,440",
+				"to": "00:31:24,360"
+			},
+			"offsets": {
+				"from": 1883440,
+				"to": 1884360
+			},
+			"text": " To the links."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:34,640",
+				"to": "00:31:38,800"
+			},
+			"offsets": {
+				"from": 1894640,
+				"to": 1898800
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:31:38,800",
+				"to": "00:31:42,720"
+			},
+			"offsets": {
+				"from": 1898800,
+				"to": 1902720
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:31:42,720",
+				"to": "00:31:46,640"
+			},
+			"offsets": {
+				"from": 1902720,
+				"to": 1906640
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:32:09,840",
+				"to": "00:32:10,680"
+			},
+			"offsets": {
+				"from": 1929840,
+				"to": 1930680
+			},
+			"text": " - Awesome."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:10,980",
+				"to": "00:32:14,660"
+			},
+			"offsets": {
+				"from": 1930980,
+				"to": 1934660
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:32:39,940",
+				"to": "00:32:40,780"
+			},
+			"offsets": {
+				"from": 1959940,
+				"to": 1960780
+			},
+			"text": " - Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:40,780",
+				"to": "00:32:47,280"
+			},
+			"offsets": {
+				"from": 1960780,
+				"to": 1967280
+			},
+			"text": " And then the entire header, if you want, just add the border."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:51,280",
+				"to": "00:32:53,780"
+			},
+			"offsets": {
+				"from": 1971280,
+				"to": 1973780
+			},
+			"text": " Order."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:53,780",
+				"to": "00:32:57,780"
+			},
+			"offsets": {
+				"from": 1973780,
+				"to": 1977780
+			},
+			"text": " So, something like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:57,780",
+				"to": "00:33:08,780"
+			},
+			"offsets": {
+				"from": 1977780,
+				"to": 1988780
+			},
+			"text": " Alright, so we have two buttons, we have our menu and we have the logo."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:08,780",
+				"to": "00:33:12,780"
+			},
+			"offsets": {
+				"from": 1988780,
+				"to": 1992780
+			},
+			"text": " Okay, and because we use the flex box, so it's very non flexible."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:12,780",
+				"to": "00:33:20,780"
+			},
+			"offsets": {
+				"from": 1992780,
+				"to": 2000780
+			},
+			"text": " It means, you see, if you reduce the size, it's going to be arranged in the same space."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:34,780",
+				"to": "00:33:38,780"
+			},
+			"offsets": {
+				"from": 2014780,
+				"to": 2018780
+			},
+			"text": " Alright, I'm going to stop here."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:38,780",
+				"to": "00:33:48,780"
+			},
+			"offsets": {
+				"from": 2018780,
+				"to": 2028780
+			},
+			"text": " We're going to have a 15 minutes break. And after that, we're going to go to the exercises in our case is going to be we're going to play two games."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:48,780",
+				"to": "00:33:54,780"
+			},
+			"offsets": {
+				"from": 2028780,
+				"to": 2034780
+			},
+			"text": " And again, I'm going to ask people like you students to come here."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:54,780",
+				"to": "00:33:59,780"
+			},
+			"offsets": {
+				"from": 2034780,
+				"to": 2039780
+			},
+			"text": " Right and play with me. Alright, so this is the link."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:59,780",
+				"to": "00:34:07,780"
+			},
+			"offsets": {
+				"from": 2039780,
+				"to": 2047780
+			},
+			"text": " It's called the flex book froggy."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:07,780",
+				"to": "00:34:11,620"
+			},
+			"offsets": {
+				"from": 2047780,
+				"to": 2051620
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:34:32,120",
+				"to": "00:34:35,780"
+			},
+			"offsets": {
+				"from": 2072120,
+				"to": 2075780
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:34:35,780",
+				"to": "00:35:05,580"
+			},
+			"offsets": {
+				"from": 2075780,
+				"to": 2105580
+			},
+			"text": " One more thing is if you in order to change the language, because this game has changed"
+		},
+		{
+			"timestamps": {
+				"from": "00:35:05,580",
+				"to": "00:35:18,240"
+			},
+			"offsets": {
+				"from": 2105580,
+				"to": 2118240
+			},
+			"text": " the language, you just need to select the settings over here, settings, language, and"
+		},
+		{
+			"timestamps": {
+				"from": "00:35:18,240",
+				"to": "00:35:47,280"
+			},
+			"offsets": {
+				"from": 2118240,
+				"to": 2147280
+			},
+			"text": " change the Chinese. So click on the settings, language, and select the language. Here, the"
+		},
+		{
+			"timestamps": {
+				"from": "00:35:47,280",
+				"to": "00:35:49,280"
+			},
+			"offsets": {
+				"from": 2147280,
+				"to": 2149280
+			},
+			"text": " settings."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:49,280",
+				"to": "00:36:18,280"
+			},
+			"offsets": {
+				"from": 2149280,
+				"to": 2178280
+			},
+			"text": " [ Inaudible ]"
+		},
+		{
+			"timestamps": {
+				"from": "00:36:18,280",
+				"to": "00:36:39,280"
+			},
+			"offsets": {
+				"from": 2178280,
+				"to": 2199280
+			},
+			"text": " [ Inaudible ]"
+		}
+	]
+}

@@ -1,0 +1,2925 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": ".analysis-tools/ggml-small.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14760
+			},
+			"text": " So they were going to cover one of the important topics for the static websites, because right now you're dealing only with the static things, because next week we're going to add animations."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,760",
+				"to": "00:00:18,560"
+			},
+			"offsets": {
+				"from": 14760,
+				"to": 18560
+			},
+			"text": " And more movements to the website and more interaction."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,560",
+				"to": "00:00:48,080"
+			},
+			"offsets": {
+				"from": 18560,
+				"to": 48080
+			},
+			"text": " So and today we're going to cover the images."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,080",
+				"to": "00:00:59,080"
+			},
+			"offsets": {
+				"from": 48080,
+				"to": 59080
+			},
+			"text": " Alright, so we start with the roster images, the most familiar, like type of images that you probably work with is going to be a roster type of images."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,080",
+				"to": "00:01:21,080"
+			},
+			"offsets": {
+				"from": 59080,
+				"to": 81080
+			},
+			"text": " The examples of roster images is like in terms of format, we have GPEG and PNG, right, so the one thing about the roster images on a closer look when you zoom in all the way down, right, you basically see the pixelated images because the roster is basically a collection of pixels."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,080",
+				"to": "00:01:31,080"
+			},
+			"offsets": {
+				"from": 81080,
+				"to": 91080
+			},
+			"text": " Alright, so we're going to talk about this type of image, so you guys might be able to see a lot of these images on our website."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,080",
+				"to": "00:01:38,080"
+			},
+			"offsets": {
+				"from": 91080,
+				"to": 98080
+			},
+			"text": " First of all, let's take a look at some of the most familiar images, like GCEG and PNG, right."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,080",
+				"to": "00:01:54,080"
+			},
+			"offsets": {
+				"from": 98080,
+				"to": 114080
+			},
+			"text": " We're going to take a look at this picture, I don't know if you can see it, but I don't know if you can see it, but I don't know if you can see it, but you can see it."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:54,080",
+				"to": "00:02:21,080"
+			},
+			"offsets": {
+				"from": 114080,
+				"to": 141080
+			},
+			"text": " Okay, the examples of roster images could be photos, high detailed illustrations, like paintings for example."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:21,080",
+				"to": "00:02:27,080"
+			},
+			"offsets": {
+				"from": 141080,
+				"to": 147080
+			},
+			"text": " So these work could be like the primary examples of a roster image."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,080",
+				"to": "00:02:54,080"
+			},
+			"offsets": {
+				"from": 147080,
+				"to": 174080
+			},
+			"text": " Okay, so this type of image has is like advantages and disadvantages."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,080",
+				"to": "00:03:10,080"
+			},
+			"offsets": {
+				"from": 174080,
+				"to": 190080
+			},
+			"text": " Such advantages of having a roster image is high detailed and wide range of colors. It's the most common one that you already worked before, and it's easier to work with."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,080",
+				"to": "00:03:25,080"
+			},
+			"offsets": {
+				"from": 190080,
+				"to": 205080
+			},
+			"text": " The accounts, the disadvantage will be a big file size most of the time and cannot be scaled, right, as soon as you scale it or zoom in, it becomes pixelated."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,080",
+				"to": "00:03:29,000"
+			},
+			"offsets": {
+				"from": 205080,
+				"to": 209000
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,000",
+				"to": "00:03:32,920"
+			},
+			"offsets": {
+				"from": 209000,
+				"to": 212920
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,640",
+				"to": "00:03:59,480"
+			},
+			"offsets": {
+				"from": 238640,
+				"to": 239480
+			},
+			"text": " All right."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,560",
+				"to": "00:04:05,240"
+			},
+			"offsets": {
+				"from": 241560,
+				"to": 245240
+			},
+			"text": " So in another one, like we deal with a vector,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,240",
+				"to": "00:04:07,480"
+			},
+			"offsets": {
+				"from": 245240,
+				"to": 247480
+			},
+			"text": " this is another type of images."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,480",
+				"to": "00:04:12,480"
+			},
+			"offsets": {
+				"from": 247480,
+				"to": 252480
+			},
+			"text": " So the vector type is usually the most common one is SEG"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,000",
+				"to": "00:04:16,000"
+			},
+			"offsets": {
+				"from": 253000,
+				"to": 256000
+			},
+			"text": " that we're going to work with today, an AI format,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,000",
+				"to": "00:04:18,800"
+			},
+			"offsets": {
+				"from": 256000,
+				"to": 258800
+			},
+			"text": " which is like not artificial intelligence in this case,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,800",
+				"to": "00:04:22,120"
+			},
+			"offsets": {
+				"from": 258800,
+				"to": 262120
+			},
+			"text": " it's like Adobe Austria."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,120",
+				"to": "00:04:27,120"
+			},
+			"offsets": {
+				"from": 262120,
+				"to": 267120
+			},
+			"text": " So, and the distinguish like how to say difference"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:27,980",
+				"to": "00:04:32,720"
+			},
+			"offsets": {
+				"from": 267980,
+				"to": 272720
+			},
+			"text": " between them is it's mathematical based, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,720",
+				"to": "00:04:35,280"
+			},
+			"offsets": {
+				"from": 272720,
+				"to": 275280
+			},
+			"text": " So in this case, if you open on your computer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,280",
+				"to": "00:04:38,400"
+			},
+			"offsets": {
+				"from": 275280,
+				"to": 278400
+			},
+			"text": " any vector image, right, and you try to scale it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,400",
+				"to": "00:04:41,100"
+			},
+			"offsets": {
+				"from": 278400,
+				"to": 281100
+			},
+			"text": " it won't be pixelated."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,100",
+				"to": "00:04:44,120"
+			},
+			"offsets": {
+				"from": 281100,
+				"to": 284120
+			},
+			"text": " The reason for that, because it's mathematically based,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,120",
+				"to": "00:04:47,680"
+			},
+			"offsets": {
+				"from": 284120,
+				"to": 287680
+			},
+			"text": " so it's going to calculate how much you zoom in, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,680",
+				"to": "00:04:49,320"
+			},
+			"offsets": {
+				"from": 287680,
+				"to": 289320
+			},
+			"text": " And it's going to trace it back."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,320",
+				"to": "00:04:51,960"
+			},
+			"offsets": {
+				"from": 289320,
+				"to": 291960
+			},
+			"text": " So in this case, you will not get the pixels"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,960",
+				"to": "00:04:55,160"
+			},
+			"offsets": {
+				"from": 291960,
+				"to": 295160
+			},
+			"text": " and it's really good format for scaling."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,440",
+				"to": "00:05:00,360"
+			},
+			"offsets": {
+				"from": 296440,
+				"to": 300360
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,360",
+				"to": "00:05:04,280"
+			},
+			"offsets": {
+				"from": 300360,
+				"to": 304280
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,280",
+				"to": "00:05:08,200"
+			},
+			"offsets": {
+				"from": 304280,
+				"to": 308200
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,200",
+				"to": "00:05:12,120"
+			},
+			"offsets": {
+				"from": 308200,
+				"to": 312120
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,120",
+				"to": "00:05:16,120"
+			},
+			"offsets": {
+				"from": 312120,
+				"to": 316120
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,040",
+				"to": "00:05:39,880"
+			},
+			"offsets": {
+				"from": 339040,
+				"to": 339880
+			},
+			"text": " - Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,280",
+				"to": "00:05:44,480"
+			},
+			"offsets": {
+				"from": 341280,
+				"to": 344480
+			},
+			"text": " So the example, so the usage of the vector image"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,480",
+				"to": "00:05:47,920"
+			},
+			"offsets": {
+				"from": 344480,
+				"to": 347920
+			},
+			"text": " could be most of the time and icons,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,920",
+				"to": "00:05:49,840"
+			},
+			"offsets": {
+				"from": 347920,
+				"to": 349840
+			},
+			"text": " right, set of icons, iconography,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,840",
+				"to": "00:05:52,160"
+			},
+			"offsets": {
+				"from": 349840,
+				"to": 352160
+			},
+			"text": " it's usually used in the vector base"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:52,160",
+				"to": "00:05:54,400"
+			},
+			"offsets": {
+				"from": 352160,
+				"to": 354400
+			},
+			"text": " and the simple illustrations,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,400",
+				"to": "00:05:56,560"
+			},
+			"offsets": {
+				"from": 354400,
+				"to": 356560
+			},
+			"text": " usually flat illustrations and the flat type,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,560",
+				"to": "00:05:58,200"
+			},
+			"offsets": {
+				"from": 356560,
+				"to": 358200
+			},
+			"text": " the flat type of illustrations."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:59,320",
+				"to": "00:06:03,320"
+			},
+			"offsets": {
+				"from": 359320,
+				"to": 363320
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,320",
+				"to": "00:06:07,240"
+			},
+			"offsets": {
+				"from": 363320,
+				"to": 367240
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,240",
+				"to": "00:06:11,240"
+			},
+			"offsets": {
+				"from": 367240,
+				"to": 371240
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:11,240",
+				"to": "00:06:15,160"
+			},
+			"offsets": {
+				"from": 371240,
+				"to": 375160
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,640",
+				"to": "00:06:40,480"
+			},
+			"offsets": {
+				"from": 399640,
+				"to": 400480
+			},
+			"text": " - Okay, yes."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,480",
+				"to": "00:06:45,480"
+			},
+			"offsets": {
+				"from": 400480,
+				"to": 405480
+			},
+			"text": " So the pros and cons of the vector-based images"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:46,120",
+				"to": "00:06:48,760"
+			},
+			"offsets": {
+				"from": 406120,
+				"to": 408760
+			},
+			"text": " is gonna be the pros, like the advantages."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,760",
+				"to": "00:06:51,000"
+			},
+			"offsets": {
+				"from": 408760,
+				"to": 411000
+			},
+			"text": " It's a small file size."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,000",
+				"to": "00:06:52,720"
+			},
+			"offsets": {
+				"from": 411000,
+				"to": 412720
+			},
+			"text": " It can be scaled, it could be zoom-in"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:52,720",
+				"to": "00:06:54,220"
+			},
+			"offsets": {
+				"from": 412720,
+				"to": 414220
+			},
+			"text": " and won't get pixelated."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:55,680",
+				"to": "00:06:57,280"
+			},
+			"offsets": {
+				"from": 415680,
+				"to": 417280
+			},
+			"text": " The negative side of it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,280",
+				"to": "00:06:59,760"
+			},
+			"offsets": {
+				"from": 417280,
+				"to": 419760
+			},
+			"text": " the difficult vector is not easy to calculate."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:59,760",
+				"to": "00:07:04,000"
+			},
+			"offsets": {
+				"from": 419760,
+				"to": 424000
+			},
+			"text": " So if you plan to have a high-detailed image,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,000",
+				"to": "00:07:06,800"
+			},
+			"offsets": {
+				"from": 424000,
+				"to": 426800
+			},
+			"text": " so it's very good with a raster around the vector,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:06,800",
+				"to": "00:07:10,580"
+			},
+			"offsets": {
+				"from": 426800,
+				"to": 430580
+			},
+			"text": " because if you have high-detailed vector image,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,580",
+				"to": "00:07:12,080"
+			},
+			"offsets": {
+				"from": 430580,
+				"to": 432080
+			},
+			"text": " as I already said, is based,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:12,080",
+				"to": "00:07:14,440"
+			},
+			"offsets": {
+				"from": 432080,
+				"to": 434440
+			},
+			"text": " the vector images are based on calculation."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,440",
+				"to": "00:07:19,440"
+			},
+			"offsets": {
+				"from": 434440,
+				"to": 439440
+			},
+			"text": " So your computer spent, in all time computing the thing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:19,680",
+				"to": "00:07:22,160"
+			},
+			"offsets": {
+				"from": 439680,
+				"to": 442160
+			},
+			"text": " the illustration, for example."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:22,160",
+				"to": "00:07:24,240"
+			},
+			"offsets": {
+				"from": 442160,
+				"to": 444240
+			},
+			"text": " So if you have high-detailed vector image,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,240",
+				"to": "00:07:28,720"
+			},
+			"offsets": {
+				"from": 444240,
+				"to": 448720
+			},
+			"text": " it will take longer for you to render."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,720",
+				"to": "00:07:31,600"
+			},
+			"offsets": {
+				"from": 448720,
+				"to": 451600
+			},
+			"text": " Then you also have limitations in color,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:31,600",
+				"to": "00:07:34,080"
+			},
+			"offsets": {
+				"from": 451600,
+				"to": 454080
+			},
+			"text": " and you also need extra knowledge to work with."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,640",
+				"to": "00:07:39,560"
+			},
+			"offsets": {
+				"from": 455640,
+				"to": 459560
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,560",
+				"to": "00:07:43,560"
+			},
+			"offsets": {
+				"from": 459560,
+				"to": 463560
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,560",
+				"to": "00:07:47,560"
+			},
+			"offsets": {
+				"from": 463560,
+				"to": 467560
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:47,560",
+				"to": "00:07:51,480"
+			},
+			"offsets": {
+				"from": 467560,
+				"to": 471480
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,480",
+				"to": "00:07:55,400"
+			},
+			"offsets": {
+				"from": 471480,
+				"to": 475400
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,400",
+				"to": "00:07:59,400"
+			},
+			"offsets": {
+				"from": 475400,
+				"to": 479400
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:59,400",
+				"to": "00:08:03,320"
+			},
+			"offsets": {
+				"from": 479400,
+				"to": 483320
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,320",
+				"to": "00:08:07,240"
+			},
+			"offsets": {
+				"from": 483320,
+				"to": 487240
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:07,240",
+				"to": "00:08:11,160"
+			},
+			"offsets": {
+				"from": 487240,
+				"to": 491160
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:11,160",
+				"to": "00:08:15,080"
+			},
+			"offsets": {
+				"from": 491160,
+				"to": 495080
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,080",
+				"to": "00:08:19,000"
+			},
+			"offsets": {
+				"from": 495080,
+				"to": 499000
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:19,000",
+				"to": "00:08:22,920"
+			},
+			"offsets": {
+				"from": 499000,
+				"to": 502920
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,920",
+				"to": "00:08:26,840"
+			},
+			"offsets": {
+				"from": 502920,
+				"to": 506840
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,520",
+				"to": "00:08:54,000"
+			},
+			"offsets": {
+				"from": 530520,
+				"to": 534000
+			},
+			"text": " - They will also have different like raster formats."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:54,000",
+				"to": "00:08:56,200"
+			},
+			"offsets": {
+				"from": 534000,
+				"to": 536200
+			},
+			"text": " Like it's like, if those ones that you see"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,200",
+				"to": "00:08:59,040"
+			},
+			"offsets": {
+				"from": 536200,
+				"to": 539040
+			},
+			"text": " it's a common raster formats could GPAC, PNG."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:59,040",
+				"to": "00:09:00,720"
+			},
+			"offsets": {
+				"from": 539040,
+				"to": 540720
+			},
+			"text": " There are a bunch of other ones."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:01,720",
+				"to": "00:09:03,720"
+			},
+			"offsets": {
+				"from": 541720,
+				"to": 543720
+			},
+			"text": " Like G for GIFs, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:03,720",
+				"to": "00:09:07,920"
+			},
+			"offsets": {
+				"from": 543720,
+				"to": 547920
+			},
+			"text": " Is related to the raster type of form for image."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:07,920",
+				"to": "00:09:10,480"
+			},
+			"offsets": {
+				"from": 547920,
+				"to": 550480
+			},
+			"text": " GPAC or GPG, PNG."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:10,480",
+				"to": "00:09:12,840"
+			},
+			"offsets": {
+				"from": 550480,
+				"to": 552840
+			},
+			"text": " And the ones that we are introduced like you remember"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,840",
+				"to": "00:09:16,040"
+			},
+			"offsets": {
+				"from": 552840,
+				"to": 556040
+			},
+			"text": " the first time when we touch upon the tooling is a WebP."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,040",
+				"to": "00:09:19,760"
+			},
+			"offsets": {
+				"from": 556040,
+				"to": 559760
+			},
+			"text": " So the WebP consider also to be a raster format."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:19,760",
+				"to": "00:09:23,680"
+			},
+			"offsets": {
+				"from": 559760,
+				"to": 563680
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:23,680",
+				"to": "00:09:27,600"
+			},
+			"offsets": {
+				"from": 563680,
+				"to": 567600
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:27,600",
+				"to": "00:09:31,520"
+			},
+			"offsets": {
+				"from": 567600,
+				"to": 571520
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:31,520",
+				"to": "00:09:35,440"
+			},
+			"offsets": {
+				"from": 571520,
+				"to": 575440
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:58,640",
+				"to": "00:10:00,940"
+			},
+			"offsets": {
+				"from": 598640,
+				"to": 600940
+			},
+			"text": " - All right, so the G for GIF,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:00,940",
+				"to": "00:10:03,520"
+			},
+			"offsets": {
+				"from": 600940,
+				"to": 603520
+			},
+			"text": " it's a Graphic Interchange Format, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:03,520",
+				"to": "00:10:07,240"
+			},
+			"offsets": {
+				"from": 603520,
+				"to": 607240
+			},
+			"text": " Is the image is not multi-colored, yeah?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:07,240",
+				"to": "00:10:09,720"
+			},
+			"offsets": {
+				"from": 607240,
+				"to": 609720
+			},
+			"text": " And we need the simplest transparency."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:09,720",
+				"to": "00:10:12,380"
+			},
+			"offsets": {
+				"from": 609720,
+				"to": 612380
+			},
+			"text": " And usually it could be also animated."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,120",
+				"to": "00:10:20,780"
+			},
+			"offsets": {
+				"from": 617120,
+				"to": 620780
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:23,680",
+				"to": "00:10:26,720"
+			},
+			"offsets": {
+				"from": 623680,
+				"to": 626720
+			},
+			"text": " Then we have GPAT, Join Photographic Expert Group."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:26,720",
+				"to": "00:10:30,780"
+			},
+			"offsets": {
+				"from": 626720,
+				"to": 630780
+			},
+			"text": " It's a full color image, usually used for photos, yeah?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:30,780",
+				"to": "00:10:38,780"
+			},
+			"offsets": {
+				"from": 630780,
+				"to": 638780
+			},
+			"text": " And with a smooth transition of brightness and contrast like for example drawing with a lot of color in details."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:38,780",
+				"to": "00:10:59,780"
+			},
+			"offsets": {
+				"from": 638780,
+				"to": 659780
+			},
+			"text": " Then we'll have the PNG portable network graphics that stands for it images with transparency in translucency so usually if you have the raster image that requires to be transparent so without the background usually save it in PNG format."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,780",
+				"to": "00:11:22,780"
+			},
+			"offsets": {
+				"from": 659780,
+				"to": 682780
+			},
+			"text": " Then we also have web be the web be is a modern standard that is developed by Google."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:22,780",
+				"to": "00:11:37,780"
+			},
+			"offsets": {
+				"from": 682780,
+				"to": 697780
+			},
+			"text": " Then we also have web be the web be is a modern standard that is developed by Google. Right. So is remember like the tooling that we're going to soon sooner is a compressed loose image."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:37,780",
+				"to": "00:11:54,780"
+			},
+			"offsets": {
+				"from": 697780,
+				"to": 714780
+			},
+			"text": " So same the PNG format to be well usually like you know it takes 26% loses image better so it means like we have the same exact quality but it's usually 26% lower right in size."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:54,780",
+				"to": "00:11:57,780"
+			},
+			"offsets": {
+				"from": 714780,
+				"to": 717780
+			},
+			"text": " If you deal with GPEG it could be up to like 34%."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:57,780",
+				"to": "00:12:10,780"
+			},
+			"offsets": {
+				"from": 717780,
+				"to": 730780
+			},
+			"text": " So it also supported transparency. So in this case, if you do with raster images, it always good idea to go with the web be by default on the website."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:10,780",
+				"to": "00:12:39,780"
+			},
+			"offsets": {
+				"from": 730780,
+				"to": 759780
+			},
+			"text": " So what you know how to do is you go with the web be is a better way to go with the web be is a better way to go with the web be is a better way to do it."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:39,780",
+				"to": "00:12:55,780"
+			},
+			"offsets": {
+				"from": 759780,
+				"to": 775780
+			},
+			"text": " So, and finally, the vector formats that we're going to use mostly time and we're going to practice today is going to be a vector format of SPG, which which is stands for the scalable vector graphics scalable it means you can scale if you"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:55,780",
+				"to": "00:13:06,780"
+			},
+			"offsets": {
+				"from": 775780,
+				"to": 786780
+			},
+			"text": " won't get the later vector is basically direction or like a mathematical term and the graphics graphics. So, and it also the cool thing is it also could be animated."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:06,780",
+				"to": "00:13:15,780"
+			},
+			"offsets": {
+				"from": 786780,
+				"to": 795780
+			},
+			"text": " Yeah, you can change the color of each element that we're going to try today. Right. And if it's necessary to scale the image if you scale without losing."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:15,780",
+				"to": "00:13:44,780"
+			},
+			"offsets": {
+				"from": 795780,
+				"to": 824780
+			},
+			"text": " Okay, so when to use when."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:44,780",
+				"to": "00:13:56,780"
+			},
+			"offsets": {
+				"from": 824780,
+				"to": 836780
+			},
+			"text": " So, if you have photographic images, the best choice would always be with web be like sometimes if you need the optimal as like compression ratio, right."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:56,780",
+				"to": "00:14:08,780"
+			},
+			"offsets": {
+				"from": 836780,
+				"to": 848780
+			},
+			"text": " It's, you can go with you, but you bet. But by default, you go with the web be for the photographic images. The words that you can go with the photographic high detail images if you use like G for SVG."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:08,780",
+				"to": "00:14:17,780"
+			},
+			"offsets": {
+				"from": 848780,
+				"to": 857780
+			},
+			"text": " Right. And for graphics like illustrations logos and icons, especially a low detail illustrations."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:17,780",
+				"to": "00:14:31,780"
+			},
+			"offsets": {
+				"from": 857780,
+				"to": 871780
+			},
+			"text": " You always go with SVG by default, PNG and weapon. Right. But just like rule of thumb for you to use on your website. So in your current projects for raster photographic images, you always convert to web be."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:31,780",
+				"to": "00:14:49,780"
+			},
+			"offsets": {
+				"from": 871780,
+				"to": 889780
+			},
+			"text": " And for illustrations logos and icons, you always go with SVG."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:49,780",
+				"to": "00:15:02,780"
+			},
+			"offsets": {
+				"from": 889780,
+				"to": 902780
+			},
+			"text": " And then if you are, of course, the best choice is SVG. I think you don't have to use SVG. I'm going to show you."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:02,780",
+				"to": "00:15:20,780"
+			},
+			"offsets": {
+				"from": 902780,
+				"to": 920780
+			},
+			"text": " I'm going to show you."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:20,780",
+				"to": "00:15:36,780"
+			},
+			"offsets": {
+				"from": 920780,
+				"to": 936780
+			},
+			"text": " I'm going to show you."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:36,780",
+				"to": "00:16:00,780"
+			},
+			"offsets": {
+				"from": 936780,
+				"to": 960780
+			},
+			"text": " I'm going to show you."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:00,780",
+				"to": "00:16:08,780"
+			},
+			"offsets": {
+				"from": 960780,
+				"to": 968780
+			},
+			"text": " So now we know the main format that you can find on the web for the images we have raster and vector type of images."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:08,780",
+				"to": "00:16:19,780"
+			},
+			"offsets": {
+				"from": 968780,
+				"to": 979780
+			},
+			"text": " So now we need to classify them by the utility. How are they are going to be used on your website. So there are two also categories that you can categories every single image."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:19,780",
+				"to": "00:16:37,780"
+			},
+			"offsets": {
+				"from": 979780,
+				"to": 997780
+			},
+			"text": " It's going to be a content image and decorative image like decoration and main content."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:37,780",
+				"to": "00:16:53,780"
+			},
+			"offsets": {
+				"from": 997780,
+				"to": 1013780
+			},
+			"text": " So for the content image is usually the content image if it didn't load, or if you didn't display the user loses a lot of context, right, and a lot of needed information or important information."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:53,780",
+				"to": "00:17:15,780"
+			},
+			"offsets": {
+				"from": 1013780,
+				"to": 1035780
+			},
+			"text": " So these type of images would call a content images. For example, you have e-commerce website where you sell the chocolate, right. So if these images didn't load, right, it means the customer, the potential customer and the user loses a lot of value, right, on this like website."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:15,780",
+				"to": "00:17:23,780"
+			},
+			"offsets": {
+				"from": 1035780,
+				"to": 1043780
+			},
+			"text": " And the same goes for the logos, right, if the logos didn't load, because they are content images."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:23,780",
+				"to": "00:17:34,780"
+			},
+			"offsets": {
+				"from": 1043780,
+				"to": 1054780
+			},
+			"text": " Like he couldn't identify of the like this website. So it means he also didn't get the important information or important visual queue about where exactly he is on which website."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:34,780",
+				"to": "00:17:45,780"
+			},
+			"offsets": {
+				"from": 1054780,
+				"to": 1065780
+			},
+			"text": " So actually from the name tag, you can identify the content image of the website and the content image of the website."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:45,780",
+				"to": "00:17:53,780"
+			},
+			"offsets": {
+				"from": 1065780,
+				"to": 1073780
+			},
+			"text": " So the content image of the website is going to be the most important information. For example, we are now doing a website like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:53,780",
+				"to": "00:18:11,780"
+			},
+			"offsets": {
+				"from": 1073780,
+				"to": 1091780
+			},
+			"text": " In this selection, we are selling the chocolate. And the image of the chocolate is gone. It is on the website. So if you don't have it, you have a lot of important information and you don't know what the website is."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:11,780",
+				"to": "00:18:26,780"
+			},
+			"offsets": {
+				"from": 1091780,
+				"to": 1106780
+			},
+			"text": " For example, the logo of your website is coming out. People also don't know which brand I am selling."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:26,780",
+				"to": "00:18:36,780"
+			},
+			"offsets": {
+				"from": 1106780,
+				"to": 1116780
+			},
+			"text": " So decorative images are the images that are purely exist for decoration or highlighting the main content."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:36,780",
+				"to": "00:18:49,780"
+			},
+			"offsets": {
+				"from": 1116780,
+				"to": 1129780
+			},
+			"text": " So in this case, the decorative images could be a background image, right? The background image could not like, you know, deliver like a main importance of the content that you open the website on, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:49,780",
+				"to": "00:18:58,780"
+			},
+			"offsets": {
+				"from": 1129780,
+				"to": 1138780
+			},
+			"text": " But it's still kind of, you know, give it like artistic style. So these one are not important in a way if it didn't load, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:58,780",
+				"to": "00:19:10,780"
+			},
+			"offsets": {
+				"from": 1138780,
+				"to": 1150780
+			},
+			"text": " So the person would still understand what this website is about. Yeah. And what is they're trying to tell. So in this case, the background image is going to be decorative."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:10,780",
+				"to": "00:19:20,780"
+			},
+			"offsets": {
+				"from": 1150780,
+				"to": 1160780
+			},
+			"text": " The next one will be the icons, right? So for example, here we have three cards. We have secure stores protected by insurance industry best practices."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:20,780",
+				"to": "00:19:35,780"
+			},
+			"offsets": {
+				"from": 1160780,
+				"to": 1175780
+			},
+			"text": " These cards, for whatever reason, these icons didn't load, right? We would not lose the meaning, right? Of these cards, right? Because these icons only highlight the meaning, right? Make it visual."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:35,780",
+				"to": "00:19:47,780"
+			},
+			"offsets": {
+				"from": 1175780,
+				"to": 1187780
+			},
+			"text": " And the same goes for the icons for the bullet list. So it's still decoration. It's not the main content."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:47,780",
+				"to": "00:19:54,780"
+			},
+			"offsets": {
+				"from": 1187780,
+				"to": 1194780
+			},
+			"text": " The picture of the bullet list is not only the important information. For example, your background image, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:54,780",
+				"to": "00:19:59,780"
+			},
+			"offsets": {
+				"from": 1194780,
+				"to": 1199780
+			},
+			"text": " And then there's your icon, right? The icon."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:59,780",
+				"to": "00:20:06,780"
+			},
+			"offsets": {
+				"from": 1199780,
+				"to": 1206780
+			},
+			"text": " So if you say your icon is gone, your background image doesn't add up, but it doesn't affect the length of the month, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:06,830",
+				"to": "00:20:10,750"
+			},
+			"offsets": {
+				"from": 1206830,
+				"to": 1210750
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:10,800",
+				"to": "00:20:14,800"
+			},
+			"offsets": {
+				"from": 1210800,
+				"to": 1214800
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:38,640",
+				"to": "00:20:41,920"
+			},
+			"offsets": {
+				"from": 1238640,
+				"to": 1241920
+			},
+			"text": " - So, remember we introduced the application called Squish."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:43,200",
+				"to": "00:20:48,200"
+			},
+			"offsets": {
+				"from": 1243200,
+				"to": 1248200
+			},
+			"text": " So, the Squish application is mainly for compression"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:49,040",
+				"to": "00:20:50,800"
+			},
+			"offsets": {
+				"from": 1249040,
+				"to": 1250800
+			},
+			"text": " and working with the Raster images."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:00,320",
+				"to": "00:21:05,320"
+			},
+			"offsets": {
+				"from": 1260320,
+				"to": 1265320
+			},
+			"text": " So, over here as I switch, you basically have to use the Squish"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:07,640",
+				"to": "00:21:11,560"
+			},
+			"offsets": {
+				"from": 1267640,
+				"to": 1271560
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:17,160",
+				"to": "00:21:20,120"
+			},
+			"offsets": {
+				"from": 1277160,
+				"to": 1280120
+			},
+			"text": " First of all, comparing, let's say here, the BNG,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:20,120",
+				"to": "00:21:24,280"
+			},
+			"offsets": {
+				"from": 1280120,
+				"to": 1284280
+			},
+			"text": " one points (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:25,360",
+				"to": "00:21:28,640"
+			},
+			"offsets": {
+				"from": 1285360,
+				"to": 1288640
+			},
+			"text": " this is 95, 90% lower."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:28,640",
+				"to": "00:21:33,280"
+			},
+			"offsets": {
+				"from": 1288640,
+				"to": 1293280
+			},
+			"text": " So, in this case, one way I'm going to evaluate your projects"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:33,280",
+				"to": "00:21:35,880"
+			},
+			"offsets": {
+				"from": 1293280,
+				"to": 1295880
+			},
+			"text": " is your aspiration, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:35,880",
+				"to": "00:21:37,920"
+			},
+			"offsets": {
+				"from": 1295880,
+				"to": 1297920
+			},
+			"text": " So, when we evaluate your projects,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:42,000",
+				"to": "00:21:46,080"
+			},
+			"offsets": {
+				"from": 1302000,
+				"to": 1306080
+			},
+			"text": " make sure the Raster images that you use on your projects"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:46,080",
+				"to": "00:21:51,080"
+			},
+			"offsets": {
+				"from": 1306080,
+				"to": 1311080
+			},
+			"text": " all convert to web B with a compare."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:52,440",
+				"to": "00:21:55,600"
+			},
+			"offsets": {
+				"from": 1312440,
+				"to": 1315600
+			},
+			"text": " And for the tasks, in order to compare,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:59,320",
+				"to": "00:22:03,000"
+			},
+			"offsets": {
+				"from": 1319320,
+				"to": 1323000
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:03,000",
+				"to": "00:22:14,800"
+			},
+			"offsets": {
+				"from": 1323000,
+				"to": 1334800
+			},
+			"text": " So finally, uh, let's get to the SDG."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:14,800",
+				"to": "00:22:33,800"
+			},
+			"offsets": {
+				"from": 1334800,
+				"to": 1353800
+			},
+			"text": " Right, we're actually in the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:33,800",
+				"to": "00:22:44,560"
+			},
+			"offsets": {
+				"from": 1353800,
+				"to": 1364560
+			},
+			"text": " So SG told you, uh, this is all about myself on the left side, you see how SG is presented"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:44,560",
+				"to": "00:22:46,520"
+			},
+			"offsets": {
+				"from": 1364560,
+				"to": 1366520
+			},
+			"text": " in the format of visual."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:46,520",
+				"to": "00:22:50,080"
+			},
+			"offsets": {
+				"from": 1366520,
+				"to": 1370080
+			},
+			"text": " This is how it's going to be rendered on the right side."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:50,080",
+				"to": "00:22:53,160"
+			},
+			"offsets": {
+				"from": 1370080,
+				"to": 1373160
+			},
+			"text": " This is the code for SVG, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:53,160",
+				"to": "00:22:59,760"
+			},
+			"offsets": {
+				"from": 1373160,
+				"to": 1379760
+			},
+			"text": " If you use Adobe Illustrator, if you export your vector file, you actually can try to"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:59,760",
+				"to": "00:23:02,560"
+			},
+			"offsets": {
+				"from": 1379760,
+				"to": 1382560
+			},
+			"text": " open this vector file that you expert in SVG."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:02,560",
+				"to": "00:23:05,160"
+			},
+			"offsets": {
+				"from": 1382560,
+				"to": 1385160
+			},
+			"text": " You can drag and drop to the VS code."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:05,160",
+				"to": "00:23:21,040"
+			},
+			"offsets": {
+				"from": 1385160,
+				"to": 1401040
+			},
+			"text": " And when you open it, right, you actually see SVG code."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:21,040",
+				"to": "00:23:24,720"
+			},
+			"offsets": {
+				"from": 1401040,
+				"to": 1404720
+			},
+			"text": " So for example, let's actually say I go to the any website."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:24,720",
+				"to": "00:23:50,040"
+			},
+			"offsets": {
+				"from": 1404720,
+				"to": 1430040
+			},
+			"text": " I go SVG icon."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:50,040",
+				"to": "00:23:51,040"
+			},
+			"offsets": {
+				"from": 1430040,
+				"to": 1431040
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:51,040",
+				"to": "00:24:06,240"
+			},
+			"offsets": {
+				"from": 1431040,
+				"to": 1446240
+			},
+			"text": " For example, I go with, uh, let's see, let's find something."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:06,240",
+				"to": "00:24:28,920"
+			},
+			"offsets": {
+				"from": 1446240,
+				"to": 1468920
+			},
+			"text": " Okay, SVG now, this file."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:28,920",
+				"to": "00:24:34,440"
+			},
+			"offsets": {
+				"from": 1468920,
+				"to": 1474440
+			},
+			"text": " So this file SVG file, as you can see the icon."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:34,440",
+				"to": "00:24:45,560"
+			},
+			"offsets": {
+				"from": 1474440,
+				"to": 1485560
+			},
+			"text": " I just go drag and drop into the VS code."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:45,560",
+				"to": "00:25:03,000"
+			},
+			"offsets": {
+				"from": 1485560,
+				"to": 1503000
+			},
+			"text": " Okay, here we go."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:03,000",
+				"to": "00:25:04,120"
+			},
+			"offsets": {
+				"from": 1503000,
+				"to": 1504120
+			},
+			"text": " Here we go."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:04,120",
+				"to": "00:25:06,680"
+			},
+			"offsets": {
+				"from": 1504120,
+				"to": 1506680
+			},
+			"text": " You see, this is the code for SVG."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:06,680",
+				"to": "00:25:08,800"
+			},
+			"offsets": {
+				"from": 1506680,
+				"to": 1508800
+			},
+			"text": " This is how it looks like."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:08,800",
+				"to": "00:25:14,600"
+			},
+			"offsets": {
+				"from": 1508800,
+				"to": 1514600
+			},
+			"text": " And if you look closer, you actually will identify one thing."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:14,600",
+				"to": "00:25:22,440"
+			},
+			"offsets": {
+				"from": 1514600,
+				"to": 1522440
+			},
+			"text": " It's exactly look like an HTML."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:22,440",
+				"to": "00:25:30,280"
+			},
+			"offsets": {
+				"from": 1522440,
+				"to": 1530280
+			},
+			"text": " You see, you have opening tag, you have closing tag, you have nested."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:30,280",
+				"to": "00:25:34,840"
+			},
+			"offsets": {
+				"from": 1530280,
+				"to": 1534840
+			},
+			"text": " Tags also inside."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:34,840",
+				"to": "00:25:40,880"
+			},
+			"offsets": {
+				"from": 1534840,
+				"to": 1540880
+			},
+			"text": " And the most important that you have the attributes over here, which consists of the property"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:40,880",
+				"to": "00:26:01,520"
+			},
+			"offsets": {
+				"from": 1540880,
+				"to": 1561520
+			},
+			"text": " and the value."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:01,520",
+				"to": "00:26:06,400"
+			},
+			"offsets": {
+				"from": 1561520,
+				"to": 1566400
+			},
+			"text": " And also the thing is, because it's exactly the structure is HTML."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:06,400",
+				"to": "00:26:11,480"
+			},
+			"offsets": {
+				"from": 1566400,
+				"to": 1571480
+			},
+			"text": " So it means that it also could apply the styles or in this case CSS, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:26:11,480",
+				"to": "00:26:16,800"
+			},
+			"offsets": {
+				"from": 1571480,
+				"to": 1576800
+			},
+			"text": " So for example, the color, the opacity, like also like the transformation to have a certain"
+		},
+		{
+			"timestamps": {
+				"from": "00:26:16,800",
+				"to": "00:26:17,800"
+			},
+			"offsets": {
+				"from": 1576800,
+				"to": 1577800
+			},
+			"text": " degree, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:26:17,800",
+				"to": "00:26:41,120"
+			},
+			"offsets": {
+				"from": 1577800,
+				"to": 1601120
+			},
+			"text": " So these ones are CSS rules."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:41,120",
+				"to": "00:26:50,760"
+			},
+			"offsets": {
+				"from": 1601120,
+				"to": 1610760
+			},
+			"text": " So in this case, if we know that this structure of SVG is exactly as an HTML, so nothing is"
+		},
+		{
+			"timestamps": {
+				"from": "00:26:50,760",
+				"to": "00:26:55,080"
+			},
+			"offsets": {
+				"from": 1610760,
+				"to": 1615080
+			},
+			"text": " stopping us, to be honest, to have created our own visuals."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:55,080",
+				"to": "00:27:03,940"
+			},
+			"offsets": {
+				"from": 1615080,
+				"to": 1623940
+			},
+			"text": " Let's say project 6."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:03,940",
+				"to": "00:27:33,160"
+			},
+			"offsets": {
+				"from": 1623940,
+				"to": 1653160
+			},
+			"text": " All right, so I create index.html, HTML, so header, may, and footer, then I have a container"
+		},
+		{
+			"timestamps": {
+				"from": "00:27:33,160",
+				"to": "00:27:34,160"
+			},
+			"offsets": {
+				"from": 1653160,
+				"to": 1654160
+			},
+			"text": " inside."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:34,160",
+				"to": "00:27:39,680"
+			},
+			"offsets": {
+				"from": 1654160,
+				"to": 1659680
+			},
+			"text": " I typed in the type SVG as a tag, we'll see."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:39,680",
+				"to": "00:27:48,460"
+			},
+			"offsets": {
+				"from": 1659680,
+				"to": 1668460
+			},
+			"text": " All right, then if you come in back, you basically can create the same exact thing by providing"
+		},
+		{
+			"timestamps": {
+				"from": "00:27:48,460",
+				"to": "00:27:53,920"
+			},
+			"offsets": {
+				"from": 1668460,
+				"to": 1673920
+			},
+			"text": " the width as an attribute and all the other rules that are going to break down."
+		},
+		{
+			"timestamps": {
+				"from": "00:27:53,920",
+				"to": "00:28:18,100"
+			},
+			"offsets": {
+				"from": 1673920,
+				"to": 1698100
+			},
+			"text": " So for example, here, if I exactly type, like here, then we have inside width, line, can"
+		},
+		{
+			"timestamps": {
+				"from": "00:28:18,100",
+				"to": "00:28:30,460"
+			},
+			"offsets": {
+				"from": 1698100,
+				"to": 1710460
+			},
+			"text": " be self-course intact, okay?"
+		},
+		{
+			"timestamps": {
+				"from": "00:28:30,460",
+				"to": "00:28:31,980"
+			},
+			"offsets": {
+				"from": 1710460,
+				"to": 1711980
+			},
+			"text": " So it's self-course intact."
+		},
+		{
+			"timestamps": {
+				"from": "00:28:31,980",
+				"to": "00:28:54,840"
+			},
+			"offsets": {
+				"from": 1711980,
+				"to": 1734840
+			},
+			"text": " Inside a rectangle, I have field, then we have width of 20, height of 20, then we have"
+		},
+		{
+			"timestamps": {
+				"from": "00:28:54,840",
+				"to": "00:29:02,440"
+			},
+			"offsets": {
+				"from": 1734840,
+				"to": 1742440
+			},
+			"text": " line stroke."
+		},
+		{
+			"timestamps": {
+				"from": "00:29:02,440",
+				"to": "00:29:05,440"
+			},
+			"offsets": {
+				"from": 1742440,
+				"to": 1745440
+			},
+			"text": " I save it."
+		},
+		{
+			"timestamps": {
+				"from": "00:29:05,440",
+				"to": "00:29:31,440"
+			},
+			"offsets": {
+				"from": 1745440,
+				"to": 1771440
+			},
+			"text": " Okay, so."
+		},
+		{
+			"timestamps": {
+				"from": "00:29:31,440",
+				"to": "00:29:49,440"
+			},
+			"offsets": {
+				"from": 1771440,
+				"to": 1789440
+			},
+			"text": " So right now, basically the code that I just wrote over here, you see, for the SVG instead."
+		},
+		{
+			"timestamps": {
+				"from": "00:29:49,440",
+				"to": "00:30:18,440"
+			},
+			"offsets": {
+				"from": 1789440,
+				"to": 1818440
+			},
+			"text": " So we have the SVG, we have the width of 20, right? So the entire width is going to be 20, right, the entire like box of 20 inside of the box will have rectangle of yellow color with the width 20 and height 20."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:18,440",
+				"to": "00:30:23,440"
+			},
+			"offsets": {
+				"from": 1818440,
+				"to": 1823440
+			},
+			"text": " So it's going to draw a rectangle over here like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:23,440",
+				"to": "00:30:29,440"
+			},
+			"offsets": {
+				"from": 1823440,
+				"to": 1829440
+			},
+			"text": " And then we have a line with a stroke color of black."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:29,440",
+				"to": "00:30:42,440"
+			},
+			"offsets": {
+				"from": 1829440,
+				"to": 1842440
+			},
+			"text": " Right, this is the black color. And then we have two points. We'll have points x1, y1, x2, and y2, right, because this is the coordinates over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:42,440",
+				"to": "00:30:50,440"
+			},
+			"offsets": {
+				"from": 1842440,
+				"to": 1850440
+			},
+			"text": " The coordinates starts with the beginning of SVG. So our SVG starts here, as you remember, this is the default style, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:30:50,440",
+				"to": "00:30:59,440"
+			},
+			"offsets": {
+				"from": 1850440,
+				"to": 1859440
+			},
+			"text": " If we remove like the margin zero padding zero, this won't be there. So just in case, let's actually do it. So you won't be confused."
+		},
+		{
+			"timestamps": {
+				"from": "00:30:59,440",
+				"to": "00:31:16,440"
+			},
+			"offsets": {
+				"from": 1859440,
+				"to": 1876440
+			},
+			"text": " So I create a CSS style. Then I do margin zero padding zero box size and border box."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:16,440",
+				"to": "00:31:23,440"
+			},
+			"offsets": {
+				"from": 1876440,
+				"to": 1883440
+			},
+			"text": " And then I link here."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:23,440",
+				"to": "00:31:38,440"
+			},
+			"offsets": {
+				"from": 1883440,
+				"to": 1898440
+			},
+			"text": " Here. So we don't have any default styles. And now if we come back here and read the SVG, when you create the SVG here, it basically creates from the point of the coordinates."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:38,440",
+				"to": "00:31:45,440"
+			},
+			"offsets": {
+				"from": 1898440,
+				"to": 1905440
+			},
+			"text": " Right now we're dealing with the two dimensions, right? So we have x and we have y."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:45,440",
+				"to": "00:31:54,440"
+			},
+			"offsets": {
+				"from": 1905440,
+				"to": 1914440
+			},
+			"text": " So, and our coding starts from the left top corner. So our zero zeros got me all the way here, all the way here. Right."
+		},
+		{
+			"timestamps": {
+				"from": "00:31:54,440",
+				"to": "00:32:01,440"
+			},
+			"offsets": {
+				"from": 1914440,
+				"to": 1921440
+			},
+			"text": " So in this case, when you create a rectangle, you start creating rectangle from zero zero."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:01,440",
+				"to": "00:32:07,440"
+			},
+			"offsets": {
+				"from": 1921440,
+				"to": 1927440
+			},
+			"text": " Then you give it the width of 20 and the height of 20 pixels. Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:07,440",
+				"to": "00:32:14,440"
+			},
+			"offsets": {
+				"from": 1927440,
+				"to": 1934440
+			},
+			"text": " And give it the color of yellow. The same goes for the line. You have two points x1, y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:14,440",
+				"to": "00:32:23,440"
+			},
+			"offsets": {
+				"from": 1934440,
+				"to": 1943440
+			},
+			"text": " You start from the top right left corner zero zeros here. So the first point you're going to put here."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:23,440",
+				"to": "00:32:35,440"
+			},
+			"offsets": {
+				"from": 1943440,
+				"to": 1955440
+			},
+			"text": " And then second point is x to y2. So x2 is going to be 20 here and y2 here. So you put the second point here and they're going to be connected."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:35,440",
+				"to": "00:32:44,440"
+			},
+			"offsets": {
+				"from": 1955440,
+				"to": 1964440
+			},
+			"text": " Okay, then let's take a look at the SVG. Its origin is based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:44,440",
+				"to": "00:32:49,440"
+			},
+			"offsets": {
+				"from": 1964440,
+				"to": 1969440
+			},
+			"text": " You don't really have to know. As long as you know where the starting point is."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:49,440",
+				"to": "00:32:52,440"
+			},
+			"offsets": {
+				"from": 1969440,
+				"to": 1972440
+			},
+			"text": " And then its point of view is its length."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:52,440",
+				"to": "00:32:55,440"
+			},
+			"offsets": {
+				"from": 1972440,
+				"to": 1975440
+			},
+			"text": " The length you set is just right."
+		},
+		{
+			"timestamps": {
+				"from": "00:32:55,440",
+				"to": "00:33:04,440"
+			},
+			"offsets": {
+				"from": 1975440,
+				"to": 1984440
+			},
+			"text": " Okay, so for example, when we usually draw this curve, it's all based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:04,440",
+				"to": "00:33:10,440"
+			},
+			"offsets": {
+				"from": 1984440,
+				"to": 1990440
+			},
+			"text": " Okay, so for example, when we draw this curve, it's all based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:10,440",
+				"to": "00:33:15,440"
+			},
+			"offsets": {
+				"from": 1990440,
+				"to": 1995440
+			},
+			"text": " So it's all based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:15,440",
+				"to": "00:33:23,440"
+			},
+			"offsets": {
+				"from": 1995440,
+				"to": 2003440
+			},
+			"text": " So for example, when we draw this curve, it's all based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:23,440",
+				"to": "00:33:26,440"
+			},
+			"offsets": {
+				"from": 2003440,
+				"to": 2006440
+			},
+			"text": " It's all based on the coordinates of x0 and y1."
+		},
+		{
+			"timestamps": {
+				"from": "00:33:26,490",
+				"to": "00:33:30,410"
+			},
+			"offsets": {
+				"from": 2006490,
+				"to": 2010410
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:30,410",
+				"to": "00:33:34,570"
+			},
+			"offsets": {
+				"from": 2010410,
+				"to": 2014570
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:34,570",
+				"to": "00:33:38,570"
+			},
+			"offsets": {
+				"from": 2014570,
+				"to": 2018570
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:38,570",
+				"to": "00:33:42,490"
+			},
+			"offsets": {
+				"from": 2018570,
+				"to": 2022490
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:42,490",
+				"to": "00:33:46,410"
+			},
+			"offsets": {
+				"from": 2022490,
+				"to": 2026410
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:46,460",
+				"to": "00:33:50,300"
+			},
+			"offsets": {
+				"from": 2026460,
+				"to": 2030300
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:50,300",
+				"to": "00:33:54,140"
+			},
+			"offsets": {
+				"from": 2030300,
+				"to": 2034140
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:54,140",
+				"to": "00:33:58,060"
+			},
+			"offsets": {
+				"from": 2034140,
+				"to": 2038060
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:33:58,060",
+				"to": "00:34:02,060"
+			},
+			"offsets": {
+				"from": 2038060,
+				"to": 2042060
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:34:02,060",
+				"to": "00:34:05,980"
+			},
+			"offsets": {
+				"from": 2042060,
+				"to": 2045980
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:34:05,980",
+				"to": "00:34:09,900"
+			},
+			"offsets": {
+				"from": 2045980,
+				"to": 2049900
+			},
+			"text": " (speaking in foreign language)"
+		},
+		{
+			"timestamps": {
+				"from": "00:34:09,900",
+				"to": "00:34:18,300"
+			},
+			"offsets": {
+				"from": 2049900,
+				"to": 2058300
+			},
+			"text": " y is the first point, x is the first point, y is the second point, x is the second point."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:18,300",
+				"to": "00:34:26,520"
+			},
+			"offsets": {
+				"from": 2058300,
+				"to": 2066520
+			},
+			"text": " y is the second point, y is the second point, y is the second point, y is the second point, y is the second point."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:26,520",
+				"to": "00:34:30,300"
+			},
+			"offsets": {
+				"from": 2066520,
+				"to": 2070300
+			},
+			"text": " y is the second point, y is the second point, y is the second point, y is the second point, y is the second point, y is the second point."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:30,300",
+				"to": "00:34:33,800"
+			},
+			"offsets": {
+				"from": 2070300,
+				"to": 2073800
+			},
+			"text": " y is the second point, y is the second point, y is the second point, y is the second point."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:33,800",
+				"to": "00:34:36,680"
+			},
+			"offsets": {
+				"from": 2073800,
+				"to": 2076680
+			},
+			"text": " So, in the end, we can see that the second point is 20."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:36,680",
+				"to": "00:34:44,920"
+			},
+			"offsets": {
+				"from": 2076680,
+				"to": 2084920
+			},
+			"text": " Okay. So, right now, before we proceed to the other path."
+		},
+		{
+			"timestamps": {
+				"from": "00:34:44,920",
+				"to": "00:35:04,260"
+			},
+			"offsets": {
+				"from": 2084920,
+				"to": 2104260
+			},
+			"text": " We were to practice the test is going to draw."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:04,260",
+				"to": "00:35:14,000"
+			},
+			"offsets": {
+				"from": 2104260,
+				"to": 2114000
+			},
+			"text": " Okay. So, this is the code. I'm going to leave it here, people to come to the board."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:14,000",
+				"to": "00:35:21,300"
+			},
+			"offsets": {
+				"from": 2114000,
+				"to": 2121300
+			},
+			"text": " And we're going to get like more complex things like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:21,300",
+				"to": "00:35:27,600"
+			},
+			"offsets": {
+				"from": 2121300,
+				"to": 2127600
+			},
+			"text": " Okay. So, right now, the one thing that you need to know in order to make everything correct."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:27,600",
+				"to": "00:35:37,760"
+			},
+			"offsets": {
+				"from": 2127600,
+				"to": 2137760
+			},
+			"text": " In terms of the attributes goes x, y, width, and height. So, this is four things that you actually need to work with in order to create something like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:37,760",
+				"to": "00:35:52,720"
+			},
+			"offsets": {
+				"from": 2137760,
+				"to": 2152720
+			},
+			"text": " Okay. So, right now, your main task is open your or the HTML file and try to create this like over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:35:52,720",
+				"to": "00:36:06,240"
+			},
+			"offsets": {
+				"from": 2152720,
+				"to": 2166240
+			},
+			"text": " You launch it if everything's good, then we can continue to do our exercise."
+		},
+		{
+			"timestamps": {
+				"from": "00:36:06,240",
+				"to": "00:36:27,360"
+			},
+			"offsets": {
+				"from": 2166240,
+				"to": 2187360
+			},
+			"text": " Okay. Okay. And we're at the 30."
+		},
+		{
+			"timestamps": {
+				"from": "00:36:27,360",
+				"to": "00:36:55,360"
+			},
+			"offsets": {
+				"from": 2187360,
+				"to": 2215360
+			},
+			"text": " So, the first thing that you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:36:55,360",
+				"to": "00:37:11,360"
+			},
+			"offsets": {
+				"from": 2215360,
+				"to": 2231360
+			},
+			"text": " So, this is the first thing that you need to do in order to create something like this is the first thing you need to do in order to create something like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:37:11,360",
+				"to": "00:37:27,360"
+			},
+			"offsets": {
+				"from": 2231360,
+				"to": 2247360
+			},
+			"text": " So, this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this."
+		}
+	]
+}

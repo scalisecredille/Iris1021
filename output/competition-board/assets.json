@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hero",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\hero.jpg",
+    "width": 1672,
+    "height": 941,
+    "source": "C:/Users/LinJiachun/.codex/generated_images/01a19d1d-951f-7532-a1c8-def615a01da4/exec-a5688f7e-b718-4465-9595-12fa80950990.png"
+  },
+  {
+    "id": "night",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\night.jpg",
+    "width": 1100,
+    "height": 619,
+    "source": "黑石号视觉示意/低饱和无字分层版/01-夜航首页/00-完整无字图.png"
+  },
+  {
+    "id": "hall",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\hall.jpg",
+    "width": 1000,
+    "height": 563,
+    "source": "end work/assets/dfc9826ac709879b1686ab74ef9c5ec762ea6c22.webp"
+  },
+  {
+    "id": "poetry",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\poetry.png",
+    "width": 309,
+    "height": 476,
+    "source": "end work/images/poetry/extracted/heart-one-vessel.webp"
+  },
+  {
+    "id": "poetry2",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\poetry2.png",
+    "width": 425,
+    "height": 698,
+    "source": "end work/images/poetry/extracted/broken-vessel.webp"
+  },
+  {
+    "id": "birdvessel",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\birdvessel.png",
+    "width": 420,
+    "height": 698,
+    "source": "end work/images/birds/extracted/bird-ewer-vessel.webp"
+  },
+  {
+    "id": "bird",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\bird.png",
+    "width": 650,
+    "height": 526,
+    "source": "end work/images/birds/refined/bird-ewer.png"
+  },
+  {
+    "id": "flower",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\flower.png",
+    "width": 400,
+    "height": 350,
+    "source": "end work/images/birds/refined/flower-bowl.png"
+  },
+  {
+    "id": "fish",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\fish.png",
+    "width": 400,
+    "height": 325,
+    "source": "end work/images/birds/refined/fish-bowl.png"
+  },
+  {
+    "id": "poem",
+    "file": "C:\\Users\\LinJiachun\\Desktop\\codex 铜官窑网页\\output\\competition-board\\poem.png",
+    "width": 400,
+    "height": 358,
+    "source": "end work/images/poetry/refined/heart-one.png"
+  }
+]

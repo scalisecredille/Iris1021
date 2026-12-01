@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>铜官窑 · 纹饰数字展厅</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/poetry.css">
+    <link rel="stylesheet" href="css/home-original.css">
+    <script src="js/home-original.js" defer></script>
+    <script src="js/poetry.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a class="brand" href="#top"><img src="images/home/b1d980959c1f47bddfdd13e23e23f85b6bb246f7.webp" alt="铜官窑" width="71" height="71"><span>Tongguan Kiln</span></a>
+      <button class="header__menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav class="header__nav" id="navigation" aria-label="Main navigation">
+        <ul class="header__links">
+          <li><a href="#exhibitions">Digital Exhibition Hall</a></li>
+          <li><a href="#patterns">Pattern data</a></li>
+          <li><a href="#workshop">Creative Workshop</a></li>
+          <li><a href="#porcelain-road">Exploring the Porcelain Road</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-button" type="button" id="search-open" aria-label="Search patterns"><img src="images/home/dd15c59c6ee8d7bcdbe665c565e26884db2d7253.webp" alt="" width="34" height="33"></button>
+        <button class="icon-button" type="button" data-account aria-label="My account"><img src="images/home/27ad3ad8d239e1e6f964e8191655899bee3539ca.webp" alt="" width="42" height="42"></button>
+        <button class="button button--login" type="button" data-account>Log in</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero__title" id="hero-title">Patterns<br>of Tongguan</h1>
+      <ul class="hero__galleries" aria-label="Choose a motif gallery">
+        <li class="hero__gallery hero__gallery--bird"><a href="#bird"><span>Bird<br>&amp;<br>Flower<br>Motif<br>Gallery</span><i>01</i></a></li>
+        <li class="hero__gallery hero__gallery--poetry"><a href="#poetic-inscriptions"><span>Poetry<br>&amp;<br>Text<br>Motif<br>Gallery</span><i>02</i></a></li>
+        <li class="hero__gallery hero__gallery--figure"><a href="#figure"><span>Figure<br>Motif<br>Gallery</span><i>03</i></a></li>
+        <li class="hero__gallery hero__gallery--geometric"><a href="#geometric"><span>Geometric<br>Motif Gallery</span><i>04</i></a></li>
+        <li class="hero__gallery hero__gallery--vessel"><a href="#vessel"><span>Vessel<br>Motif Gallery</span><i>05</i></a></li>
+      </ul>
+      <p class="hero__prompt">Please click on the exhibition hall you want to go to</p>
+    </section>
+    <!-- 诗词纹数字展厅：Flex 主布局，独立 PNG 题字层与原生 JavaScript 交互 -->
+    <section class="poetry-hall" id="poetic-inscriptions" lang="zh-CN" aria-labelledby="inscription-title">
+        <nav class="hall-nav" aria-label="诗词纹展厅导航">
+            <a class="hall-brand" href="#top"><span class="hall-brand__seal">诗</span><span>铜 官 窑<small>TONGGUAN KILN</small></span></a>
+            <div class="hall-nav__links">
+                <a href="#poetry-explore">探索 <span>EXPLORE</span></a>
+                <a href="#poetry-extraction">纹样 <span>PATTERNS</span></a>
+                <button type="button" data-open-collection>收藏 <span>COLLECTION · <b data-collection-count>0</b></span></button>
+            </div>
+        </nav>
+
+        <header class="hall-intro">
+            <div class="hall-intro__number">03<span></span></div>
+            <div class="hall-intro__copy">
+                <h2 id="inscription-title">诗词纹</h2>
+                <p class="hall-eyebrow">POETIC INSCRIPTION</p>
+                <p class="hall-intro__description">唐人将诗意写入瓷器，<br>让器物成为流动的文学。</p>
+                <p class="hall-intro__english">Poetry written on ceramics,<br>carrying memories across a thousand years.</p>
+            </div>
+            <p class="hall-motto">一器一诗<br>字里行间<br>是生活的风雅。<small>A VERSE ON A VESSEL<br>A VOICE THROUGH TIME</small></p>
+        </header>
+
+        <div class="hall-explore" id="poetry-explore">
+            <p class="hall-explore__instruction"><span class="hall-light-dot"></span>移动光束，寻找器物上的诗意 <span>/ HOVER TO DISCOVER · CLICK TO EXTRACT</span></p>
+            <div class="hall-artifacts">
+            <button class="artifact" type="button" data-artifact="broken" aria-label="探索并提取残口诗文壶的题字" aria-pressed="false">
+                <span class="artifact__number">01 / PT-001</span>
+                <span class="artifact__stage">
+                    <img class="artifact__body" src="images/poetry/extracted/broken-vessel.png" alt="残口诗文壶，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/extracted/broken-vessel.png" alt="">
+                    <img class="artifact__inscription" src="images/poetry/extracted/broken-gold-aligned.png" alt="">
+                    <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
+                </span>
+                <span class="artifact__plinth"><span>残口诗文壶</span><small>POETIC INSCRIPTION</small></span>
+            </button>
+            <button class="artifact" type="button" data-artifact="bowl" aria-label="探索并提取诗文碗的题字" aria-pressed="false">
+                <span class="artifact__number">02 / PT-002</span>
+                <span class="artifact__stage">
+                    <img class="artifact__body" src="images/poetry/extracted/bowl-vessel.png" alt="诗文碗，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/extracted/bowl-vessel.png" alt="">
+                    <img class="artifact__inscription" src="images/poetry/extracted/bowl-gold-aligned.png" alt="">
+                    <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
+                </span>
+                <span class="artifact__plinth"><span>诗文碗</span><small>POETIC INSCRIPTION</small></span>
+            </button>
+            <button class="artifact artifact--featured" type="button" data-artifact="museum" aria-label="探索并提取馆藏诗文执壶的题字" aria-pressed="false">
+                <span class="artifact__number">03 / PT-003</span>
+                <span class="artifact__stage">
+                    <img class="artifact__body" src="images/poetry/extracted/museum-vessel.png" alt="馆藏诗文执壶，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/extracted/museum-vessel.png" alt="">
+                    <img class="artifact__inscription" src="images/poetry/extracted/museum-gold-aligned.png" alt="">
+                    <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
+                </span>
+                <span class="artifact__plinth"><span>馆藏诗文执壶</span><small>POETIC INSCRIPTION</small></span>
+            </button>
+            <button class="artifact" type="button" data-artifact="heart-one" aria-label="探索并提取方寸心诗文壶 · 侧视的题字" aria-pressed="false">
+                <span class="artifact__number">04 / PT-004</span>
+                <span class="artifact__stage">
+                    <img class="artifact__body" src="images/poetry/extracted/heart-one-vessel.png" alt="方寸心诗文壶 · 侧视，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/extracted/heart-one-vessel.png" alt="">
+                    <img class="artifact__inscription" src="images/poetry/extracted/heart-one-gold-aligned.png" alt="">
+                    <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
+                </span>
+                <span class="artifact__plinth"><span>方寸心诗文壶 · 侧视</span><small>POETIC INSCRIPTION</small></span>
+            </button>
+            <button class="artifact" type="button" data-artifact="heart-two" aria-label="探索并提取方寸心诗文壶 · 正视的题字" aria-pressed="false">
+                <span class="artifact__number">05 / PT-005</span>
+                <span class="artifact__stage">
+                    <img class="artifact__body" src="images/poetry/extracted/heart-two-vessel.png" alt="方寸心诗文壶 · 正视，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/extracted/heart-two-vessel.png" alt="">
+                    <img class="artifact__inscription" src="images/poetry/extracted/heart-two-gold-aligned.png" alt="">
+                    <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
+                </span>
+                <span class="artifact__plinth"><span>方寸心诗文壶 · 正视</span><small>POETIC INSCRIPTION</small></span>
+            </button>
+            </div>
+            <p class="hall-source-note">展示编号为本站索引；后两件为同一诗文壶的不同视角。题字由原照片像素分离，未补写缺失笔画。</p>
+        </div>
+
+        <section class="extraction" id="poetry-extraction" aria-labelledby="extraction-title">
+            <div class="extraction__guide">
+                <p class="hall-eyebrow">THE DIGITAL ARCHIVE</p>
+                <h3 id="extraction-title">唤醒器上诗</h3>
+                <p class="extraction__subtitle">PATTERN EXTRACTION</p>
+                <ol class="extraction__steps">
+                    <li class="is-current" data-step="explore">01 <span>探索器物</span></li>
+                    <li data-step="discover">02 <span>发现笔迹</span></li>
+                    <li data-step="extract">03 <span>提取纹样</span></li>
+                    <li data-step="detail">04 <span>细节观察</span></li>
+                    <li data-step="save">05 <span>收藏纹样</span></li>
+                </ol>
+                <p class="extraction__status" role="status" aria-live="polite">将鼠标移到器物上，或用 Tab 选中后按 Enter。</p>
+            </div>
+
+            <div class="extraction__object">
+                <span class="archive-code" data-selected-code>PT-003</span>
+                <img data-selected-vessel src="images/poetry/extracted/museum-vessel.png" alt="馆藏诗文执壶">
+                <h4 data-selected-name>馆藏诗文执壶</h4>
+                <a class="hall-text-link" data-source-link href="images/poetry/ewer-museum.jpg">查看原始照片 ↗</a>
+            </div>
+
+            <div class="extraction__pattern">
+                <div class="pattern-controls" aria-label="题字显示方式">
+                    <button type="button" data-pattern-mode="gold" aria-pressed="true">金色显纹</button>
+                    <button type="button" data-pattern-mode="ink" aria-pressed="false">原色笔迹</button>
+                </div>
+                <div class="pattern-scan" data-pattern-scan>
+                    <span class="pattern-scan__corner pattern-scan__corner--tl"></span>
+                    <span class="pattern-scan__corner pattern-scan__corner--br"></span>
+                    <p class="pattern-scan__empty">等待唤醒<span>选择上方器物，提取真实题字</span></p>
+                    <img data-extracted-pattern alt="所选器物的透明题字纹样" hidden>
+                    <span class="pattern-scan__line" aria-hidden="true"></span>
+                </div>
+                <p class="pattern-provenance">PHOTO-DERIVED · 原像素分离<span>保留缺笔与磨损，不生成诗句</span></p>
+                <div class="archive-actions">
+                    <button class="archive-action" type="button" data-save-pattern disabled><span>＋ 收藏纹样</span><small>SAVE PATTERN</small></button>
+                    <a class="archive-action" data-download hidden download><span>↓ 下载透明纹样</span><small>TRANSPARENT PNG</small></a>
+                </div>
+            </div>
+
+            <div class="extraction__detail">
+                <h4>高清纹样展示 <span>↗</span></h4>
+                <p class="hall-eyebrow">PATTERN DETAILS</p>
+                <button class="detail-photo" type="button" data-open-detail aria-label="放大查看原照片中的笔触和釉面">
+                    <img data-detail-photo src="images/poetry/extracted/museum-detail.jpg" alt="馆藏诗文执壶题字局部原图">
+                    <span>＋ 数字放大镜</span>
+                </button>
+                <div class="detail-labels"><span>笔触 / BRUSHWORK</span><span>釉面 / GLAZE</span></div>
+                <h5>器物色谱</h5>
+                <div class="color-swatches" data-color-swatches></div>
+                <p class="hall-source-note">从所选照片的题字区域取色。釉面裂纹与光影可能残留于提取结果，可对照原图。</p>
+            </div>
+        </section>
+
+        <footer class="hall-footer"><a href="#top">← 返回首页</a><p>从器物中，唤醒千年诗意。</p><button type="button" data-open-collection>我的纹样档案 ↗</button></footer>
+        <noscript><p>请开启 JavaScript 以使用光束、题字提取和收藏功能。仍可点击“查看原始照片”浏览素材。</p></noscript>
+
+        <dialog class="hall-dialog" data-detail-dialog aria-labelledby="microscope-title">
+            <div class="hall-dialog__header"><div><p class="hall-eyebrow">DIGITAL MICROSCOPE</p><h3 id="microscope-title">笔触与釉面 · 原像素观察</h3></div><button type="button" data-close-dialog aria-label="关闭放大镜">×</button></div>
+            <label class="microscope-control">放大倍率 <input type="range" min="1" max="4" step="0.25" value="1" data-zoom><output data-zoom-value>1×</output></label>
+            <div class="microscope-view"><img data-zoom-image src="images/poetry/extracted/museum-detail.jpg" alt="原始题字区域，可滚动查看放大细节"></div>
+            <p class="hall-source-note">放大原始照片，不以 AI 补绘细节。放大后可滚动观察。</p>
+        </dialog>
+        <dialog class="hall-dialog" data-collection-dialog aria-labelledby="collection-title">
+            <div class="hall-dialog__header"><div><p class="hall-eyebrow">YOUR PERSONAL ARCHIVE</p><h3 id="collection-title">我的纹样档案</h3></div><button type="button" data-close-dialog aria-label="关闭收藏">×</button></div>
+            <p class="hall-source-note">收藏保存在当前浏览器中；也可以下载透明 PNG 留存。</p>
+            <div class="collection-list" data-collection-list></div>
+        </dialog>
+    </section>
+        <!-- 五类纹饰：卡片使用 Flex 换行排列 -->
+        <section class="content" id="patterns">
+            <p class="english">PATTERN GALLERY</p>
+            <h2>选择你的纹饰</h2>
+            <p>从不同的纹饰中，观察铜官窑的线条、色彩与故事。</p>
+            <div class="card-list">
+                <article class="card" id="bird">
+                    <a href="images/home/847e435c0c171e6feef356123be112d73661df54.webp"><img src="images/home/847e435c0c171e6feef356123be112d73661df54.webp" alt="花鸟纹展示图" loading="lazy"></a>
+                    <h3>花鸟纹</h3>
+                    <p>花枝、叶片与飞鸟相互呼应，展现自然之美。</p>
+                    <a class="text-link" href="images/home/847e435c0c171e6feef356123be112d73661df54.webp">查看展示图 →</a>
+                </article>
+                <article class="card">
+                    <a href="#poetic-inscriptions"><img src="images/home/310fd23bd6ce5f503b23599e6a365b22d2e27dfe.webp" alt="诗词纹展示图" loading="lazy"></a>
+                    <h3>诗词纹</h3>
+                    <p>文字落在器物上，留下书写的笔触与生活的诗意。</p>
+                    <a class="text-link" href="#poetic-inscriptions">进入诗词纹展厅 →</a>
+                </article>
+                <article class="card" id="figure">
+                    <a href="images/home/f913272b7f965457126927bc05f262e140fec89e.webp"><img src="images/home/f913272b7f965457126927bc05f262e140fec89e.webp" alt="人物纹展示图" loading="lazy"></a>
+                    <h3>人物纹</h3>
+                    <p>从人物的姿态、衣饰和画面组合中观察故事。</p>
+                    <a class="text-link" href="images/home/f913272b7f965457126927bc05f262e140fec89e.webp">查看展示图 →</a>
+                </article>
+                <article class="card" id="geometric">
+                    <a href="images/home/acb7f5d82e46e3b22746afa0fcbac36224fa10cb.webp"><img src="images/home/acb7f5d82e46e3b22746afa0fcbac36224fa10cb.webp" alt="几何纹展示图" loading="lazy"></a>
+                    <h3>几何纹</h3>
+                    <p>重复的线条与回旋的形状，构成装饰的节奏。</p>
+                    <a class="text-link" href="images/home/acb7f5d82e46e3b22746afa0fcbac36224fa10cb.webp">查看展示图 →</a>
+                </article>
+                <article class="card" id="vessel">
+                    <a href="images/home/2735dd2f35d316ca51ec2d0f419ef556f5561979.webp"><img src="images/home/2735dd2f35d316ca51ec2d0f419ef556f5561979.webp" alt="器物纹展示图" loading="lazy"></a>
+                    <h3>器物纹</h3>
+                    <p>欣赏器形与纹饰之间的配合。</p>
+                    <a class="text-link" href="images/home/2735dd2f35d316ca51ec2d0f419ef556f5561979.webp">查看展示图 →</a>
+                </article>
+            </div>
+        </section>
+        <!-- 专题展示：点击图片可直接查看大图 -->
+        <section class="content special" id="exhibitions">
+            <p class="english">SPECIAL EXHIBITIONS</p>
+            <h2>专题展示</h2>
+            <div class="card-list">
+                <article class="card">
+                    <a href="images/home/9e0543b3a72a604967e576e8a348e83d5467e6fe.webp"><img src="images/home/9e0543b3a72a604967e576e8a348e83d5467e6fe.webp" alt="花鸟专题展厅" loading="lazy"></a>
+                    <h3>花鸟专题展厅</h3>
+                    <p>观察花鸟纹饰在数字展厅中的呈现。</p>
+                </article>
+                <article class="card">
+                    <a href="images/home/10f48e5e0a64f3fb1c13683b79ce612953717fc7.webp"><img src="images/home/10f48e5e0a64f3fb1c13683b79ce612953717fc7.webp" alt="动物纹样图解" loading="lazy"></a>
+                    <h3>动物纹样图解</h3>
+                    <p>从动物轮廓和装饰线条中认识纹样。</p>
+                </article>
+                <article class="card">
+                    <a href="images/home/7dea2f644cc13253919f977cb68df1aaf843ae01.webp"><img src="images/home/7dea2f644cc13253919f977cb68df1aaf843ae01.webp" alt="纹样提取图解" loading="lazy"></a>
+                    <h3 id="workshop">纹样提取图解</h3>
+                    <p>从器物照片出发，观察纹样的轮廓和色彩。</p>
+                </article>
+                <article class="card">
+                    <a href="images/home/bb9d6415966e0b0c6fcf92502289564c8571cebf.webp"><img src="images/home/bb9d6415966e0b0c6fcf92502289564c8571cebf.webp" alt="展厅空间陈列" loading="lazy"></a>
+                    <h3>展厅空间陈列</h3>
+                    <p>查看展板、器物与灯光组成的陈列空间。</p>
+                </article>
+                <article class="card">
+                    <a href="images/home/d4556a4eb4d6c186bc91519c4a4713815d2f9570.webp"><img src="images/home/d4556a4eb4d6c186bc91519c4a4713815d2f9570.webp" alt="人物纹样分析" loading="lazy"></a>
+                    <h3>人物纹样分析</h3>
+                    <p>结合图解，观察人物纹样的构图细节。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer" id="porcelain-road">
+        <img src="images/home/be3d156fb2dfe89731e4189d49645105a946ca11.webp" alt="从窑火到海洋，铜官窑连接世界" loading="lazy">
+        <p>铜官窑纹饰数字展厅 · 从器物中唤醒千年诗意</p>
+        <a href="#top">返回顶部 ↑</a>
+    </footer>
+  <dialog class="dialog" id="detail-dialog" aria-labelledby="detail-title"><button class="dialog__close" type="button" aria-label="Close dialog">×</button><h2 id="detail-title"></h2><img class="dialog__image" id="detail-image" alt=""><p class="dialog__description" id="detail-description"></p></dialog>
+  <dialog class="dialog dialog--search" id="search-dialog" aria-labelledby="search-title"><button class="dialog__close" type="button" aria-label="Close search">×</button><h2 id="search-title">Search patterns · 搜索纹样</h2><form id="search-form"><label for="search-input">Keyword / 关键词</label><div class="search"><input id="search-input" type="search" placeholder="花鸟、诗词、人物…" autocomplete="off"><button class="button" type="submit">Search</button></div></form><ul class="search__results" id="search-results" aria-live="polite"></ul></dialog>
+</body>
+</html>

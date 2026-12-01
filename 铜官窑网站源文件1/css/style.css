@@ -1,0 +1,116 @@
+
+body {
+    margin: 0;
+    background-color: #171714;
+    color: #e5dcc8;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+h1 {font-size: 28px;}
+
+h2 {color: #d9bd80;
+    font-size: 26px;
+    margin: 0 0 20px;}
+
+h3 {color: #d9bd80;
+    font-size: 20px;}
+
+p { line-height: 1.8;}
+
+a {color: #e5dcc8;}
+
+
+.header {display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #24231e;}
+
+.logo {width: 70px;
+    margin: 0 20px 0 0;}
+
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    background-color: #353126;
+}
+
+
+.main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 40px 0;
+    border-bottom: 1px solid #514936;
+}
+
+.banner {
+    width: 100%;
+}
+
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 0;
+}
+
+.intro-title {
+    width: 40%;
+    line-height: 1.8;
+}
+
+.intro-text {
+    width: 55%;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.card {
+    width: 28%;
+    padding: 1%;
+    background-color: #28261f;
+    border: 1px solid #514936;
+}
+
+.card-image {
+    width: 100%;
+}
+
+.study {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.study-image {
+    width: 48%;
+}
+
+.study-text {
+    width: 45%;
+}
+
+li {
+    margin: 15px 0;
+    line-height: 1.8;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px 0;
+    background-color: #24231e;
+}

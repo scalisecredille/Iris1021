@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bird-ewer",
+    "name": "花鸟纹执壶",
+    "code": "BF-001",
+    "source": "bird-ewer.jpg",
+    "colors": [
+      "#715a3d",
+      "#6a5235",
+      "#513b23",
+      "#7b6547"
+    ]
+  },
+  {
+    "id": "waterbird",
+    "name": "水鸟纹执壶",
+    "code": "BF-002",
+    "source": "waterbird.jpg",
+    "colors": [
+      "#9d8f5f",
+      "#3e371b",
+      "#1c190e",
+      "#685e34"
+    ]
+  },
+  {
+    "id": "cloud-jar",
+    "name": "褐绿彩云纹双耳罐",
+    "code": "BF-003",
+    "source": "cloud-jar.jpg",
+    "colors": [
+      "#8b693b",
+      "#5f4023",
+      "#251a10",
+      "#b79c68"
+    ]
+  },
+  {
+    "id": "flower-bowl",
+    "name": "花叶纹碗",
+    "code": "BF-004",
+    "source": "flower-bowl.jpg",
+    "colors": [
+      "#e9e1cd",
+      "#93886b",
+      "#615138",
+      "#c3b89c"
+    ]
+  },
+  {
+    "id": "fish-bowl",
+    "name": "鱼纹盘",
+    "code": "BF-005",
+    "source": "fish-bowl.jpg",
+    "colors": [
+      "#9a8153",
+      "#8a7146",
+      "#69522f",
+      "#b6a17d"
+    ]
+  },
+  {
+    "id": "leaf-bowl",
+    "name": "卷草花叶纹碗",
+    "code": "BF-006",
+    "source": "leaf-bowl.jpg",
+    "colors": [
+      "#7d6142",
+      "#af9472",
+      "#927654",
+      "#533d27"
+    ]
+  }
+]

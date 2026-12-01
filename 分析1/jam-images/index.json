@@ -1,0 +1,6257 @@
+[
+  {
+    "number": 1,
+    "hash": "a1304e5977254d3d2bd47e48005de3cca569f67b",
+    "id": "5:246",
+    "name": "Screenshot 2026-09-07 at 08.28.46 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Schedule"
+    ],
+    "file": ".analysis-cache\\jam-images\\001.png",
+    "size": [
+      3308,
+      658
+    ]
+  },
+  {
+    "number": 2,
+    "hash": "3e361cbba94529e123dc9b6af202be2192770c68",
+    "id": "11:106",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project"
+    ],
+    "file": ".analysis-cache\\jam-images\\002.png",
+    "size": [
+      588,
+      588
+    ]
+  },
+  {
+    "number": 3,
+    "hash": "8f9cc4ea32a7124819b4f5ab34f3e9bf87014a4a",
+    "id": "11:110",
+    "name": "image 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project"
+    ],
+    "file": ".analysis-cache\\jam-images\\003.png",
+    "size": [
+      752,
+      564
+    ]
+  },
+  {
+    "number": 4,
+    "hash": "d2f64318c98dd8fd8dda24b20f00c0fe6a66eac9",
+    "id": "11:114",
+    "name": "image 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project"
+    ],
+    "file": ".analysis-cache\\jam-images\\004.png",
+    "size": [
+      1400,
+      789
+    ]
+  },
+  {
+    "number": 5,
+    "hash": "119e1e91aac1b31b802f36ba2d07652535994b4b",
+    "id": "11:118",
+    "name": "image 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project"
+    ],
+    "file": ".analysis-cache\\jam-images\\005.png",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "number": 6,
+    "hash": "5867d012fda65d19cebd7f084fa6372324d5dfb8",
+    "id": "11:122",
+    "name": "image 5",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project"
+    ],
+    "file": ".analysis-cache\\jam-images\\006.png",
+    "size": [
+      850,
+      428
+    ]
+  },
+  {
+    "number": 7,
+    "hash": "699b42acaa37af52a6cce35457bb40eebfb1e6c4",
+    "id": "11:144",
+    "name": "image 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\007.png",
+    "size": [
+      800,
+      800
+    ]
+  },
+  {
+    "number": 8,
+    "hash": "2d93afb89b1857d6dbd0b504934b4b63e8fb30be",
+    "id": "11:156",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\008.png",
+    "size": [
+      1280,
+      1280
+    ]
+  },
+  {
+    "number": 9,
+    "hash": "4d95fac8fd770b4c2d2b457307229b3f228d86be",
+    "id": "11:164",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\009.png",
+    "size": [
+      376,
+      531
+    ]
+  },
+  {
+    "number": 10,
+    "hash": "8dfe864bbc25bcd2856494a8c8589567d3c94dbf",
+    "id": "11:168",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\010.png",
+    "size": [
+      225,
+      225
+    ]
+  },
+  {
+    "number": 11,
+    "hash": "6ca6f006b1e4050769d0f14c4a56d2953bc332cd",
+    "id": "11:172",
+    "name": "image 11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\011.png",
+    "size": [
+      512,
+      507
+    ]
+  },
+  {
+    "number": 12,
+    "hash": "dcaf260a2ee81e0b4961d42ba04ab4276f83123e",
+    "id": "11:179",
+    "name": "image 12",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\012.png",
+    "size": [
+      447,
+      447
+    ]
+  },
+  {
+    "number": 13,
+    "hash": "84ad013d80e428faa3939c6ea7764bbf9d1eca74",
+    "id": "11:254",
+    "name": "image 13",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\013.png",
+    "size": [
+      320,
+      320
+    ]
+  },
+  {
+    "number": 14,
+    "hash": "89c5e88fa985bfb1f025684255c866593231f0bf",
+    "id": "11:261",
+    "name": "image 14",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\014.png",
+    "size": [
+      600,
+      600
+    ]
+  },
+  {
+    "number": 15,
+    "hash": "7e5e8e5c4610a8198f83d420d6585cc4748c45e5",
+    "id": "11:268",
+    "name": "image 15",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\015.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "number": 16,
+    "hash": "66c11f5fc71d3797c9c905c02c1bb4c083728793",
+    "id": "11:278",
+    "name": "image 16",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\016.png",
+    "size": [
+      447,
+      447
+    ]
+  },
+  {
+    "number": 17,
+    "hash": "4b0c295e9f82d2183ed1b9560bb0c60bc6d0d981",
+    "id": "11:469",
+    "name": "image 17",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Final Project",
+      "Requirements"
+    ],
+    "file": ".analysis-cache\\jam-images\\017.png",
+    "size": [
+      447,
+      447
+    ]
+  },
+  {
+    "number": 18,
+    "hash": "1ed7c485a512702097018d3aef31410fc290abc9",
+    "id": "774:204",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "2"
+    ],
+    "file": ".analysis-cache\\jam-images\\018.png",
+    "size": [
+      2670,
+      1780
+    ]
+  },
+  {
+    "number": 19,
+    "hash": "520139b5ffdc34bec0d96edb1788c2dc7fd31302",
+    "id": "774:256",
+    "name": "Screen Shot 2022-11-18 at 12.03 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "4"
+    ],
+    "file": ".analysis-cache\\jam-images\\019.png",
+    "size": [
+      1452,
+      108
+    ]
+  },
+  {
+    "number": 20,
+    "hash": "5c122ae510eebe9c3d3975a23fb1f3e14989f8c4",
+    "id": "774:264",
+    "name": "Screen Shot 2022-11-18 at 12.04 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "4"
+    ],
+    "file": ".analysis-cache\\jam-images\\020.png",
+    "size": [
+      1846,
+      108
+    ]
+  },
+  {
+    "number": 21,
+    "hash": "6841e7b97fe3ea1edd7cf739f4c23c9aaf419ebd",
+    "id": "775:280",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "5"
+    ],
+    "file": ".analysis-cache\\jam-images\\021.png",
+    "size": [
+      750,
+      333
+    ]
+  },
+  {
+    "number": 22,
+    "hash": "414bad00ead7676b1f14cfc22a9586ea01aac27b",
+    "id": "775:281",
+    "name": "Screen Shot 2022-11-18 at 12.32 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "5"
+    ],
+    "file": ".analysis-cache\\jam-images\\022.png",
+    "size": [
+      1400,
+      1108
+    ]
+  },
+  {
+    "number": 23,
+    "hash": "b817d447469dc0b59bdc99c341361bc34a353979",
+    "id": "775:300",
+    "name": "Screen Shot 2022-11-18 at 12.12 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "4.1"
+    ],
+    "file": ".analysis-cache\\jam-images\\023.png",
+    "size": [
+      1488,
+      298
+    ]
+  },
+  {
+    "number": 24,
+    "hash": "4f0417f992ece3d91e77e72d09f78ff1d92186e5",
+    "id": "775:316",
+    "name": "Screen Shot 2022-11-18 at 14.57 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "5.1"
+    ],
+    "file": ".analysis-cache\\jam-images\\024.png",
+    "size": [
+      3584,
+      2024
+    ]
+  },
+  {
+    "number": 25,
+    "hash": "78dfc1d61f4c5af5e7613eba799d135473bdab8a",
+    "id": "775:317",
+    "name": "Screen Shot 2022-11-21 at 10.53 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "5.1"
+    ],
+    "file": ".analysis-cache\\jam-images\\025.png",
+    "size": [
+      320,
+      322
+    ]
+  },
+  {
+    "number": 26,
+    "hash": "fc5a1660409a419fc97b88ee74f3070268131920",
+    "id": "775:334",
+    "name": "Screen Shot 2022-11-18 at 12.38 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6"
+    ],
+    "file": ".analysis-cache\\jam-images\\026.png",
+    "size": [
+      2826,
+      1210
+    ]
+  },
+  {
+    "number": 27,
+    "hash": "8076f5b55d1257561e0a2b52eb09a4066b902e07",
+    "id": "775:343",
+    "name": "Screen Shot 2022-11-18 at 12.41 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6.1"
+    ],
+    "file": ".analysis-cache\\jam-images\\027.png",
+    "size": [
+      656,
+      90
+    ]
+  },
+  {
+    "number": 28,
+    "hash": "9fa6e33e3ae6387e1719d98d566259617f2efc21",
+    "id": "775:349",
+    "name": "Screen Shot 2022-11-18 at 12.42 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6.2"
+    ],
+    "file": ".analysis-cache\\jam-images\\028.png",
+    "size": [
+      670,
+      100
+    ]
+  },
+  {
+    "number": 29,
+    "hash": "0f961f2d2871957f2ea807d7f3a4ac3727645235",
+    "id": "775:350",
+    "name": "Screen Shot 2022-11-18 at 12.42 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6.2"
+    ],
+    "file": ".analysis-cache\\jam-images\\029.png",
+    "size": [
+      366,
+      114
+    ]
+  },
+  {
+    "number": 30,
+    "hash": "4507fac485ca3bd64259a24955cd698cd2ca1b58",
+    "id": "775:357",
+    "name": "Screen Shot 2022-11-18 at 12.43 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6.3"
+    ],
+    "file": ".analysis-cache\\jam-images\\030.png",
+    "size": [
+      2796,
+      614
+    ]
+  },
+  {
+    "number": 31,
+    "hash": "a589228f0f315175c3cb3b858ddebfee237e06e6",
+    "id": "775:363",
+    "name": "Screen Shot 2022-11-18 at 12.43 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "6.4"
+    ],
+    "file": ".analysis-cache\\jam-images\\031.png",
+    "size": [
+      806,
+      306
+    ]
+  },
+  {
+    "number": 32,
+    "hash": "12e25d7049a707b4ff2303f5b14ad2a1b4ffb133",
+    "id": "775:369",
+    "name": "Screen Shot 2022-11-18 at 12.43 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "7"
+    ],
+    "file": ".analysis-cache\\jam-images\\032.png",
+    "size": [
+      670,
+      96
+    ]
+  },
+  {
+    "number": 33,
+    "hash": "10cd74ebf9bd4c882f158be6ac4624a74488ebe7",
+    "id": "775:370",
+    "name": "Screen Shot 2022-11-18 at 12.45 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "7"
+    ],
+    "file": ".analysis-cache\\jam-images\\033.png",
+    "size": [
+      804,
+      172
+    ]
+  },
+  {
+    "number": 34,
+    "hash": "421f41b3539f2c35e0e6ad64a245e1b0d55593ab",
+    "id": "775:443",
+    "name": "Screen Shot 2022-11-18 at 12.47 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "9"
+    ],
+    "file": ".analysis-cache\\jam-images\\034.png",
+    "size": [
+      2276,
+      110
+    ]
+  },
+  {
+    "number": 35,
+    "hash": "d077e6febfa16e262b69ac44b79ba4eb938fa46a",
+    "id": "775:445",
+    "name": "image 11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "9"
+    ],
+    "file": ".analysis-cache\\jam-images\\035.png",
+    "size": [
+      4000,
+      2200
+    ]
+  },
+  {
+    "number": 36,
+    "hash": "60d167ad95ce9e2390151c9e3ee1e93498acf9b1",
+    "id": "775:466",
+    "name": "image 65",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "10"
+    ],
+    "file": ".analysis-cache\\jam-images\\036.png",
+    "size": [
+      1400,
+      869
+    ]
+  },
+  {
+    "number": 37,
+    "hash": "091792b0aa5f0fabe105cc9e420d1140638783a0",
+    "id": "775:471",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "11"
+    ],
+    "file": ".analysis-cache\\jam-images\\037.png",
+    "size": [
+      1920,
+      564
+    ]
+  },
+  {
+    "number": 38,
+    "hash": "c96d6ee9dfed39ca94241d72d5af16fd6a5ccc8c",
+    "id": "775:485",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "5.2",
+      "Caninclude",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\038.png",
+    "size": [
+      491,
+      515
+    ]
+  },
+  {
+    "number": 39,
+    "hash": "285ffdb927233b5086543aeea8cb457fb7111dee",
+    "id": "844:83",
+    "name": "Screenshot 2026-09-08 at 14.47.22 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\039.png",
+    "size": [
+      1920,
+      957
+    ]
+  },
+  {
+    "number": 40,
+    "hash": "a5a0e30f46907daf456def3340d47caeeb90fe24",
+    "id": "844:227",
+    "name": "Screenshot 2026-09-08 at 14.54.02 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\040.png",
+    "size": [
+      1908,
+      935
+    ]
+  },
+  {
+    "number": 41,
+    "hash": "56e85be3bd330e5fcf9b0bdbf6caac251306a94f",
+    "id": "844:310",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "MDN Web Docs",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\041.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "number": 42,
+    "hash": "4684b305528159b6005a8bcf6edc5fa0117ae791",
+    "id": "844:319",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "MDN Web Docs",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\042.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 43,
+    "hash": "3d5ff018f3936179939cc496b0c98e2247c3dc48",
+    "id": "844:350",
+    "name": "image 18",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\043.png",
+    "size": [
+      1288,
+      4096
+    ]
+  },
+  {
+    "number": 44,
+    "hash": "803436e007e382de2a71bc184826f91b29ba0b85",
+    "id": "844:400",
+    "name": "Screenshot 2026-09-08 at 16.03.02 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\044.png",
+    "size": [
+      623,
+      44
+    ]
+  },
+  {
+    "number": 45,
+    "hash": "0524b290740ce33734913e33fef8f9151bb3efa9",
+    "id": "1350:150",
+    "name": "giphy 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\045.png",
+    "size": [
+      480,
+      480
+    ]
+  },
+  {
+    "number": 46,
+    "hash": "ff7a8836fc29062f77b2448abbeb58f796e846a9",
+    "id": "1350:153",
+    "name": "Screenshot 2022-11-27 at 10.47 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\046.png",
+    "size": [
+      582,
+      128
+    ]
+  },
+  {
+    "number": 47,
+    "hash": "56b6c4f5f71f6e4000de373b193d216c6d3ad2eb",
+    "id": "1350:154",
+    "name": "Screenshot 2022-11-27 at 10.48 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\047.png",
+    "size": [
+      464,
+      104
+    ]
+  },
+  {
+    "number": 48,
+    "hash": "b7fac3575962f1850acffafd27ffb1929ca635f7",
+    "id": "1350:155",
+    "name": "Screenshot 2022-11-27 at 10.48 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\048.png",
+    "size": [
+      588,
+      84
+    ]
+  },
+  {
+    "number": 49,
+    "hash": "0b4759d44493f8063bf7256ad8d2d41db36d502e",
+    "id": "1350:157",
+    "name": "image 15",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\049.png",
+    "size": [
+      1530,
+      2630
+    ]
+  },
+  {
+    "number": 50,
+    "hash": "d1379948b17474c391aa3c531a4ec205b5a17553",
+    "id": "1350:158",
+    "name": "image 16",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\050.png",
+    "size": [
+      1530,
+      2714
+    ]
+  },
+  {
+    "number": 51,
+    "hash": "e7f2866773c7bb979c6aa4ad5230db311011c29b",
+    "id": "1350:169",
+    "name": "Screenshot 2022-11-27 at 10.47 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\051.png",
+    "size": [
+      2520,
+      1184
+    ]
+  },
+  {
+    "number": 52,
+    "hash": "41e3f99cecfb6dc57bed3e765c09c5cd98350a53",
+    "id": "1350:174",
+    "name": "Screenshot 2022-11-27 at 13.05 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\052.png",
+    "size": [
+      256,
+      70
+    ]
+  },
+  {
+    "number": 53,
+    "hash": "06c9a9f959658298259e4d5aeb81e01445615ade",
+    "id": "1350:175",
+    "name": "Screenshot 2022-11-27 at 13.05 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\053.png",
+    "size": [
+      392,
+      74
+    ]
+  },
+  {
+    "number": 54,
+    "hash": "2a9590e335e3799bd2c050e66c8dc291817fdacb",
+    "id": "1350:176",
+    "name": "Screenshot 2022-11-27 at 13.05 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\054.png",
+    "size": [
+      418,
+      78
+    ]
+  },
+  {
+    "number": 55,
+    "hash": "587b47af4cb7b7ef0582932a43f984e7e45b3bf0",
+    "id": "1350:177",
+    "name": "Screenshot 2022-11-27 at 13.05 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\055.png",
+    "size": [
+      356,
+      108
+    ]
+  },
+  {
+    "number": 56,
+    "hash": "4a1b4d246731d1741d3031dcf13e95e9479a403f",
+    "id": "1350:180",
+    "name": "Screenshot 2022-11-27 at 11.00 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\056.png",
+    "size": [
+      516,
+      300
+    ]
+  },
+  {
+    "number": 57,
+    "hash": "8295433df46351f045791d05f6e43450655a2377",
+    "id": "1350:181",
+    "name": "image 33",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\057.png",
+    "size": [
+      1920,
+      752
+    ]
+  },
+  {
+    "number": 58,
+    "hash": "76493071cf47f575937647d8288f65b5e52b9732",
+    "id": "1350:183",
+    "name": "image 34",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\058.png",
+    "size": [
+      1920,
+      752
+    ]
+  },
+  {
+    "number": 59,
+    "hash": "ba588a93b7684be776e05d1e5399550a652629d7",
+    "id": "1350:185",
+    "name": "image 35",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\059.png",
+    "size": [
+      1920,
+      1656
+    ]
+  },
+  {
+    "number": 60,
+    "hash": "7ba546a1cf6c507237642b952686c3801ef8e114",
+    "id": "1350:186",
+    "name": "Screenshot 2022-11-27 at 11.01 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\060.png",
+    "size": [
+      650,
+      108
+    ]
+  },
+  {
+    "number": 61,
+    "hash": "f13e00bcfc9bfc37f0f1207599136daaba47c9bc",
+    "id": "1350:193",
+    "name": "image 36",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\061.png",
+    "size": [
+      1920,
+      1028
+    ]
+  },
+  {
+    "number": 62,
+    "hash": "5845f207ed6a49a52ce8b25ed0a931040ab735a4",
+    "id": "1350:194",
+    "name": "Screenshot 2022-11-27 at 11.03 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\062.png",
+    "size": [
+      656,
+      120
+    ]
+  },
+  {
+    "number": 63,
+    "hash": "92bbca6972f3ab7d632cce13bee42cd4e92ce6bf",
+    "id": "1350:196",
+    "name": "image 37",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\063.png",
+    "size": [
+      1920,
+      1040
+    ]
+  },
+  {
+    "number": 64,
+    "hash": "bd0f6d39d4c8544c7b9b4bc972ccdd75823d9358",
+    "id": "1350:197",
+    "name": "Screenshot 2022-11-27 at 11.04 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\064.png",
+    "size": [
+      550,
+      84
+    ]
+  },
+  {
+    "number": 65,
+    "hash": "d4bdc2744ed833233ef42d0ef6ecd403e76f855d",
+    "id": "1350:199",
+    "name": "Screenshot 2022-11-27 at 11.04 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\065.png",
+    "size": [
+      2086,
+      1734
+    ]
+  },
+  {
+    "number": 66,
+    "hash": "6e64df27cc59f7e5894d53da340c0cf732fb47c9",
+    "id": "1350:202",
+    "name": "Screenshot 2022-11-27 at 13.07 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\066.png",
+    "size": [
+      432,
+      160
+    ]
+  },
+  {
+    "number": 67,
+    "hash": "7c7cf6317975d0f2a44b710b7b6282bd7fa60e92",
+    "id": "1350:203",
+    "name": "Screenshot 2022-11-27 at 13.07 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\067.png",
+    "size": [
+      390,
+      118
+    ]
+  },
+  {
+    "number": 68,
+    "hash": "7957944b3df6fcb88e15f4acf8eff2b89372376a",
+    "id": "1350:204",
+    "name": "Screenshot 2022-11-27 at 13.07 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\068.png",
+    "size": [
+      384,
+      102
+    ]
+  },
+  {
+    "number": 69,
+    "hash": "21dae4e343c8a54094e39afe41cd0fbcfadf092d",
+    "id": "1350:205",
+    "name": "Screenshot 2022-11-27 at 13.07 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\069.png",
+    "size": [
+      406,
+      122
+    ]
+  },
+  {
+    "number": 70,
+    "hash": "9455818687b45ab9e0aa70ef97f9c8edb0db9bce",
+    "id": "1350:206",
+    "name": "Screenshot 2022-11-27 at 13.07 5",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\070.png",
+    "size": [
+      468,
+      126
+    ]
+  },
+  {
+    "number": 71,
+    "hash": "b9f557eeb147857c997ff33abbfada66eac74e68",
+    "id": "1350:207",
+    "name": "Screenshot 2022-11-27 at 13.07 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\071.png",
+    "size": [
+      422,
+      132
+    ]
+  },
+  {
+    "number": 72,
+    "hash": "c315122e224d88915221587cd5439f31c948aa59",
+    "id": "1350:208",
+    "name": "Screenshot 2022-11-27 at 13.07 7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\072.png",
+    "size": [
+      358,
+      152
+    ]
+  },
+  {
+    "number": 73,
+    "hash": "8217df34bfe75ec54cd966777fa7427e687f7d66",
+    "id": "1350:210",
+    "name": "image 38",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\073.png",
+    "size": [
+      1530,
+      2630
+    ]
+  },
+  {
+    "number": 74,
+    "hash": "5824d76fb29279a74288770a870f51e6f77cf02e",
+    "id": "1350:212",
+    "name": "image 39",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\074.png",
+    "size": [
+      1920,
+      676
+    ]
+  },
+  {
+    "number": 75,
+    "hash": "02b35e4e810103ef8b399981252386e74762c975",
+    "id": "1350:214",
+    "name": "image 40",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\075.png",
+    "size": [
+      1920,
+      676
+    ]
+  },
+  {
+    "number": 76,
+    "hash": "7f0ffecfaa49d4bf20ce2578338d2e27196857f4",
+    "id": "1350:216",
+    "name": "Screenshot 2022-11-27 at 11.10 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\076.png",
+    "size": [
+      1102,
+      1528
+    ]
+  },
+  {
+    "number": 77,
+    "hash": "d4f649da3cf94b02550c14f9110a230f2a253224",
+    "id": "1350:218",
+    "name": "Screenshot 2022-11-27 at 11.11 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\077.png",
+    "size": [
+      1574,
+      1790
+    ]
+  },
+  {
+    "number": 78,
+    "hash": "b005d14ae1e65badd7d65a361f9f109362c3b5d4",
+    "id": "1350:221",
+    "name": "Screenshot 2022-11-27 at 13.13 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\078.png",
+    "size": [
+      804,
+      934
+    ]
+  },
+  {
+    "number": 79,
+    "hash": "2beaacf548f4da8f758bf5f41edfd695f16f8cc5",
+    "id": "1350:223",
+    "name": "image 41",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\079.png",
+    "size": [
+      1920,
+      1400
+    ]
+  },
+  {
+    "number": 80,
+    "hash": "c5358d5dc91d4585b1e1870297ec7c790f53ea8b",
+    "id": "1350:225",
+    "name": "image 42",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\080.png",
+    "size": [
+      1920,
+      126
+    ]
+  },
+  {
+    "number": 81,
+    "hash": "5aecd81f7bfd258a1322cf80bd6931e829594c64",
+    "id": "1350:226",
+    "name": "Screenshot 2022-11-27 at 13.10 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\081.png",
+    "size": [
+      1472,
+      724
+    ]
+  },
+  {
+    "number": 82,
+    "hash": "b146d90dbd9bbf37dccb563d169487035c949081",
+    "id": "1350:228",
+    "name": "image 43",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\082.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 83,
+    "hash": "c6c8c69ab587620789c206324540c6aeaf609956",
+    "id": "1350:229",
+    "name": "Screenshot 2022-11-27 at 13.10 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\083.png",
+    "size": [
+      744,
+      608
+    ]
+  },
+  {
+    "number": 84,
+    "hash": "b0c664d6b25b14c9b78e3a644df4aac0c527d5e4",
+    "id": "1350:231",
+    "name": "image 44",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\084.png",
+    "size": [
+      1920,
+      1000
+    ]
+  },
+  {
+    "number": 85,
+    "hash": "78c1b22892ade72fbd586d39a75abb4d4b148bdf",
+    "id": "1350:233",
+    "name": "image 45",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\085.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 86,
+    "hash": "edc8b503f4f92c4afceeb634996c7b91d66ad8ab",
+    "id": "1350:235",
+    "name": "image 46",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\086.png",
+    "size": [
+      1920,
+      1400
+    ]
+  },
+  {
+    "number": 87,
+    "hash": "be9e86fbb589e2aa5c97cd9bab16531e485ce854",
+    "id": "1350:237",
+    "name": "image 47",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\087.png",
+    "size": [
+      1920,
+      526
+    ]
+  },
+  {
+    "number": 88,
+    "hash": "bed60f049ea912ef2ca211dfaf8466c9bed8d221",
+    "id": "1350:239",
+    "name": "image 48",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\088.png",
+    "size": [
+      1920,
+      778
+    ]
+  },
+  {
+    "number": 89,
+    "hash": "3de5b8d6a8780df78547ac37b8c764c693d25390",
+    "id": "1350:240",
+    "name": "Screenshot 2022-11-27 at 13.11 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\089.png",
+    "size": [
+      884,
+      202
+    ]
+  },
+  {
+    "number": 90,
+    "hash": "97849dab04116782cf72c28e225e0dc99d621995",
+    "id": "1350:242",
+    "name": "image 49",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\090.png",
+    "size": [
+      1920,
+      964
+    ]
+  },
+  {
+    "number": 91,
+    "hash": "17ce69d14c0fec0e73a97611e9cb2f29e1c47ee1",
+    "id": "1350:243",
+    "name": "Screenshot 2022-11-27 at 13.11 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\091.png",
+    "size": [
+      990,
+      354
+    ]
+  },
+  {
+    "number": 92,
+    "hash": "cf78e67e98201ddfcd428642759555430f8e81ac",
+    "id": "1350:246",
+    "name": "image 50",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\092.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 93,
+    "hash": "6f5aec80b653940c966d913702b12a38ccc8bbd5",
+    "id": "1350:247",
+    "name": "Screenshot 2022-11-27 at 13.11 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\093.png",
+    "size": [
+      1794,
+      1040
+    ]
+  },
+  {
+    "number": 94,
+    "hash": "db0914dc91956d095884dc24e319af1f568aeedc",
+    "id": "1350:249",
+    "name": "image 51",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\094.png",
+    "size": [
+      1920,
+      120
+    ]
+  },
+  {
+    "number": 95,
+    "hash": "581c11fa02621240c2b521c66ee423461c904a0c",
+    "id": "1350:250",
+    "name": "Screenshot 2022-11-27 at 13.12 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\095.png",
+    "size": [
+      866,
+      156
+    ]
+  },
+  {
+    "number": 96,
+    "hash": "5e9c48255fd231919f6299d63eab6100d254a0c8",
+    "id": "1350:252",
+    "name": "image 52",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\096.png",
+    "size": [
+      1920,
+      1020
+    ]
+  },
+  {
+    "number": 97,
+    "hash": "e1372286b7010c08d46aca75fcb61ab4d5589544",
+    "id": "1350:253",
+    "name": "Screenshot 2022-11-27 at 13.12 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\097.png",
+    "size": [
+      1848,
+      264
+    ]
+  },
+  {
+    "number": 98,
+    "hash": "6fea2138ead4623d51178f5e20291f2c74768e9a",
+    "id": "1350:256",
+    "name": "Screenshot 2022-11-27 at 13.15 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\098.png",
+    "size": [
+      766,
+      772
+    ]
+  },
+  {
+    "number": 99,
+    "hash": "a1db06adcb7b5b42dfa4b728c4e824b0cc1a3d39",
+    "id": "1350:257",
+    "name": "Screenshot 2022-11-27 at 13.15 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\099.png",
+    "size": [
+      892,
+      974
+    ]
+  },
+  {
+    "number": 100,
+    "hash": "42634e8b2f946e86b4f889b7edb5191de8feee7a",
+    "id": "1350:259",
+    "name": "image 53",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\100.png",
+    "size": [
+      1920,
+      1454
+    ]
+  },
+  {
+    "number": 101,
+    "hash": "82ff3f38432f8125566595aabddeb8831c5cb71f",
+    "id": "1350:260",
+    "name": "Screenshot 2022-11-27 at 13.15 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\101.png",
+    "size": [
+      1504,
+      90
+    ]
+  },
+  {
+    "number": 102,
+    "hash": "e8b21b84b05b09d4ff128308e434f0e0dc22c904",
+    "id": "1350:262",
+    "name": "image 54",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\102.png",
+    "size": [
+      1920,
+      150
+    ]
+  },
+  {
+    "number": 103,
+    "hash": "152e48099764e30f1bb4f9860e0b2cb493843881",
+    "id": "1350:263",
+    "name": "Screenshot 2022-11-27 at 13.16 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\103.png",
+    "size": [
+      914,
+      266
+    ]
+  },
+  {
+    "number": 104,
+    "hash": "a965384be7b1c283cdab4bec572edc3d36f85e9c",
+    "id": "1350:264",
+    "name": "Screenshot 2022-11-27 at 13.16 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\104.png",
+    "size": [
+      1592,
+      166
+    ]
+  },
+  {
+    "number": 105,
+    "hash": "3da9eac402d0d061a19c42e801b59ab521622bda",
+    "id": "1350:266",
+    "name": "image 55",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\105.png",
+    "size": [
+      765,
+      180
+    ]
+  },
+  {
+    "number": 106,
+    "hash": "47d4836950b22fbfea62c8938c609e7948f4ab79",
+    "id": "1350:268",
+    "name": "image 56",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\106.png",
+    "size": [
+      765,
+      440
+    ]
+  },
+  {
+    "number": 107,
+    "hash": "5a125154e436f5055f6277ab4396153b56156ed2",
+    "id": "1350:270",
+    "name": "Screenshot 2022-11-27 at 11.17 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\107.png",
+    "size": [
+      332,
+      332
+    ]
+  },
+  {
+    "number": 108,
+    "hash": "6feeb37bdd542f0381fc7c435bf1836f5868bce5",
+    "id": "1350:274",
+    "name": "image 57",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\108.png",
+    "size": [
+      960,
+      520
+    ]
+  },
+  {
+    "number": 109,
+    "hash": "bc2f42f6af3900a9a8d1043eb0ae1031354da385",
+    "id": "1350:276",
+    "name": "image 58",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\109.png",
+    "size": [
+      1920,
+      640
+    ]
+  },
+  {
+    "number": 110,
+    "hash": "caed5ea90b5eb4cf21ecb710f8b6dd19325b36bb",
+    "id": "1350:277",
+    "name": "Screenshot 2022-11-27 at 13.16 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\110.png",
+    "size": [
+      1076,
+      172
+    ]
+  },
+  {
+    "number": 111,
+    "hash": "49b2cf170dc9892b319cc11c08bbbbfaac457b87",
+    "id": "1350:278",
+    "name": "Screenshot 2022-11-27 at 13.17 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\111.png",
+    "size": [
+      1644,
+      236
+    ]
+  },
+  {
+    "number": 112,
+    "hash": "8bd488730cb8b7c39ac4fda976fd91f9a2bdd5b2",
+    "id": "1350:280",
+    "name": "image 59",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\112.png",
+    "size": [
+      1920,
+      800
+    ]
+  },
+  {
+    "number": 113,
+    "hash": "ef2652ab2cf5951baf65c27489d4d0737a3f3537",
+    "id": "1350:282",
+    "name": "image 60",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\113.png",
+    "size": [
+      1920,
+      1252
+    ]
+  },
+  {
+    "number": 114,
+    "hash": "10b4945d3ca2fe46cc4cfb27ad3616d3514a76ce",
+    "id": "1350:284",
+    "name": "image 61",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\114.png",
+    "size": [
+      1920,
+      576
+    ]
+  },
+  {
+    "number": 115,
+    "hash": "c263dcfa53904f74db6843e0f77d8994f358eb3f",
+    "id": "1350:286",
+    "name": "image 62",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\115.png",
+    "size": [
+      1920,
+      626
+    ]
+  },
+  {
+    "number": 116,
+    "hash": "3bcdab853a2764c1ac2d312f92cd260b279c4530",
+    "id": "1350:287",
+    "name": "Screenshot 2022-11-27 at 13.18 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\116.png",
+    "size": [
+      584,
+      82
+    ]
+  },
+  {
+    "number": 117,
+    "hash": "33222e7ce63f548b9108943bb963fed5b1df3ce9",
+    "id": "1350:292",
+    "name": "Screenshot 2022-11-26 at 21.40 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\117.png",
+    "size": [
+      1514,
+      912
+    ]
+  },
+  {
+    "number": 118,
+    "hash": "e3c438a07277d73c27103a63c5e440f089d44ac1",
+    "id": "1350:294",
+    "name": "Screenshot 2022-11-26 at 21.40 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\118.png",
+    "size": [
+      1030,
+      1484
+    ]
+  },
+  {
+    "number": 119,
+    "hash": "0e84e9151730efd48c0dc1234bc50c1be37f6362",
+    "id": "1350:296",
+    "name": "Screenshot 2022-11-26 at 21.42 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\119.png",
+    "size": [
+      524,
+      1148
+    ]
+  },
+  {
+    "number": 120,
+    "hash": "1a1ae3657bc92be8a0b9aaf2ca6fe0f6f6fda48a",
+    "id": "1350:298",
+    "name": "Screenshot 2022-11-26 at 21.42 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\120.png",
+    "size": [
+      2170,
+      1408
+    ]
+  },
+  {
+    "number": 121,
+    "hash": "ed83e4179b9f17a74d01a6c3f7ab340d60ee2804",
+    "id": "1350:300",
+    "name": "Screenshot 2022-11-26 at 21.48 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\121.png",
+    "size": [
+      1472,
+      956
+    ]
+  },
+  {
+    "number": 122,
+    "hash": "a93052dc0b05a580cc13e1e638bb4047bd2910aa",
+    "id": "1350:302",
+    "name": "Screenshot 2022-11-26 at 21.47 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\122.png",
+    "size": [
+      1836,
+      1304
+    ]
+  },
+  {
+    "number": 123,
+    "hash": "306e225680086d699bb8fc9ec9052653a186bba1",
+    "id": "1350:304",
+    "name": "Screenshot 2022-11-26 at 21.49 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\123.png",
+    "size": [
+      918,
+      602
+    ]
+  },
+  {
+    "number": 124,
+    "hash": "4cdb426641bac578c44d7e6a04b663cbecf80bca",
+    "id": "1350:306",
+    "name": "Screenshot 2022-11-26 at 21.56 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\124.png",
+    "size": [
+      1972,
+      1234
+    ]
+  },
+  {
+    "number": 125,
+    "hash": "982417d336127d3ee7f3c1ed69742f163af014cb",
+    "id": "1385:357",
+    "name": "image 66",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\125.png",
+    "size": [
+      1189,
+      4096
+    ]
+  },
+  {
+    "number": 126,
+    "hash": "ced9489a0b445261481d4e00ed7a4a53f31c6b87",
+    "id": "1385:364",
+    "name": "image 67",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\126.png",
+    "size": [
+      1090,
+      4096
+    ]
+  },
+  {
+    "number": 127,
+    "hash": "7c4a363134ec4d4c7168d7381c608181026d482e",
+    "id": "1449:734",
+    "name": "Screenshot 2026-09-09 at 15.09.05 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\127.png",
+    "size": [
+      283,
+      315
+    ]
+  },
+  {
+    "number": 128,
+    "hash": "22aab5b472fae8f3ecead9393d66c9fb2329a924",
+    "id": "1535:876",
+    "name": "Screenshot 2026-09-09 at 15.46.51 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\128.png",
+    "size": [
+      1010,
+      884
+    ]
+  },
+  {
+    "number": 129,
+    "hash": "8429b2c6daac1d96fd51cfc9f85f1db054b3417e",
+    "id": "1535:880",
+    "name": "Screenshot 2026-09-09 at 15.47.03 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\129.png",
+    "size": [
+      1010,
+      799
+    ]
+  },
+  {
+    "number": 130,
+    "hash": "94aeebc115c6425c5beae951409063e181167714",
+    "id": "1535:5144",
+    "name": "Screenshot 2026-09-09 at 16.02.00 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\130.png",
+    "size": [
+      334,
+      319
+    ]
+  },
+  {
+    "number": 131,
+    "hash": "5ffc1f2af1ca3e8472991b7662538135b963eea6",
+    "id": "1977:6717",
+    "name": "Screenshot 2026-09-09 at 17.14.14 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\131.png",
+    "size": [
+      564,
+      479
+    ]
+  },
+  {
+    "number": 132,
+    "hash": "8eff238cb5c9c7db9e735c959637ca7c6b531835",
+    "id": "3106:2586",
+    "name": "Screenshot 2022-11-27 at 21.35 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\132.png",
+    "size": [
+      1160,
+      52
+    ]
+  },
+  {
+    "number": 133,
+    "hash": "8319b0742ab74f840502401730b767c2b14c698c",
+    "id": "3106:2587",
+    "name": "Screenshot 2022-11-27 at 21.35 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\133.png",
+    "size": [
+      1216,
+      170
+    ]
+  },
+  {
+    "number": 134,
+    "hash": "cb09e6986741b2ebd84708f205af66ab7656cff2",
+    "id": "3106:2591",
+    "name": "Screenshot 2022-11-27 at 21.36 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\134.png",
+    "size": [
+      316,
+      246
+    ]
+  },
+  {
+    "number": 135,
+    "hash": "1e0bacac7220e9faaad724f9a8f71bd2480dd3db",
+    "id": "3106:2592",
+    "name": "Screenshot 2022-11-27 at 21.37 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\135.png",
+    "size": [
+      760,
+      52
+    ]
+  },
+  {
+    "number": 136,
+    "hash": "c1494c523a442e8085697a6332adc6ec996b534d",
+    "id": "3106:2596",
+    "name": "Screenshot 2022-11-27 at 21.38 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\136.png",
+    "size": [
+      456,
+      216
+    ]
+  },
+  {
+    "number": 137,
+    "hash": "1fa1ccb1abefd1ff077cde71fb50547296a2d074",
+    "id": "3106:2598",
+    "name": "Screenshot 2022-11-27 at 21.38 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\137.png",
+    "size": [
+      1360,
+      298
+    ]
+  },
+  {
+    "number": 138,
+    "hash": "2b82f255afd7af267bbd71799884856f49eb36c1",
+    "id": "3106:2602",
+    "name": "Screenshot 2022-11-27 at 21.43 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\138.png",
+    "size": [
+      382,
+      140
+    ]
+  },
+  {
+    "number": 139,
+    "hash": "8ed63ad93fa420aeea0aea0b54391f1de32d6d12",
+    "id": "3106:2605",
+    "name": "Screenshot 2022-11-27 at 21.41 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\139.png",
+    "size": [
+      280,
+      162
+    ]
+  },
+  {
+    "number": 140,
+    "hash": "ba6b96adfa35180210d46c2db616e321a5d99176",
+    "id": "3106:2608",
+    "name": "Screenshot 2022-11-27 at 21.44 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\140.png",
+    "size": [
+      532,
+      154
+    ]
+  },
+  {
+    "number": 141,
+    "hash": "586fc6c4afbd96f8ed520a595594936668303786",
+    "id": "3106:2611",
+    "name": "Screenshot 2022-11-27 at 21.45 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\141.png",
+    "size": [
+      516,
+      148
+    ]
+  },
+  {
+    "number": 142,
+    "hash": "131e88357cc864855e49fa3ab6c5ea4b7ea803ed",
+    "id": "3106:2612",
+    "name": "Screenshot 2022-11-27 at 21.49 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\142.png",
+    "size": [
+      552,
+      124
+    ]
+  },
+  {
+    "number": 143,
+    "hash": "15e40660b3e0a137859ad5827c9f87cd4535015c",
+    "id": "3106:2630",
+    "name": "Screenshot 2022-11-27 at 21.46 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\143.png",
+    "size": [
+      514,
+      122
+    ]
+  },
+  {
+    "number": 144,
+    "hash": "1a81a3f5e95e00c048f0a4696bda1f34d54de02e",
+    "id": "3106:2646",
+    "name": "Screenshot 2022-11-27 at 21.50 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\144.png",
+    "size": [
+      352,
+      118
+    ]
+  },
+  {
+    "number": 145,
+    "hash": "869220ff5e435a3d2358231e895d57943ec69d0a",
+    "id": "3106:2650",
+    "name": "Screenshot 2022-11-27 at 21.55 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\145.png",
+    "size": [
+      3584,
+      2032
+    ]
+  },
+  {
+    "number": 146,
+    "hash": "66464f01c91d7cf27babefdc6420882dc802f8d7",
+    "id": "3106:2651",
+    "name": "Screenshot 2022-11-27 at 22.00 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\146.png",
+    "size": [
+      312,
+      318
+    ]
+  },
+  {
+    "number": 147,
+    "hash": "1bf39e1dfea2b1a0643193d2d91cc75c98f9121f",
+    "id": "3106:2653",
+    "name": "Screenshot 2022-11-27 at 23.23 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\147.png",
+    "size": [
+      314,
+      316
+    ]
+  },
+  {
+    "number": 148,
+    "hash": "7a25146008dceaed7d907415b6e3e577b5cd7303",
+    "id": "3106:2656",
+    "name": "Screenshot 2023-10-20 at 18.01 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\148.png",
+    "size": [
+      3456,
+      1996
+    ]
+  },
+  {
+    "number": 149,
+    "hash": "d163f536c0a646ab5df47d823b9a879f5092ad13",
+    "id": "3106:2659",
+    "name": "Screenshot 2022-11-27 at 23.19 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\149.png",
+    "size": [
+      3584,
+      2026
+    ]
+  },
+  {
+    "number": 150,
+    "hash": "8b06ae66769e9fd21ce8870460112f85e6e0d10d",
+    "id": "3106:2661",
+    "name": "Screenshot 2022-11-27 at 23.22 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\150.png",
+    "size": [
+      324,
+      312
+    ]
+  },
+  {
+    "number": 151,
+    "hash": "24bbbe356ee7d9df50be8c11dfe4f969dc147aa7",
+    "id": "3106:2665",
+    "name": "Screenshot 2022-11-27 at 23.21 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\151.png",
+    "size": [
+      3584,
+      2026
+    ]
+  },
+  {
+    "number": 152,
+    "hash": "f73495a51525afec8e96d650e47fdd4bdc2e409e",
+    "id": "3106:2666",
+    "name": "Screenshot 2022-11-27 at 23.21 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\152.png",
+    "size": [
+      312,
+      324
+    ]
+  },
+  {
+    "number": 153,
+    "hash": "dc9d1fa371e15ad539ecc183ac26dcfaea2f411b",
+    "id": "3106:2668",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\153.png",
+    "size": [
+      845,
+      594
+    ]
+  },
+  {
+    "number": 154,
+    "hash": "5e87a0b16f66d15800a1960a17a49366c364b6f7",
+    "id": "3106:2670",
+    "name": "Screenshot 2022-11-28 at 12.02 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\154.png",
+    "size": [
+      1783,
+      999
+    ]
+  },
+  {
+    "number": 155,
+    "hash": "d89e8c699f44b1ada15ed3eafbbb8507f84c7510",
+    "id": "3106:2671",
+    "name": "Screenshot 2022-11-28 at 12.02 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\155.png",
+    "size": [
+      162,
+      163
+    ]
+  },
+  {
+    "number": 156,
+    "hash": "6ffb3a42956e863ecd3dc2cafc3bb81bb494d9f2",
+    "id": "3106:2674",
+    "name": "Screenshot 2022-11-28 at 12.04 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\156.png",
+    "size": [
+      593,
+      445
+    ]
+  },
+  {
+    "number": 157,
+    "hash": "f28abb51860a0c15853dd1b80558b9db17b880dd",
+    "id": "3106:2675",
+    "name": "Screenshot 2022-11-28 at 12.05 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\157.png",
+    "size": [
+      248,
+      65
+    ]
+  },
+  {
+    "number": 158,
+    "hash": "dd06e24eb02a06afa5e3926a67328c550fd3ddad",
+    "id": "3106:2677",
+    "name": "Screenshot 2022-11-28 at 12.04 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\158.png",
+    "size": [
+      579,
+      447
+    ]
+  },
+  {
+    "number": 159,
+    "hash": "039c32183b7c4748a7b7413a1d7ad34d8ec02d08",
+    "id": "3106:2678",
+    "name": "Screenshot 2022-11-28 at 12.06 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\159.png",
+    "size": [
+      238,
+      69
+    ]
+  },
+  {
+    "number": 160,
+    "hash": "cf610cd22bdc14b1df996bd5213037ff299ac6b6",
+    "id": "3106:2680",
+    "name": "Screenshot 2022-11-27 at 23.39 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\160.png",
+    "size": [
+      3578,
+      1974
+    ]
+  },
+  {
+    "number": 161,
+    "hash": "56a62d27f95296c7d4778b58d675d0d2da4e779d",
+    "id": "3106:2682",
+    "name": "Screenshot 2022-11-27 at 23.40 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\161.png",
+    "size": [
+      330,
+      332
+    ]
+  },
+  {
+    "number": 162,
+    "hash": "3f368aa2b1f65990fc327e7c98d68f0598150bbb",
+    "id": "3106:2685",
+    "name": "Screenshot 2022-11-28 at 12.00 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\162.png",
+    "size": [
+      987,
+      982
+    ]
+  },
+  {
+    "number": 163,
+    "hash": "ca009b52025e2b5d42fcd5b4d7aa0fdfaa404a6f",
+    "id": "3106:2699",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "UI Guideline",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\163.png",
+    "size": [
+      516,
+      271
+    ]
+  },
+  {
+    "number": 164,
+    "hash": "ea346e9b837e28b443f2d427b9be46bcdbe94ac4",
+    "id": "3106:2710",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "LogRocket Blog",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\164.png",
+    "size": [
+      510,
+      340
+    ]
+  },
+  {
+    "number": 165,
+    "hash": "c72591bb43673aee22a68a51e86010004417ad07",
+    "id": "3106:2716",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "LogRocket Blog",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\165.png",
+    "size": [
+      150,
+      150
+    ]
+  },
+  {
+    "number": 166,
+    "hash": "10d66938bb238deca3662e676434304e83f3ee59",
+    "id": "3106:2736",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Link preview",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\166.png",
+    "size": [
+      516,
+      271
+    ]
+  },
+  {
+    "number": 167,
+    "hash": "aac93b005fbbfb99f3d4bb361a69153b1a7cb7cd",
+    "id": "3106:2742",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Link preview",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\167.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 168,
+    "hash": "95cf910358aece9d6307fdd3ec875e0a6685aa9f",
+    "id": "3106:2746",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Link preview",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\168.png",
+    "size": [
+      512,
+      288
+    ]
+  },
+  {
+    "number": 169,
+    "hash": "feed36a5e26c549e542bc8a1ef1eb984ca564ca2",
+    "id": "3106:2752",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Link preview",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\169.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 170,
+    "hash": "c5469333d58407c79dfb12812f52390c9ce1fe42",
+    "id": "3106:2758",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "CSS Speedrun | Test your CSS Skills",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\170.png",
+    "size": [
+      512,
+      269
+    ]
+  },
+  {
+    "number": 171,
+    "hash": "e9922b4b9bfbcbad0d110ba43ee3cac39692cfcb",
+    "id": "3106:2764",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "CSS Speedrun | Test your CSS Skills",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\171.png",
+    "size": [
+      48,
+      48
+    ]
+  },
+  {
+    "number": 172,
+    "hash": "cf085f95d89b978c642774775d442c65c4a53c8a",
+    "id": "3275:2718",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\172.png",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "number": 173,
+    "hash": "4f965b9baadcd166add5cfdbfd899d99ffda4453",
+    "id": "3275:2721",
+    "name": "Screenshot 2022-12-02 at 00.10 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\173.png",
+    "size": [
+      618,
+      470
+    ]
+  },
+  {
+    "number": 174,
+    "hash": "013578d07274f75b987de8444cb672c6393b7e38",
+    "id": "3275:2722",
+    "name": "image 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\174.png",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "number": 175,
+    "hash": "d977b70abb053cda18c4c3ff6a47b6a13238daf4",
+    "id": "3275:2725",
+    "name": "image 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\175.png",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "number": 176,
+    "hash": "4eab2cb16b875605cf7f7d9aa72be6c161cecc28",
+    "id": "3275:2728",
+    "name": "image 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\176.png",
+    "size": [
+      960,
+      540
+    ]
+  },
+  {
+    "number": 177,
+    "hash": "d7e114cc424d6d92800fd1add6c58bf4f2c558f4",
+    "id": "3275:2743",
+    "name": "Screenshot 2022-12-02 at 12.38 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\177.png",
+    "size": [
+      1676,
+      818
+    ]
+  },
+  {
+    "number": 178,
+    "hash": "03829b10b0fc5c093344ed97063a294fad5ffc05",
+    "id": "3275:2746",
+    "name": "image 5",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame",
+      "Group 7"
+    ],
+    "file": ".analysis-cache\\jam-images\\178.png",
+    "size": [
+      960,
+      424
+    ]
+  },
+  {
+    "number": 179,
+    "hash": "fffeaab2973afa31679cb7f975bf9bdb5753a65e",
+    "id": "3275:2754",
+    "name": "image 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\179.png",
+    "size": [
+      960,
+      424
+    ]
+  },
+  {
+    "number": 180,
+    "hash": "7805d6fe9062f03f0bd9bf05044d7bf74f4c7bb7",
+    "id": "3275:2756",
+    "name": "rr",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame",
+      "Group 1"
+    ],
+    "file": ".analysis-cache\\jam-images\\180.png",
+    "size": [
+      948,
+      514
+    ]
+  },
+  {
+    "number": 181,
+    "hash": "99e21c3162be1bf882f11ac3973a278f95035956",
+    "id": "3275:2764",
+    "name": "image 7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\181.png",
+    "size": [
+      960,
+      634
+    ]
+  },
+  {
+    "number": 182,
+    "hash": "b1c55439eb3d6debc2e85ba37836b52d9a8f824c",
+    "id": "3275:2772",
+    "name": "Screenshot 2022-12-02 at 11.13 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame",
+      "Group 2"
+    ],
+    "file": ".analysis-cache\\jam-images\\182.png",
+    "size": [
+      798,
+      514
+    ]
+  },
+  {
+    "number": 183,
+    "hash": "bd751cd5315b62b5555c7ada0d3a5d7a6278b942",
+    "id": "3275:2776",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame",
+      "Group 8"
+    ],
+    "file": ".analysis-cache\\jam-images\\183.png",
+    "size": [
+      960,
+      424
+    ]
+  },
+  {
+    "number": 184,
+    "hash": "335b8be6db8205afbb0eaf25b4edfd1cf0617e2b",
+    "id": "3275:2785",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\184.png",
+    "size": [
+      960,
+      424
+    ]
+  },
+  {
+    "number": 185,
+    "hash": "6d28844a6f7c9f876332601a34ff72f7a1e9049c",
+    "id": "3275:2786",
+    "name": "Screenshot 2022-12-02 at 11.15 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\185.png",
+    "size": [
+      832,
+      590
+    ]
+  },
+  {
+    "number": 186,
+    "hash": "d59d26e7ee286a3b01c634523684c8695edaa810",
+    "id": "3275:2791",
+    "name": "Screenshot 2022-12-02 at 11.17 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\186.png",
+    "size": [
+      672,
+      394
+    ]
+  },
+  {
+    "number": 187,
+    "hash": "482941ab5ca07de7a7288a472dfc20df8b91af6f",
+    "id": "3275:2792",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\187.png",
+    "size": [
+      960,
+      424
+    ]
+  },
+  {
+    "number": 188,
+    "hash": "7adc8c2795eeaa255bedaf71d0a0b84b43701787",
+    "id": "3275:2797",
+    "name": "Screenshot 2022-12-02 at 11.27 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\188.png",
+    "size": [
+      3584,
+      2026
+    ]
+  },
+  {
+    "number": 189,
+    "hash": "9895eb0d69e8f0d049835c38b403ed99b59933a1",
+    "id": "3275:2800",
+    "name": "Screenshot 2022-12-02 at 14.29 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\189.png",
+    "size": [
+      160,
+      167
+    ]
+  },
+  {
+    "number": 190,
+    "hash": "0a74947d2252003ce9920a1978be2779905c8a2c",
+    "id": "3275:2803",
+    "name": "Screenshot 2022-12-02 at 11.28 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\190.png",
+    "size": [
+      3584,
+      2026
+    ]
+  },
+  {
+    "number": 191,
+    "hash": "fb0c6c9989c66a9521e9532b986d6fb603ba67f9",
+    "id": "3275:2804",
+    "name": "Screenshot 2022-12-02 at 11.28 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\191.png",
+    "size": [
+      310,
+      306
+    ]
+  },
+  {
+    "number": 192,
+    "hash": "90bffa12cc0dfc8cbbeae0907a02587c605a7df9",
+    "id": "3339:2830",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\192.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "number": 193,
+    "hash": "cda8095a59fca49a7a859123319e9d0f8513d900",
+    "id": "3339:2839",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\193.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 194,
+    "hash": "953eacc27a7902fd09a55b1e576fbbf06b11c1c7",
+    "id": "3339:2852",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\194.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "number": 195,
+    "hash": "1223ecf6d2e466cf9f0e64d2763c5a711d67b008",
+    "id": "3339:2861",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\195.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 196,
+    "hash": "389db6ff6afb9fb53fd0a74baf1f0560ea061249",
+    "id": "3339:2874",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\196.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "number": 197,
+    "hash": "87e7fc99d6d5c180b489a8a78b77b17ad6103289",
+    "id": "3339:2883",
+    "name": "container-frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Flexbox",
+      "MDN Web Docs",
+      "Frame",
+      "service-name-autolayout",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\197.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  {
+    "number": 198,
+    "hash": "ca767d4ab5cd686b9cf4f2696ff9f11e3090bfa1",
+    "id": "3339:4122",
+    "name": "Screenshot 2026-09-15 at 16.55.31 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "HTML"
+    ],
+    "file": ".analysis-cache\\jam-images\\198.png",
+    "size": [
+      203,
+      114
+    ]
+  },
+  {
+    "number": 199,
+    "hash": "0758d6ef1e1384ebc0ad6993c7114873b1e7c1e3",
+    "id": "3474:3567",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\199.png",
+    "size": [
+      1200,
+      1200
+    ]
+  },
+  {
+    "number": 200,
+    "hash": "d807aa28d66fdf717ca1e0e95adaa531fb606f65",
+    "id": "3474:3568",
+    "name": "image 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\200.png",
+    "size": [
+      1200,
+      1069
+    ]
+  },
+  {
+    "number": 201,
+    "hash": "75f90c9569372b34782a56fb998c0fb796191381",
+    "id": "3474:3572",
+    "name": "image 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\201.png",
+    "size": [
+      1200,
+      1265
+    ]
+  },
+  {
+    "number": 202,
+    "hash": "70c9d826e61e744fdc6fe5de4f98d1e8d6fce811",
+    "id": "3474:3573",
+    "name": "image 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\202.png",
+    "size": [
+      1200,
+      1000
+    ]
+  },
+  {
+    "number": 203,
+    "hash": "0439f31c0329cd0bca3fe026809095c95e53babe",
+    "id": "3474:3588",
+    "name": "image 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\203.png",
+    "size": [
+      1200,
+      1119
+    ]
+  },
+  {
+    "number": 204,
+    "hash": "38f516560e18101593d5cb14bf93cdedc0b6d808",
+    "id": "3474:3592",
+    "name": "image 7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\204.png",
+    "size": [
+      1200,
+      897
+    ]
+  },
+  {
+    "number": 205,
+    "hash": "424291859de4915b805855acc8ee56a150ab37b4",
+    "id": "3474:3593",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\205.png",
+    "size": [
+      1200,
+      1200
+    ]
+  },
+  {
+    "number": 206,
+    "hash": "0709e7c6af3acc8a0c5ef242e116bcc5db72efbc",
+    "id": "3474:3608",
+    "name": "gif 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\206.png",
+    "size": [
+      500,
+      273
+    ]
+  },
+  {
+    "number": 207,
+    "hash": "0b714a464a7f5b5b334568490cb60402970f5a08",
+    "id": "3474:3613",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\207.png",
+    "size": [
+      1200,
+      797
+    ]
+  },
+  {
+    "number": 208,
+    "hash": "d1d8628c6b9a02249e80ca1e0e929adb5c69a0b7",
+    "id": "3474:3618",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\208.png",
+    "size": [
+      1200,
+      500
+    ]
+  },
+  {
+    "number": 209,
+    "hash": "295276cda789e288118346bfa9d4b895cb5818c5",
+    "id": "3474:3625",
+    "name": "image 11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\209.png",
+    "size": [
+      1200,
+      817
+    ]
+  },
+  {
+    "number": 210,
+    "hash": "661a240996baddf3af932394058309a0bf07e623",
+    "id": "3474:3718",
+    "name": "image 13",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\210.png",
+    "size": [
+      600,
+      117
+    ]
+  },
+  {
+    "number": 211,
+    "hash": "e7b9c56ba848173bf258cf9ad76b9ee0cc9c790a",
+    "id": "3474:3719",
+    "name": "image 14",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\211.png",
+    "size": [
+      600,
+      195
+    ]
+  },
+  {
+    "number": 212,
+    "hash": "8383c6b9e9c55c59f9f7728fd4602c829130bd3d",
+    "id": "3474:3720",
+    "name": "image 12",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\212.png",
+    "size": [
+      1200,
+      564
+    ]
+  },
+  {
+    "number": 213,
+    "hash": "e432f8713b84c10bd5e77828f1bcb919e57faf30",
+    "id": "3474:3723",
+    "name": "Screenshot 2022-12-06 at 22.35 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\213.png",
+    "size": [
+      3098,
+      1564
+    ]
+  },
+  {
+    "number": 214,
+    "hash": "4ce220e6b8a9fd4254724fad9d050279b6e2259f",
+    "id": "3474:3724",
+    "name": "Screenshot 2022-12-06 at 22.37 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\214.png",
+    "size": [
+      2448,
+      706
+    ]
+  },
+  {
+    "number": 215,
+    "hash": "8e2e29dcb7d5352cee967f4e9429025412d47be3",
+    "id": "3474:3725",
+    "name": "Screenshot 2022-12-06 at 22.37 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\215.png",
+    "size": [
+      2610,
+      1070
+    ]
+  },
+  {
+    "number": 216,
+    "hash": "20275a3f9c0fa996c97ed1c6cd6aaff658dd886a",
+    "id": "3474:3728",
+    "name": "Screenshot 2022-12-06 at 23.47 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\216.png",
+    "size": [
+      1956,
+      2022
+    ]
+  },
+  {
+    "number": 217,
+    "hash": "074339d3f89fa4c3a75b65d0a89e97c1762f9e39",
+    "id": "3474:3730",
+    "name": "Screenshot 2022-12-06 at 23.47 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\217.png",
+    "size": [
+      314,
+      326
+    ]
+  },
+  {
+    "number": 218,
+    "hash": "bd0d7e257524c06482f0d8f74e8b27efe7cd7d8c",
+    "id": "3474:3732",
+    "name": "Screenshot 2022-12-06 at 23.31 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\218.png",
+    "size": [
+      154,
+      82
+    ]
+  },
+  {
+    "number": 219,
+    "hash": "f1a6e3566c9018a876414927c44add29301e9cbb",
+    "id": "3474:3734",
+    "name": "Screenshot 2022-12-06 at 23.30 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\219.png",
+    "size": [
+      578,
+      534
+    ]
+  },
+  {
+    "number": 220,
+    "hash": "f95d021f1fb002e9176840f99b11ee26ecb32e62",
+    "id": "3474:3737",
+    "name": "Screenshot 2022-12-06 at 23.33 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\220.png",
+    "size": [
+      944,
+      86
+    ]
+  },
+  {
+    "number": 221,
+    "hash": "f5f7383ab1c8865d56fe3bdb316b4101f5f86f6a",
+    "id": "3474:3740",
+    "name": "Screenshot 2022-12-06 at 23.34 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\221.png",
+    "size": [
+      486,
+      272
+    ]
+  },
+  {
+    "number": 222,
+    "hash": "334c178d54d609ad5e28f37ddbb9fbb4064bbd00",
+    "id": "3474:3743",
+    "name": "Screenshot 2022-12-06 at 23.34 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\222.png",
+    "size": [
+      468,
+      438
+    ]
+  },
+  {
+    "number": 223,
+    "hash": "876c0234f37fe69ff52628c75a0c9571f8eeccc9",
+    "id": "3474:3746",
+    "name": "Screenshot 2022-12-06 at 23.58 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\223.png",
+    "size": [
+      3584,
+      1792
+    ]
+  },
+  {
+    "number": 224,
+    "hash": "e0eb09860748fd1115e428f2b3ee46e1d5e4dc4e",
+    "id": "3474:3748",
+    "name": "Screenshot 2022-12-06 at 23.59 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\224.png",
+    "size": [
+      322,
+      324
+    ]
+  },
+  {
+    "number": 225,
+    "hash": "cb8969aa80a6a9bd9d5142c6a6fc4f09c7695481",
+    "id": "3474:3751",
+    "name": "Screenshot 2022-12-07 at 00.05 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\225.png",
+    "size": [
+      3116,
+      1760
+    ]
+  },
+  {
+    "number": 226,
+    "hash": "b66245db37d94cc381d3dcb14e5a842b8346ae0d",
+    "id": "3474:3753",
+    "name": "Screenshot 2022-12-07 at 00.05 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\226.png",
+    "size": [
+      328,
+      328
+    ]
+  },
+  {
+    "number": 227,
+    "hash": "9116bba2368d49c032db9f769d78c655cb84cf76",
+    "id": "3474:3757",
+    "name": "Screenshot 2022-12-07 at 00.06 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\227.png",
+    "size": [
+      1388,
+      96
+    ]
+  },
+  {
+    "number": 228,
+    "hash": "8582ebe2eaf794c66e5ca40af13bbcfca1b01bcd",
+    "id": "3474:3758",
+    "name": "image 15",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\228.png",
+    "size": [
+      300,
+      193
+    ]
+  },
+  {
+    "number": 229,
+    "hash": "c0601006350c7becec2295bf24cdabc0df2d0b60",
+    "id": "3474:3759",
+    "name": "Screenshot 2022-12-07 at 00.07 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\229.png",
+    "size": [
+      464,
+      178
+    ]
+  },
+  {
+    "number": 230,
+    "hash": "a560b104082bc135efa167ca9dd80ee7a039326a",
+    "id": "3474:3763",
+    "name": "Screenshot 2022-12-07 at 00.08 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\230.png",
+    "size": [
+      446,
+      210
+    ]
+  },
+  {
+    "number": 231,
+    "hash": "0255297139513c2a5127b31968639c00ddb0add3",
+    "id": "3474:3764",
+    "name": "image 16",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\231.png",
+    "size": [
+      500,
+      193
+    ]
+  },
+  {
+    "number": 232,
+    "hash": "eed69cb852e38aa160f240a5af4cc17ffc8f6450",
+    "id": "3474:3768",
+    "name": "Screenshot 2022-12-07 at 00.08 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\232.png",
+    "size": [
+      440,
+      218
+    ]
+  },
+  {
+    "number": 233,
+    "hash": "92cc6c31b0998aef72173f4f95a126bf541f9f90",
+    "id": "3474:3769",
+    "name": "image 17",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\233.png",
+    "size": [
+      500,
+      193
+    ]
+  },
+  {
+    "number": 234,
+    "hash": "eca18f9ddafab348243918cacb3ab7f898180cab",
+    "id": "3474:3772",
+    "name": "Screenshot 2022-12-07 at 00.19 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\234.png",
+    "size": [
+      472,
+      214
+    ]
+  },
+  {
+    "number": 235,
+    "hash": "e115b7510fbbc11e5d06baf92f8b14911804d80f",
+    "id": "3474:3774",
+    "name": "image 18",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\235.png",
+    "size": [
+      500,
+      193
+    ]
+  },
+  {
+    "number": 236,
+    "hash": "e791a28a80fd3f28d2e9d66960ce64f13ad02f20",
+    "id": "3474:3778",
+    "name": "Screenshot 2022-12-07 at 00.21 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\236.png",
+    "size": [
+      434,
+      198
+    ]
+  },
+  {
+    "number": 237,
+    "hash": "93f626413c8213b88f85a1cbd5ec9f8bbca7fd2c",
+    "id": "3474:3779",
+    "name": "image 19",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\237.png",
+    "size": [
+      500,
+      193
+    ]
+  },
+  {
+    "number": 238,
+    "hash": "337f939d6306272366c7099e9d04f8622aff2375",
+    "id": "3474:3783",
+    "name": "Screenshot 2022-12-07 at 00.22 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\238.png",
+    "size": [
+      454,
+      216
+    ]
+  },
+  {
+    "number": 239,
+    "hash": "d790e3caaa1bb9bfacbfb96f8358496e51831bd3",
+    "id": "3474:3791",
+    "name": "image 21",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\239.png",
+    "size": [
+      730,
+      411
+    ]
+  },
+  {
+    "number": 240,
+    "hash": "4cf39a1a2d5d367471bd6014815ecbbfd2fef942",
+    "id": "3474:3795",
+    "name": "image 22",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\240.png",
+    "size": [
+      730,
+      411
+    ]
+  },
+  {
+    "number": 241,
+    "hash": "c50b455abac12af921c218e0d45a4b8caa153ea7",
+    "id": "3474:3796",
+    "name": "image 23",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\241.png",
+    "size": [
+      730,
+      411
+    ]
+  },
+  {
+    "number": 242,
+    "hash": "c1cb177d3b3179072c7c387d94f28d425fc59779",
+    "id": "3474:3800",
+    "name": "Screenshot 2022-12-07 at 00.44 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\242.png",
+    "size": [
+      992,
+      928
+    ]
+  },
+  {
+    "number": 243,
+    "hash": "0b717dc7ab947fc3f01a0cb81043a280891fc4f4",
+    "id": "3474:3801",
+    "name": "Screenshot 2022-12-07 at 00.42 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\243.png",
+    "size": [
+      702,
+      624
+    ]
+  },
+  {
+    "number": 244,
+    "hash": "b4b4858335a1c41857c0b65bf646b1278aa377d4",
+    "id": "3474:3802",
+    "name": "Screenshot 2022-12-07 at 00.44 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\244.png",
+    "size": [
+      3584,
+      290
+    ]
+  },
+  {
+    "number": 245,
+    "hash": "deaeac3f17363c91e4404dc6dce8c1d2c8fe06a3",
+    "id": "3474:3804",
+    "name": "Screenshot 2022-12-07 at 00.49 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\245.png",
+    "size": [
+      346,
+      278
+    ]
+  },
+  {
+    "number": 246,
+    "hash": "12812f5673fff629437502ae1ae4c6f4496189ac",
+    "id": "3474:3805",
+    "name": "Screenshot 2022-12-07 at 00.50 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\246.png",
+    "size": [
+      3108,
+      422
+    ]
+  },
+  {
+    "number": 247,
+    "hash": "416fb363d5c7e3bf4d253cf595aa19dd5500a1c9",
+    "id": "3474:3806",
+    "name": "Screenshot 2022-12-07 at 00.52 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\247.png",
+    "size": [
+      2238,
+      1120
+    ]
+  },
+  {
+    "number": 248,
+    "hash": "cd90673478f82a1aa7a806fa35ae2b452121cfe7",
+    "id": "3474:3810",
+    "name": "1 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\248.png",
+    "size": [
+      1000,
+      1000
+    ]
+  },
+  {
+    "number": 249,
+    "hash": "95a16625acb0fad796778a1b2972cd7b1cb07d27",
+    "id": "3474:3812",
+    "name": "2 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\249.png",
+    "size": [
+      1352,
+      960
+    ]
+  },
+  {
+    "number": 250,
+    "hash": "87f7cac22ae9b8b4f8e686b0ffde450ecef896fe",
+    "id": "3474:3814",
+    "name": "Screenshot 2023-05-10 at 19.53 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\250.png",
+    "size": [
+      1934,
+      1174
+    ]
+  },
+  {
+    "number": 251,
+    "hash": "6d5f5b12c6960bf3c8165e233712b556d0254a63",
+    "id": "3474:3816",
+    "name": "Screenshot 2023-05-10 at 19.54 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\251.png",
+    "size": [
+      1930,
+      1146
+    ]
+  },
+  {
+    "number": 252,
+    "hash": "f66486eff18e1b93a44497d04572ed72caaa0734",
+    "id": "3474:3818",
+    "name": "Screenshot 2023-05-10 at 19.54 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\252.png",
+    "size": [
+      1504,
+      1278
+    ]
+  },
+  {
+    "number": 253,
+    "hash": "aa925e61eb9014b0219e495bee11424b1ff83d43",
+    "id": "3474:3820",
+    "name": "Screenshot 2023-05-10 at 19.58 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\253.png",
+    "size": [
+      1410,
+      836
+    ]
+  },
+  {
+    "number": 254,
+    "hash": "17929be5f6f42687141ee2bd02af02128c15818c",
+    "id": "3474:3822",
+    "name": "3 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\254.png",
+    "size": [
+      1909,
+      1280
+    ]
+  },
+  {
+    "number": 255,
+    "hash": "251a2ac21583f99efa87c1f109d1f3b066c1859e",
+    "id": "3474:3824",
+    "name": "4 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\255.png",
+    "size": [
+      842,
+      1110
+    ]
+  },
+  {
+    "number": 256,
+    "hash": "2cd29970dc4012f7749bc5f96389e9bbc0be9f6c",
+    "id": "3596:3895",
+    "name": "image 72",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "Images"
+    ],
+    "file": ".analysis-cache\\jam-images\\256.png",
+    "size": [
+      1800,
+      1200
+    ]
+  },
+  {
+    "number": 257,
+    "hash": "2f4e0397f8bd49af4e597f5af8a4393293683ad1",
+    "id": "3698:3579",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\257.png",
+    "size": [
+      1920,
+      255
+    ]
+  },
+  {
+    "number": 258,
+    "hash": "f2ef7bc9e858bd8492062afc7401547dd3555a05",
+    "id": "3698:3580",
+    "name": "image 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\258.png",
+    "size": [
+      1920,
+      255
+    ]
+  },
+  {
+    "number": 259,
+    "hash": "28f3c15c098963f4095bc0fb152f325c895654db",
+    "id": "3698:3582",
+    "name": "image 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\259.png",
+    "size": [
+      1920,
+      500
+    ]
+  },
+  {
+    "number": 260,
+    "hash": "9ee4dea46188aa670441d3d1a8dd446989a810ff",
+    "id": "3698:3584",
+    "name": "image 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\260.png",
+    "size": [
+      1920,
+      640
+    ]
+  },
+  {
+    "number": 261,
+    "hash": "ba424037fa6f088a724729285994b7c2a897b02f",
+    "id": "3698:3586",
+    "name": "image 5",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\261.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 262,
+    "hash": "b4803e875c69ebebdc3c4b0a87e03ee494ed7dbc",
+    "id": "3698:3588",
+    "name": "Screenshot 2022-12-05 at 14.10 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\262.png",
+    "size": [
+      1446,
+      1064
+    ]
+  },
+  {
+    "number": 263,
+    "hash": "24c1fa25284503fee64dfbdc8f2c3897278402a6",
+    "id": "3698:3589",
+    "name": "Screenshot 2022-12-05 at 14.11 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\263.png",
+    "size": [
+      1682,
+      514
+    ]
+  },
+  {
+    "number": 264,
+    "hash": "a6f6d59a402efe81a5b7a2e7234e4684d36bf6de",
+    "id": "3698:3590",
+    "name": "Frame",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid"
+    ],
+    "file": ".analysis-cache\\jam-images\\264.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 265,
+    "hash": "bb3470bf434566eb22c78dd2e45c48ad40624577",
+    "id": "3698:3592",
+    "name": "image 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\265.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 266,
+    "hash": "8920a39eeb46a13f5fd9927f990b1abbc092439b",
+    "id": "3698:3593",
+    "name": "Screenshot 2022-12-05 at 14.12 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\266.png",
+    "size": [
+      950,
+      400
+    ]
+  },
+  {
+    "number": 267,
+    "hash": "7729bafa627d340e6d2abb627ce076198932156d",
+    "id": "3698:3595",
+    "name": "image 7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\267.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 268,
+    "hash": "d0dcbf272b1fde49d00dc8940f456eb93e82862a",
+    "id": "3698:3597",
+    "name": "Screenshot 2022-12-05 at 14.14 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\268.png",
+    "size": [
+      674,
+      800
+    ]
+  },
+  {
+    "number": 269,
+    "hash": "7cc3320056bb3cc24a54370eb5eaa92c8c2f68da",
+    "id": "3698:3599",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\269.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 270,
+    "hash": "dfd77d0bdef4fc5b8c5129558b27700bbefbb9e8",
+    "id": "3698:3600",
+    "name": "Screenshot 2022-12-05 at 14.15 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\270.png",
+    "size": [
+      650,
+      486
+    ]
+  },
+  {
+    "number": 271,
+    "hash": "166104eb1e63d50e0890076ebbb2e8446bafde06",
+    "id": "3698:3602",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\271.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 272,
+    "hash": "70cff7de2da73cd9a5afed559a3d9d24fe622d51",
+    "id": "3698:3603",
+    "name": "Screenshot 2022-12-05 at 14.16 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\272.png",
+    "size": [
+      490,
+      240
+    ]
+  },
+  {
+    "number": 273,
+    "hash": "e2c2395b9a0d543dc194652514ab7535218812f8",
+    "id": "3698:3605",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\273.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 274,
+    "hash": "b3ddbc302e6821254824756312fb43f24f92c365",
+    "id": "3698:3606",
+    "name": "Screenshot 2022-12-05 at 14.16 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\274.png",
+    "size": [
+      434,
+      200
+    ]
+  },
+  {
+    "number": 275,
+    "hash": "b46f2c24758b97d2fad942af82b017714dc68dde",
+    "id": "3698:3608",
+    "name": "image 11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\275.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 276,
+    "hash": "04fe0f7166945c422abaec9e6966439029620b10",
+    "id": "3698:3609",
+    "name": "Screenshot 2022-12-05 at 14.17 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\276.png",
+    "size": [
+      400,
+      156
+    ]
+  },
+  {
+    "number": 277,
+    "hash": "be54cc358d023dddfed1c39d81c0fb23e88c500e",
+    "id": "3698:3611",
+    "name": "image 12",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\277.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 278,
+    "hash": "b40927c85f4a5cdf689c625847971d819e1a7954",
+    "id": "3698:3612",
+    "name": "Screenshot 2022-12-05 at 14.18 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\278.png",
+    "size": [
+      410,
+      148
+    ]
+  },
+  {
+    "number": 279,
+    "hash": "1fd3bada7c7417233b0c0c953a78efd0bcd8dcd2",
+    "id": "3698:3614",
+    "name": "Screenshot 2022-12-05 at 14.18 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\279.png",
+    "size": [
+      976,
+      1090
+    ]
+  },
+  {
+    "number": 280,
+    "hash": "248459a50fda82037a261cc940ac0624efe0df53",
+    "id": "3698:3616",
+    "name": "Screenshot 2022-12-05 at 14.18 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\280.png",
+    "size": [
+      516,
+      564
+    ]
+  },
+  {
+    "number": 281,
+    "hash": "6def14122c87ed7d7421034abf109a12e7f88206",
+    "id": "3698:3618",
+    "name": "Screenshot 2022-12-05 at 14.19 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\281.png",
+    "size": [
+      1132,
+      1806
+    ]
+  },
+  {
+    "number": 282,
+    "hash": "f1eb0b2e0c342e64a5e6a22249ab15388217b512",
+    "id": "3698:3619",
+    "name": "image 13",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\282.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 283,
+    "hash": "0cbc6273ca09b687823cf8ab90369d50468db69d",
+    "id": "3698:3621",
+    "name": "Screenshot 2022-12-05 at 14.20 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\283.png",
+    "size": [
+      1622,
+      1748
+    ]
+  },
+  {
+    "number": 284,
+    "hash": "52fe19fb321b651e9ab4ebe64fdc9ea04468d9c4",
+    "id": "3698:3622",
+    "name": "image 14",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\284.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 285,
+    "hash": "922373ebb34b9e0ff491cc3d8a0ea8c1c08c1104",
+    "id": "3698:3624",
+    "name": "image 15",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\285.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 286,
+    "hash": "140afdef84dbc546a3df8f21b1759fa3c9f4a8d2",
+    "id": "3698:3625",
+    "name": "Screenshot 2022-12-05 at 14.21 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\286.png",
+    "size": [
+      452,
+      398
+    ]
+  },
+  {
+    "number": 287,
+    "hash": "bb10a4e11d3d4d5449e44155e8596392b103028c",
+    "id": "3698:3627",
+    "name": "image 16",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\287.png",
+    "size": [
+      1920,
+      944
+    ]
+  },
+  {
+    "number": 288,
+    "hash": "93a9c800d1067af3a326594467264608ba68bee8",
+    "id": "3698:3628",
+    "name": "Screenshot 2022-12-05 at 14.22 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\288.png",
+    "size": [
+      386,
+      412
+    ]
+  },
+  {
+    "number": 289,
+    "hash": "dc05503ec71df9d4e67e9824a8442d1fbf2bfdde",
+    "id": "3698:3630",
+    "name": "image 17",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\289.png",
+    "size": [
+      1920,
+      884
+    ]
+  },
+  {
+    "number": 290,
+    "hash": "16974f6317d7454d29d25e78f3023ed1575ac9e9",
+    "id": "3698:3632",
+    "name": "Screenshot 2022-12-05 at 10.51 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\290.png",
+    "size": [
+      3582,
+      2028
+    ]
+  },
+  {
+    "number": 291,
+    "hash": "ab7252f6b04d8763fbdcc83e2d1eed46b9d5061e",
+    "id": "3698:3634",
+    "name": "Screenshot 2022-12-05 at 10.50 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\291.png",
+    "size": [
+      324,
+      326
+    ]
+  },
+  {
+    "number": 292,
+    "hash": "b55e21381661f67f863268ed3771387476a3802d",
+    "id": "3698:3636",
+    "name": "Screenshot 2022-12-05 at 14.26 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\292.png",
+    "size": [
+      366,
+      350
+    ]
+  },
+  {
+    "number": 293,
+    "hash": "b3b7f6e6bf68b3feb48b3bd5ec36ba80125eeb71",
+    "id": "3698:3637",
+    "name": "Screenshot 2022-12-05 at 14.26 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Grid",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\293.png",
+    "size": [
+      2986,
+      2028
+    ]
+  },
+  {
+    "number": 294,
+    "hash": "cd1c9479dc805df1e7a892c9a6c9f02b37e03dd2",
+    "id": "3698:3640",
+    "name": "11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\294.png",
+    "size": [
+      620,
+      225
+    ]
+  },
+  {
+    "number": 295,
+    "hash": "cf15bdf2381826e20d19fa1419abfa8de87622a0",
+    "id": "3698:3642",
+    "name": "7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\295.png",
+    "size": [
+      620,
+      225
+    ]
+  },
+  {
+    "number": 296,
+    "hash": "d779a9f4f1b74e2eaee2f407187a2bd95730c591",
+    "id": "3698:3644",
+    "name": "Screenshot 2022-12-04 at 13.25 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\296.png",
+    "size": [
+      1154,
+      380
+    ]
+  },
+  {
+    "number": 297,
+    "hash": "57378274d255bec28460c0143768895a7487ce3d",
+    "id": "3698:3646",
+    "name": "Screenshot 2022-12-04 at 13.28 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\297.png",
+    "size": [
+      816,
+      798
+    ]
+  },
+  {
+    "number": 298,
+    "hash": "40f45b9958a0fd2dfbf7499513539c63426706a1",
+    "id": "3698:3648",
+    "name": "Screenshot 2022-12-04 at 13.29 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\298.png",
+    "size": [
+      806,
+      1336
+    ]
+  },
+  {
+    "number": 299,
+    "hash": "67850c13d2ab389df0fccb32b6fed57e6b207d9b",
+    "id": "3698:3649",
+    "name": "Screenshot 2022-12-04 at 13.29 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\299.png",
+    "size": [
+      648,
+      368
+    ]
+  },
+  {
+    "number": 300,
+    "hash": "f7de976dcb8bfcf62fdeb4ab845d15353b71cec3",
+    "id": "3698:3650",
+    "name": "Screenshot 2022-12-04 at 13.30 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\300.png",
+    "size": [
+      1234,
+      342
+    ]
+  },
+  {
+    "number": 301,
+    "hash": "30f80c548ff71846b5bc311acc77976172f8563f",
+    "id": "3698:3651",
+    "name": "Screenshot 2022-12-04 at 13.30 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\301.png",
+    "size": [
+      2042,
+      358
+    ]
+  },
+  {
+    "number": 302,
+    "hash": "fed5ca36a63db2d7fbf9b46d8aa6ebb399116b8e",
+    "id": "3698:3655",
+    "name": "Screenshot 2022-12-04 at 14.19 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\302.png",
+    "size": [
+      3584,
+      1902
+    ]
+  },
+  {
+    "number": 303,
+    "hash": "e5297e42dfd4b932623926c967bf3875f0e388e8",
+    "id": "3698:3656",
+    "name": "Screenshot 2022-12-04 at 14.19 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Media",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\303.png",
+    "size": [
+      322,
+      332
+    ]
+  },
+  {
+    "number": 304,
+    "hash": "f7d238c2e8447cf2f1f14da157b864a9a51ad7b1",
+    "id": "3698:3679",
+    "name": "Screenshot 2022-12-06 at 12.11 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\304.png",
+    "size": [
+      2944,
+      1906
+    ]
+  },
+  {
+    "number": 305,
+    "hash": "d6f317e71201be1e9727c5c533da7ed7a4626f2b",
+    "id": "3698:3680",
+    "name": "Screenshot 2022-12-06 at 12.11 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\305.png",
+    "size": [
+      320,
+      322
+    ]
+  },
+  {
+    "number": 306,
+    "hash": "a39f39f86550e634a942b85e3cf6babb0afd498b",
+    "id": "3698:3689",
+    "name": "image 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 1"
+    ],
+    "file": ".analysis-cache\\jam-images\\306.png",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "number": 307,
+    "hash": "a49b4c2a562667703c584b14fc61526a757ebe8f",
+    "id": "3698:3693",
+    "name": "Screenshot 2022-12-06 at 12.49 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\307.png",
+    "size": [
+      490,
+      276
+    ]
+  },
+  {
+    "number": 308,
+    "hash": "c4b128bae4951b44787db9771a6cdfda80580d3a",
+    "id": "3698:3698",
+    "name": "Screenshot 2022-12-06 at 12.53 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\308.png",
+    "size": [
+      728,
+      426
+    ]
+  },
+  {
+    "number": 309,
+    "hash": "6f1097ebe5e9e267ae7deb72fcbb135ca3384d12",
+    "id": "3698:3699",
+    "name": "Screenshot 2022-12-06 at 12.53 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\309.png",
+    "size": [
+      406,
+      120
+    ]
+  },
+  {
+    "number": 310,
+    "hash": "54bef40b2c03794943b66179721ed17a401ca905",
+    "id": "3698:3700",
+    "name": "Screenshot 2022-12-06 at 12.53 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\310.png",
+    "size": [
+      356,
+      82
+    ]
+  },
+  {
+    "number": 311,
+    "hash": "68181e2cdb727592671558876c2a12ce8281d165",
+    "id": "3698:3701",
+    "name": "Screenshot 2022-12-06 at 12.53 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\311.png",
+    "size": [
+      720,
+      418
+    ]
+  },
+  {
+    "number": 312,
+    "hash": "52fd39ec0195b8477a2289cd4ae0040b1c98a500",
+    "id": "3698:3704",
+    "name": "image 3",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\312.png",
+    "size": [
+      1920,
+      1096
+    ]
+  },
+  {
+    "number": 313,
+    "hash": "93041ed8910ed496df6f48a1756cf7a5256b5695",
+    "id": "3698:3705",
+    "name": "Screenshot 2022-12-06 at 12.54 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\313.png",
+    "size": [
+      790,
+      478
+    ]
+  },
+  {
+    "number": 314,
+    "hash": "994f42c781d077af983f91c3243a8c2b8aa41288",
+    "id": "3698:3708",
+    "name": "image 4",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\314.png",
+    "size": [
+      1920,
+      1112
+    ]
+  },
+  {
+    "number": 315,
+    "hash": "cc72307d52f059102785f6d42e055c46c618a519",
+    "id": "3698:3709",
+    "name": "Screenshot 2022-12-06 at 12.55 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\315.png",
+    "size": [
+      748,
+      630
+    ]
+  },
+  {
+    "number": 316,
+    "hash": "af0afe75c75129faf3c92de39dedf18ec2ac546f",
+    "id": "3698:3712",
+    "name": "image 5",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\316.png",
+    "size": [
+      1920,
+      1000
+    ]
+  },
+  {
+    "number": 317,
+    "hash": "7be0811b52002fb1f974c5428c6dd95c06aa0ee2",
+    "id": "3698:3715",
+    "name": "Screenshot 2022-12-06 at 12.57 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\317.png",
+    "size": [
+      330,
+      112
+    ]
+  },
+  {
+    "number": 318,
+    "hash": "84ccd9aa89b9dde62e389fd7748586bd5dbf99ae",
+    "id": "3698:3716",
+    "name": "Screenshot 2022-12-06 at 12.57 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\318.png",
+    "size": [
+      744,
+      608
+    ]
+  },
+  {
+    "number": 319,
+    "hash": "87e946b51ff33ce04fb274325810e09f2095d307",
+    "id": "3698:3720",
+    "name": "image 6",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 2"
+    ],
+    "file": ".analysis-cache\\jam-images\\319.png",
+    "size": [
+      1920,
+      640
+    ]
+  },
+  {
+    "number": 320,
+    "hash": "fd84536372e5b57d85840c852acd4cd36cb14190",
+    "id": "3698:3725",
+    "name": "Screenshot 2022-12-06 at 13.00 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\320.png",
+    "size": [
+      752,
+      232
+    ]
+  },
+  {
+    "number": 321,
+    "hash": "8fd209f2e74da8da1a19fb1223bed6949e2ce237",
+    "id": "3698:3726",
+    "name": "Screenshot 2022-12-06 at 13.01 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\321.png",
+    "size": [
+      390,
+      210
+    ]
+  },
+  {
+    "number": 322,
+    "hash": "115792e9dfea20198f02e7010597104e553b5982",
+    "id": "3698:3731",
+    "name": "image 7",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 4",
+      "Group 3"
+    ],
+    "file": ".analysis-cache\\jam-images\\322.png",
+    "size": [
+      1920,
+      200
+    ]
+  },
+  {
+    "number": 323,
+    "hash": "762c86ae449ae7a1c4eae1efecb34164dfe93b2c",
+    "id": "3698:3743",
+    "name": "Screenshot 2022-12-06 at 13.03 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\323.png",
+    "size": [
+      1106,
+      474
+    ]
+  },
+  {
+    "number": 324,
+    "hash": "b63af1ca111dd8b5441c72efe6b211cad9bd3434",
+    "id": "3698:3744",
+    "name": "Screenshot 2022-12-06 at 13.03 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\324.png",
+    "size": [
+      382,
+      190
+    ]
+  },
+  {
+    "number": 325,
+    "hash": "b9affd11099fa4c9b4067a2c0df30f8939d7c102",
+    "id": "3698:3748",
+    "name": "image 8",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 5"
+    ],
+    "file": ".analysis-cache\\jam-images\\325.png",
+    "size": [
+      1920,
+      588
+    ]
+  },
+  {
+    "number": 326,
+    "hash": "2e6b636c8b438fa75271a4dab55711aa83804f80",
+    "id": "3698:3751",
+    "name": "Screenshot 2022-12-06 at 13.05 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\326.png",
+    "size": [
+      878,
+      228
+    ]
+  },
+  {
+    "number": 327,
+    "hash": "1be23a2e4e00e9d61cb00568ef731ced23f42ae3",
+    "id": "3698:3752",
+    "name": "Screenshot 2022-12-06 at 13.05 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\327.png",
+    "size": [
+      404,
+      200
+    ]
+  },
+  {
+    "number": 328,
+    "hash": "7348bc7e260a69e211a1dc28dbed609d87f3afe2",
+    "id": "3698:3755",
+    "name": "image 9",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\328.png",
+    "size": [
+      1920,
+      800
+    ]
+  },
+  {
+    "number": 329,
+    "hash": "dddec3d0ef22c51d4472019f5246e18456c7c398",
+    "id": "3698:3758",
+    "name": "image 10",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\329.png",
+    "size": [
+      1920,
+      720
+    ]
+  },
+  {
+    "number": 330,
+    "hash": "b05ca47cafe4e590ec314a924a6204f0cf73f13a",
+    "id": "3698:3761",
+    "name": "Screenshot 2022-12-06 at 13.11 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\330.png",
+    "size": [
+      552,
+      236
+    ]
+  },
+  {
+    "number": 331,
+    "hash": "1881e91b4228adf648ec598c2362f48475160fab",
+    "id": "3698:3763",
+    "name": "Screenshot 2022-12-06 at 13.11 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 6"
+    ],
+    "file": ".analysis-cache\\jam-images\\331.png",
+    "size": [
+      1446,
+      724
+    ]
+  },
+  {
+    "number": 332,
+    "hash": "c06b83971868fb028ec331ff639a9bfd2b0133d1",
+    "id": "3698:3768",
+    "name": "image 11",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\332.png",
+    "size": [
+      1920,
+      680
+    ]
+  },
+  {
+    "number": 333,
+    "hash": "7e1b43398d75a77e73ac9d992c6f4611cc80b17d",
+    "id": "3698:3771",
+    "name": "Screenshot 2022-12-06 at 13.26 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\333.png",
+    "size": [
+      1046,
+      1274
+    ]
+  },
+  {
+    "number": 334,
+    "hash": "d165b94e95b96b9359e0736edc20234d8fb22a47",
+    "id": "3698:3772",
+    "name": "image 12",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\334.png",
+    "size": [
+      1920,
+      840
+    ]
+  },
+  {
+    "number": 335,
+    "hash": "b529fd45728679a08cbee959c27590e108c7cb39",
+    "id": "3698:3775",
+    "name": "Screenshot 2022-12-06 at 13.27 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\335.png",
+    "size": [
+      682,
+      160
+    ]
+  },
+  {
+    "number": 336,
+    "hash": "9c56480287207ca7b95b1c84cc0315a4d07285ce",
+    "id": "3698:3776",
+    "name": "Screenshot 2022-12-06 at 13.27 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\336.png",
+    "size": [
+      834,
+      680
+    ]
+  },
+  {
+    "number": 337,
+    "hash": "043a6cbab329e5771b5e9745ac302130bf09263f",
+    "id": "3698:3778",
+    "name": "image 13",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame",
+      "Group 7"
+    ],
+    "file": ".analysis-cache\\jam-images\\337.png",
+    "size": [
+      1920,
+      648
+    ]
+  },
+  {
+    "number": 338,
+    "hash": "081deed0687de44268d4ff2e783a36868086d3d6",
+    "id": "3698:3783",
+    "name": "Screenshot 2022-12-06 at 13.40 1",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\338.png",
+    "size": [
+      852,
+      274
+    ]
+  },
+  {
+    "number": 339,
+    "hash": "3e2c7ce6c612acb72e09c4121bf5bd514641dcc8",
+    "id": "3698:3784",
+    "name": "image 14",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\339.png",
+    "size": [
+      1920,
+      540
+    ]
+  },
+  {
+    "number": 340,
+    "hash": "fd79403a917d6f56546b4c0ca7c4262b6e26b0f8",
+    "id": "3698:3785",
+    "name": "Screenshot 2022-12-06 at 13.40 2",
+    "parents": [
+      "Document",
+      "Materials",
+      "Interaction Design & Usability",
+      "CSS",
+      "Position & Z-index",
+      "Frame"
+    ],
+    "file": ".analysis-cache\\jam-images\\340.png",
+    "size": [
+      618,
+      836
+    ]
+  }
+]

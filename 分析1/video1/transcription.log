@@ -1,0 +1,519 @@
+whisper_init_from_file_with_params_no_state: loading model from '.analysis-tools/ggml-small.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 1
+whisper_init_with_params_no_state: dtw        = 0
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) RaptorLake-S Mobile Graphics Controller (Intel Corporation) | uma: 1 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 4060 Laptop GPU (NVIDIA) | uma: 0 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: KHR_coopmat
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:      Vulkan1 total size =   487.01 MB
+whisper_model_load: model size    =  487.01 MB
+whisper_backend_init_gpu: device 0: Vulkan0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: Vulkan0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: device 1: Vulkan1 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: Vulkan1 (type: 1, cnt: 1)
+whisper_backend_init_gpu: using Vulkan1 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =   29.24 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+
+system_info: n_threads = 6 / 32 | WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | 
+
+main: processing '.analysis-cache\video1\audio.wav' (56046592 samples, 3502.9 sec), 6 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:11.220]   All right, I hope you already play this game. So instead of play the game right now, we try to apply our knowledge to recreate this navigation on top.
+[00:00:11.220 --> 00:00:21.520]   Okay, over here. Alright, so.
+[00:00:21.520 --> 00:00:25.740]   I again going to create everything from scratch.
+[00:00:25.740 --> 00:00:30.680]   I will share the code with you. So, I just do the.
+[00:00:30.680 --> 00:00:36.840]   Project for 3D exists. So, let's do project 5.
+[00:00:38.340 --> 00:00:42.220]   I open the ABS code.
+[00:00:42.220 --> 00:00:46.240]   Again, I create 1st.
+[00:00:46.240 --> 00:00:54.880]   I create HTML 5 then I just type in HTML 5.
+[00:00:54.880 --> 00:01:03.080]   It's like this. Okay, so, and don't forget because like when you do this and you see you don't have open.
+[00:01:03.080 --> 00:01:07.460]   Uh, with the lights are because you didn't allow.
+[00:01:07.460 --> 00:01:11.660]   There, like it's here need to allow it first.
+[00:01:11.660 --> 00:01:16.200]   And then you'll be able to open the lights are.
+[00:01:16.200 --> 00:01:34.640]   Okay, I'll open it here.
+[00:01:34.640 --> 00:01:38.940]   So, I have right now nothing inside.
+[00:01:38.940 --> 00:01:44.260]   So, what do you do next? I'm going to.
+[00:01:44.260 --> 00:01:49.620]   Create again the main blocks header.
+[00:01:49.620 --> 00:01:54.980]   Main and footer.
+[00:01:54.980 --> 00:02:24.220]   Right. So, the, the, the 1st thing before we even like, you know, start coding.
+[00:02:24.220 --> 00:02:32.740]   We try to break it down those things, right? So, 1st of all, we understand there are a few things, for example, here.
+[00:02:32.740 --> 00:02:40.060]   Right now, this is our.
+[00:02:40.060 --> 00:02:55.620]   Our header, right? So, this is our head right now is our header.
+[00:02:55.620 --> 00:03:08.420]   Okay, so, inside of the header, you can visually divide it in 2 parts. Right? So, the 1st part is going to be on, on this side.
+[00:03:08.420 --> 00:03:13.540]   Right. And another 1, 1 least set.
+[00:03:13.540 --> 00:03:43.220]   Then we can break it down even on the smaller parts.
+[00:03:43.220 --> 00:03:51.380]   Over here.
+[00:03:51.380 --> 00:04:00.340]   So, we have this and we have this.
+[00:04:00.340 --> 00:04:04.700]   And over here.
+[00:04:04.700 --> 00:04:07.260]   We have basically 2 buttons.
+[00:04:07.260 --> 00:04:16.260]   This one and this one.
+[00:04:16.260 --> 00:04:18.580]   Inside of here.
+[00:04:18.580 --> 00:04:36.140]   We have also the collection of elements.
+[00:04:36.140 --> 00:04:40.220]   Okay, so more likes like this.
+[00:04:40.220 --> 00:04:49.740]   Right. Okay, then 1 more thing is, in which cases, we need to use this.
+[00:04:49.740 --> 00:04:54.740]   The thing is, is it comes to usability? Let's say, if we infinitely.
+[00:04:54.740 --> 00:05:12.620]   So, infinitely going to stretch our, our, our screen, right? We don't want this whole content to also be stretched. Right? So, we need to put like limits to the stretching.
+[00:05:12.620 --> 00:05:38.620]   So, in this case, in this case, we need to somehow fix these elements in this space. Right. So they cannot grow. They cannot be stretched like towards this point. Right.
+[00:05:38.620 --> 00:05:45.620]   We, we should, this allow them to move it to the here, right? Or to this year.
+[00:05:45.620 --> 00:06:02.620]   So, in this case, we need to add the container around it.
+[00:06:02.620 --> 00:06:12.620]   That will limit them inside, like this.
+[00:06:12.620 --> 00:06:19.620]   And this is where we're going to use.
+[00:06:19.620 --> 00:06:39.620]   Before.
+[00:06:39.620 --> 00:06:42.620]   Okay.
+[00:06:42.620 --> 00:06:47.620]   So, this is going to be our deep.
+[00:06:47.620 --> 00:06:56.620]   So the green one is going to be our deep.
+[00:06:56.620 --> 00:06:59.620]   This is going to be our header. Right.
+[00:06:59.620 --> 00:07:02.620]   Then inside.
+[00:07:02.620 --> 00:07:04.620]   The red one.
+[00:07:04.620 --> 00:07:05.620]   Right.
+[00:07:05.620 --> 00:07:18.620]   It's going to be our navigation.
+[00:07:18.620 --> 00:07:26.620]   Instead of navigation, we have the purple.
+[00:07:26.620 --> 00:07:38.620]   So we have a inside of a hate. We have the image, right? Or it could be not only image could be svg that we're going to learn later on. Right.
+[00:07:38.620 --> 00:07:51.620]   Any of them either svg or.
+[00:07:51.620 --> 00:07:57.620]   The image or svg. Right. This is the here.
+[00:07:57.620 --> 00:08:06.620]   Then we have navigation. Then on the right side, we have.
+[00:08:06.620 --> 00:08:21.620]   Inside of you, we have four times like this. Right.
+[00:08:21.620 --> 00:08:31.620]   Inside of the will have a.
+[00:08:31.620 --> 00:08:43.620]   Right.
+[00:08:43.620 --> 00:09:02.620]   Right.
+[00:09:02.620 --> 00:09:17.620]   Inside of the will have a.
+[00:09:17.620 --> 00:09:32.620]   Inside of the will have a.
+[00:09:32.620 --> 00:09:47.620]   Inside of the will have a.
+[00:09:47.620 --> 00:10:01.620]   So there's one thing regarding the products as you can see here it has this carrot over here. So it's a basically drop down list. So it means when you hover over it, or click on it, right, it will give you.
+[00:10:01.620 --> 00:10:07.620]   A list right offense. So you could be another inside. Yeah.
+[00:10:07.620 --> 00:10:09.620]   With eyes.
+[00:10:09.620 --> 00:10:10.620]   Yeah.
+[00:10:10.620 --> 00:10:12.620]   And inside of the links.
+[00:10:12.620 --> 00:10:14.620]   For each.
+[00:10:14.620 --> 00:10:15.620]   Right.
+[00:10:15.620 --> 00:10:22.620]   When you basically hover over it. So there are many ways you can approach this, but the best way, of course, is going to be JavaScript.
+[00:10:22.620 --> 00:10:28.620]   But there are other ways that you can use just basically existing HTML tags for it.
+[00:10:28.620 --> 00:10:31.620]   You can use elements.
+[00:10:31.620 --> 00:10:35.620]   It's called summary.
+[00:10:35.620 --> 00:10:38.620]   Right. So something like this.
+[00:10:38.620 --> 00:10:52.620]   Yeah, and as a carrot can just direct the drop can either press it and it's going to review those things right. There's also menu.
+[00:10:52.620 --> 00:10:58.620]   Not this one.
+[00:10:58.620 --> 00:11:02.620]   Sorry, not in the manual was it.
+[00:11:02.620 --> 00:11:07.620]   So we have the name, the drop down.
+[00:11:07.620 --> 00:11:10.620]   Summary details.
+[00:11:10.620 --> 00:11:21.620]   It was details.
+[00:11:21.620 --> 00:11:23.620]   Yeah, so the details.
+[00:11:23.620 --> 00:11:26.620]   Look this.
+[00:11:44.620 --> 00:11:51.620]   So you basically can approach it in a different ways. For example, transparent.
+[00:11:51.620 --> 00:11:59.620]   Right. So, for example, instead of here, you have like list of laptops, right? Smartphones.
+[00:11:59.620 --> 00:12:03.620]   Yeah, desktop.
+[00:12:03.620 --> 00:12:14.620]   Yeah, on something like this. Okay, so when you click on this so you can approach this almost different ways, you can either approach this as a.
+[00:12:14.620 --> 00:12:19.620]   Yeah, as button.
+[00:12:19.620 --> 00:12:20.620]   Yeah.
+[00:12:20.620 --> 00:12:34.620]   Or as detail.
+[00:12:34.620 --> 00:12:47.620]   Okay, it's total up to you, but we're going to use approach of a layer on when we reach the JavaScript will show you how to do it. Right. Because even AI when you ask to generate this navigation bar is probably going to use the just a.
+[00:12:47.620 --> 00:13:05.620]   Okay, and then the last one over here is basically the same thing, but we just two elements. Right. So we have just this.
+[00:13:05.620 --> 00:13:07.620]   It could be a.
+[00:13:07.620 --> 00:13:11.620]   Or it could be also the buttons.
+[00:13:11.620 --> 00:13:18.620]   Okay, so we're going to be using.
+[00:13:18.620 --> 00:13:24.620]   Yeah, so we're going to be using.
+[00:13:24.620 --> 00:13:31.620]   Yeah, so we're going to be using.
+[00:13:31.620 --> 00:13:53.620]   Okay, so, but the thing is to have the tax and use it for CSS no good. So right now we understand what we need to write what elements we have right so we start with this.
+[00:13:53.620 --> 00:14:02.620]   So inside of the header, we have deep, right. So this green thing is a deep, right, then we have an app.
+[00:14:02.620 --> 00:14:09.620]   Yeah, our navigation, then we have.
+[00:14:09.620 --> 00:14:26.620]   We have for the buttons right inside of you have I you have the button. Right. So something like this. Okay, two buttons, which basically was.
+[00:14:26.620 --> 00:14:33.620]   It's logging.
+[00:14:33.620 --> 00:14:35.620]   And get started.
+[00:14:35.620 --> 00:14:38.620]   Okay.
+[00:14:38.620 --> 00:14:44.620]   Inside of navigation over here. This is our navigation now. Right.
+[00:14:44.620 --> 00:14:47.620]   We have a logo.
+[00:14:47.620 --> 00:14:50.620]   So for now we just use the image.
+[00:14:50.620 --> 00:14:56.620]   Then we have you L.
+[00:14:56.620 --> 00:15:09.620]   Oh, I.
+[00:15:09.620 --> 00:15:22.620]   I, how many times four times right with a in it.
+[00:15:22.620 --> 00:15:27.620]   And.
+[00:15:27.620 --> 00:15:32.620]   I just.
+[00:15:32.620 --> 00:15:38.620]   I just.
+[00:15:38.620 --> 00:15:53.620]   I just.
+[00:15:53.670 --> 00:15:57.670]   (speaking in foreign language)
+[00:16:21.710 --> 00:16:26.710]   - Milk Center and pricing.
+[00:16:30.390 --> 00:16:34.490]   Okay, so we done basically our HTML part.
+[00:16:35.830 --> 00:16:40.830]   Now what we need to do is deal with CSS, right?
+[00:16:42.150 --> 00:16:47.150]   So to deal with CSS, we create style.css over here.
+[00:16:48.590 --> 00:16:50.430]   I'll put it on the right side.
+[00:16:50.430 --> 00:16:52.110]   We have CSS on the right.
+[00:16:52.110 --> 00:16:54.870]   We have HTML on the left, right?
+[00:16:54.870 --> 00:16:58.070]   (speaking in foreign language)
+[00:16:58.070 --> 00:17:00.710]   So first thing first that we need to check
+[00:17:00.710 --> 00:17:04.030]   if we connect them together, right?
+[00:17:04.030 --> 00:17:05.750]   And make sure that we connect it.
+[00:17:05.750 --> 00:17:09.430]   So for that, I just type on the body, just to check.
+[00:17:09.430 --> 00:17:11.910]   I do the background color.
+[00:17:11.910 --> 00:17:13.930]   Let's see, red.
+[00:17:15.870 --> 00:17:16.770]   I open up.
+[00:17:17.990 --> 00:17:22.070]   (speaking in foreign language)
+[00:17:28.590 --> 00:17:30.210]   So you see, no changes.
+[00:17:30.210 --> 00:17:31.630]   It means we didn't connect them.
+[00:17:31.630 --> 00:17:36.130]   So I just need to in the head, provide the link to the styles.
+[00:17:37.070 --> 00:17:40.910]   (speaking in foreign language)
+[00:17:40.910 --> 00:18:02.910]   Okay, and one more thing, because you most of the things in the code, you're going to top, especially the name of the classes, right, that are going to use for CSS, you're going to use English words in order to make sure that you spell correctly and you don't make typos and mistakes.
+[00:18:02.910 --> 00:18:21.910]   There's an extension called a spell checker.
+[00:18:21.910 --> 00:18:31.910]   Yeah, so it's called the code spell checker.
+[00:18:31.910 --> 00:18:34.910]   Okay.
+[00:18:34.910 --> 00:18:37.910]   The code spell checker.
+[00:18:37.910 --> 00:18:50.910]   And now, if you misspell something like this, you see, it's going to highlight it.
+[00:18:50.910 --> 00:18:55.910]   Okay, so just install the code spell checker.
+[00:18:55.910 --> 00:19:03.910]   All right.
+[00:19:03.910 --> 00:19:08.910]   So now we're going back to the Figma.
+[00:19:08.910 --> 00:19:19.910]   We have the structure. We have HTML text, but we are not going to tag HTML to attach to assess to CSS. What are we going to use? We use classes.
+[00:19:19.910 --> 00:19:20.910]   Right.
+[00:19:20.910 --> 00:19:22.910]   We're going to use classes.
+[00:19:22.910 --> 00:19:37.330]   We're not going to attack and attach this access to the elements, but we're going to use the classes to attach to it.
+[00:19:37.330 --> 00:19:46.830]   And as you remember, the way how we use the class in the opening tech, we have the class.
+[00:19:46.830 --> 00:19:53.830]   And then we have the quotes and name of the class.
+[00:19:53.830 --> 00:19:57.750]   (speaking in foreign language)
+[00:19:57.750 --> 00:20:01.670]   (speaking in foreign language)
+[00:20:01.670 --> 00:20:05.590]   (speaking in foreign language)
+[00:20:29.830 --> 00:20:32.750]   - So as you remember, like this,
+[00:20:32.750 --> 00:20:34.590]   why were you so many different tags?
+[00:20:34.590 --> 00:20:37.750]   We could just use div, div, div, div everywhere, right?
+[00:20:37.750 --> 00:20:39.710]   But because we care about the semantics
+[00:20:39.710 --> 00:20:41.310]   and we care about like, for example,
+[00:20:41.310 --> 00:20:45.470]   first of all, about us, when you open the code
+[00:20:45.470 --> 00:20:46.710]   and when you need to correct it,
+[00:20:46.710 --> 00:20:48.450]   like say in a year from now,
+[00:20:48.450 --> 00:20:51.510]   you will be able to read and understand, right?
+[00:20:51.510 --> 00:20:55.510]   The same goes for the naming of CSS classes, right?
+[00:20:55.510 --> 00:20:58.350]   They should have a meaning, right?
+[00:20:58.350 --> 00:21:01.510]   So in this case, there is a different approach
+[00:21:01.510 --> 00:21:03.710]   is how you can do that.
+[00:21:03.710 --> 00:21:05.810]   I already attached things over here.
+[00:21:05.810 --> 00:21:06.650]   That's it.
+[00:21:10.910 --> 00:21:14.750]   (speaking in foreign language)
+[00:21:17.510 --> 00:21:21.510]   (speaking in foreign language)
+[00:21:23.470 --> 00:21:25.470]   One second please.
+[00:21:25.470 --> 00:21:26.310]   I lost it.
+[00:21:26.310 --> 00:21:42.310]   There are a lot of design systems that exist.
+[00:21:42.310 --> 00:21:46.310]   Right. So you just need to give the proper name to it.
+[00:21:46.310 --> 00:21:50.310]   You need to give the proper name.
+[00:21:50.310 --> 00:22:00.310]   To the elements that you can see on the screen and they're like default list of components, the names that you go through.
+[00:22:00.310 --> 00:22:05.310]   So, for example, if you look at here, you definitely know this is a calendar.
+[00:22:05.310 --> 00:22:12.310]   If you look here is definitely a search the model toggle button alert color picker.
+[00:22:12.310 --> 00:22:18.310]   So they have the industry standard names for every single UI elements that use.
+[00:22:18.310 --> 00:22:30.310]   So in this case, you don't need to call it like a big rectangle thingy right or wide circle, you go with the name of the component.
+[00:22:30.310 --> 00:22:42.310]   Because in the Internet, there are a lot of elements in the design system. So you have to give it a specific name.
+[00:22:42.310 --> 00:22:46.310]   For example, if I give it a name, everyone calls it "放行一", "放行二".
+[00:22:46.310 --> 00:22:49.310]   But I don't know which one is "原形一", "原形二".
+[00:22:49.310 --> 00:23:00.310]   So you, because it's in the design system, it needs to give you a very specific message.
+[00:23:00.310 --> 00:23:06.310]   So when you use the name, it looks like you want to give it a different name.
+[00:23:06.310 --> 00:23:08.310]   It's a very specific name.
+[00:23:08.310 --> 00:23:13.310]   In this way, you don't have to call it "放行一", "放行一".
+[00:23:13.310 --> 00:23:23.310]   So basically you go with the name of it.
+[00:23:23.310 --> 00:23:25.310]   So this is your vocabulary.
+[00:23:25.310 --> 00:23:28.310]   The next thing you need to care about the structure.
+[00:23:28.310 --> 00:23:31.310]   So there's a call, the BEM.
+[00:23:31.310 --> 00:23:35.310]   I'll send the link here in the chat.
+[00:23:35.310 --> 00:23:37.310]   So it's called BEM.
+[00:23:37.310 --> 00:23:46.310]   Yeah, BEM stands for block, element, and modifier.
+[00:23:46.310 --> 00:23:48.310]   So how it looks.
+[00:23:48.310 --> 00:23:55.310]   Let's say you have a navigation bar, like for example here, instead of "ul", you have "ol", right?
+[00:23:55.310 --> 00:23:59.310]   You have the home, you have about, and you have a vision.
+[00:23:59.310 --> 00:24:05.310]   So you have navigation, then you have a list.
+[00:24:05.310 --> 00:24:11.310]   Inside of the list you have "li", inside of "li" you have an agent.
+[00:24:11.310 --> 00:24:15.310]   Okay, so now you need to come up with the proper naming.
+[00:24:15.310 --> 00:24:17.310]   So this is the breadcrumbs, right?
+[00:24:17.310 --> 00:24:23.310]   This is the special element called the breadcrumbs.
+[00:24:23.310 --> 00:24:26.310]   Yeah, this one.
+[00:24:26.310 --> 00:24:30.310]   Yeah, so the typical element that you can see is an additional navigation.
+[00:24:30.310 --> 00:24:36.310]   You see like you have "ho", "slash", then you go like nested page, slash nested page, right?
+[00:24:36.310 --> 00:24:38.310]   So this is called the breadcrumbs.
+[00:24:38.310 --> 00:24:41.310]   So this is in the standard word.
+[00:24:41.310 --> 00:24:48.310]   So in this case you can just follow, use a class, give the main class, it's going to be a block, right?
+[00:24:48.310 --> 00:24:50.310]   Breadcrumbs.
+[00:24:50.310 --> 00:24:59.310]   Then you have underscore, list is going to be element, because element is the part of the block, right?
+[00:24:59.310 --> 00:25:07.310]   So inside of the list you have item, item, and item, okay?
+[00:25:07.310 --> 00:25:22.310]   [inaudible]
+[00:25:22.310 --> 00:25:28.310]   Same goes, let's see, for the button you have the span, they're going to use for the icon over here.
+[00:25:28.310 --> 00:25:35.310]   You have button span, and here pre-pent, because it's before, and add-pent is below.
+[00:25:35.310 --> 00:25:44.310]   But this is just like button body as the main one, but the whole element, class, is button, okay?
+[00:25:44.310 --> 00:25:52.310]   So button is block, button pretend is element, button body is element, and button pen is element.
+[00:25:52.310 --> 00:26:04.310]   [inaudible]
+[00:26:04.310 --> 00:26:13.310]   So in the same way, we come here, yeah, and give it each class.
+[00:26:13.310 --> 00:26:21.310]   So for example, here, we have just one header element, you can keep it header, it's up to you, right?
+[00:26:21.310 --> 00:26:25.310]   For example, if you don't apply any CSS, you don't need to add the class, right?
+[00:26:25.310 --> 00:26:30.310]   You are going to give the class only to the elements that are going to apply the CSS, right?
+[00:26:30.310 --> 00:26:33.310]   If you're applying CSS, then you give it the class.
+[00:26:33.310 --> 00:26:40.310]   Never ever in the production try to go for the tag, always add the class.
+[00:26:40.310 --> 00:26:44.310]   [inaudible]
+[00:26:44.310 --> 00:26:48.310]   Always add the class, if you add CSS.
+[00:26:48.310 --> 00:26:59.310]   [inaudible]
+[00:26:59.310 --> 00:27:01.310]   So for example, this div, right?
+[00:27:01.310 --> 00:27:04.310]   You can give it the class, right?
+[00:27:04.310 --> 00:27:13.310]   As let's say header, header container, okay?
+[00:27:13.310 --> 00:27:16.310]   Because it's contains the header, right?
+[00:27:16.310 --> 00:27:24.310]   It's up to you, but like right now, you don't go for the visuals, you go for the semantics, you go for the meaning, right?
+[00:27:24.310 --> 00:27:27.310]   So this is a header container.
+[00:27:27.310 --> 00:27:43.310]   [inaudible]
+[00:27:43.310 --> 00:27:54.310]   So here, you can also go with the class, either header navigation, right?
+[00:27:54.310 --> 00:28:08.310]   This is one way, or you can go with just main navigation.
+[00:28:08.310 --> 00:28:10.310]   So it's up to you how you call it.
+[00:28:10.310 --> 00:28:38.310]   [inaudible]
+[00:28:38.310 --> 00:29:01.310]   [inaudible]
+[00:29:01.310 --> 00:29:10.310]   So it's up to you how you break down and how given to you. For example, if I go with a head navigation, right? Like this, head navigation.
+[00:29:10.310 --> 00:29:16.310]   Instead of like using this one, I can use this main navigation word for this list.
+[00:29:16.310 --> 00:29:25.310]   So this one I can call as main navigation, okay?
+[00:29:25.310 --> 00:29:28.310]   Because it contains the main navigation over here.
+[00:29:28.310 --> 00:29:43.310]   And this one, the link, I can go with the class, let's say header, logo, okay?
+[00:29:43.310 --> 00:30:03.310]   [inaudible]
+[00:30:03.310 --> 00:30:22.310]   [inaudible]
+[00:30:22.310 --> 00:30:50.310]   Okay, and here we have like the main navigation item, LI, right? And for the A, it could be the main navigation link, okay? Like this, all right?
+[00:30:50.310 --> 00:30:57.310]   And you basically can repeat this through the thing.
+[00:30:57.310 --> 00:31:22.310]   The main navigation link, four times, because we have four elements, right?
+[00:31:22.310 --> 00:31:34.310]   Okay, so the reason why we have to underscore, it's a BAM. So underscore is you basically highlight, this is the first one is a block, and this is the element of the block, right?
+[00:31:34.310 --> 00:31:53.310]   Because this one cannot exist without the main block, which is main navigation.
+[00:31:53.310 --> 00:32:10.310]   [inaudible]
+[00:32:10.310 --> 00:32:32.310]   Okay, so here also you can just do the class, let's say header controls, yeah? So header controls, over here, for the UL.
+[00:32:32.310 --> 00:33:01.310]   Okay, for the UL, we'll have a header controls, and this one, we can just do class, header, controls, item, okay?
+[00:33:01.310 --> 00:33:16.310]   So we have two header controls items, and this one.
+[00:33:16.310 --> 00:33:40.310]   Class, button, okay?
+[00:33:40.310 --> 00:33:48.310]   So now, because we have all these inside, we can finally go to our CSS.
+[00:33:48.310 --> 00:34:11.310]   First of all, we delete this, go as a basic one, as you remember, the most important thing we need to have is margin zero, pattern zero, box sizing, border box, this is what I explained last time.
+[00:34:11.310 --> 00:34:25.310]   And then we start adding the classes. So so far, we have the header navigation class in the nav, we'll find the nav, give it a class header navigation.
+[00:34:25.310 --> 00:34:42.310]   So we're going to do that, header navigation.
+[00:34:42.310 --> 00:34:56.310]   [inaudible]
+[00:34:56.310 --> 00:35:12.310]   So I'm going to copy the classes.
+[00:35:12.310 --> 00:35:27.310]   Class, main navigation link.
+[00:35:27.310 --> 00:35:39.310]   And the last one is a class header controls.
+[00:35:39.310 --> 00:35:45.310]   Header controls cycle.
+[00:35:45.310 --> 00:35:52.310]   Class header controls button.
+[00:35:52.310 --> 00:36:02.310]   Okay, I also forgot the thief, the header containing.
+[00:36:02.310 --> 00:36:04.310]   Like this.
+[00:36:04.310 --> 00:36:06.310]   Okay.
+[00:36:06.310 --> 00:36:09.310]   So we have had their navigation.
+[00:36:09.310 --> 00:36:19.310]   Let's do the header container without.
+[00:36:19.310 --> 00:36:26.310]   Then we have a better logo.
+[00:36:26.310 --> 00:36:48.310]   Then we have main navigation, main navigation item, main navigation link, header controls, header controls item, and then the controls button.
+[00:36:48.310 --> 00:36:55.310]   And that's it. Okay, so we have all the elements.
+[00:36:55.310 --> 00:37:10.310]   [inaudible]
+[00:37:10.310 --> 00:37:26.310]   [inaudible]
+[00:37:26.310 --> 00:37:31.310]   And then you actually want one thing you can also use the comments over here.
+[00:37:31.310 --> 00:37:40.310]   You can just use the also the command slash, get the comments. So this you're going to basically everything inside is going to be header. This is just a comment.
+[00:37:40.310 --> 00:37:55.310]   All right. So here we have, let's say, base styles, header, then we have them here are going to be main content.
+[00:37:55.310 --> 00:38:06.310]   And then we have the footer. Okay. So all the styles of the main content remain here. All the footers remain here and all header styles going to be in a header.
+[00:38:06.310 --> 00:38:30.310]   [inaudible]
+[00:38:30.310 --> 00:38:43.310]   [inaudible]
+[00:38:43.310 --> 00:38:53.310]   Okay, now we set up everything. We can go here and we can actually set up the whole thing. Right. So we look at our.
+[00:38:53.310 --> 00:39:09.310]   This and look at the structure over here. Yeah. So we're going to first open the header. You see inside of a header, we have a header container and a header container have all the elements that we need. Right.
+[00:39:09.310 --> 00:39:20.310]   So first, we're going to just apply displayed flex. Okay, so you're going to left to right. Yeah.
+[00:39:20.310 --> 00:39:46.310]   [inaudible]
+[00:39:46.310 --> 00:40:00.310]   So then we have here. We can just click here. Do the justify content justify content like this. See, we have the list over here and then have this on the right.
+[00:40:00.310 --> 00:40:12.310]   [inaudible]
+[00:40:12.310 --> 00:40:24.310]   So then over here, we can just do also because you, you're going to how to say limit the width. Let's say if I limit the width to the.
+[00:40:24.310 --> 00:40:46.310]   The width, the mats. We've, right. Oh, let's say a thousand pixels. Okay.
+[00:40:46.310 --> 00:41:07.310]   Okay. So, and then you understand that you actually everything on the left side. Right. So in this case, as you can see here, besides that, we also need to add the header. Right. So, for example, if I do the header and do display.
+[00:41:07.310 --> 00:41:24.310]   Flex. Right. And like, I do the with a hundred percent. Yeah. So you see, it's not going to work, but what they can do is margin.
+[00:41:24.310 --> 00:41:40.310]   Sorry. Not here. Sorry. Not the week. Not here. Sorry. Going to do the with a hundred percent like this.
+[00:41:40.310 --> 00:41:46.310]   And we have the margin out.
+[00:41:46.310 --> 00:41:57.310]   So this header will have display flats. And here we have the max width of 1000 pixels. So it's going to be, it's not going to be more than 1000 pixels.
+[00:41:57.310 --> 00:42:18.310]   We're going to entire with 100% is going to be stretch and margin auto. It means it's going to calculate by itself how it's going to be margin on the left on the right side. So, for example, you see here.
+[00:42:18.360 --> 00:42:22.360]   (speaking in foreign language)
+[00:42:46.920 --> 00:42:51.200]   - So I'm gonna add the class header, right?
+[00:42:51.200 --> 00:42:55.100]   And do the display flats, okay.
+[00:42:56.400 --> 00:42:57.240]   All right.
+[00:42:58.360 --> 00:43:01.360]   Then I say here in the header container have display flats,
+[00:43:01.360 --> 00:43:05.840]   just to find the space between maximum width 1,000,
+[00:43:05.840 --> 00:43:08.560]   general width 100 and margin output.
+[00:43:08.560 --> 00:43:11.160]   So it's going to calculate automatically, right?
+[00:43:11.160 --> 00:43:14.900]   So I refresh, sorry, I didn't sync.
+[00:43:16.520 --> 00:43:20.440]   (speaking in foreign language)
+[00:43:22.880 --> 00:43:23.880]   Second header.
+[00:43:26.120 --> 00:43:27.120]   And it'll continue.
+[00:43:29.440 --> 00:43:30.440]   It'll continue.
+[00:43:32.680 --> 00:43:33.680]   Wait, what?
+[00:43:39.600 --> 00:43:40.440]   Mm-hmm.
+[00:43:40.440 --> 00:43:50.440]   [BLANK_AUDIO]
+[00:43:57.880 --> 00:43:58.700]   Okay, it works.
+[00:43:58.700 --> 00:44:02.780]   [BLANK_AUDIO]
+[00:44:02.780 --> 00:44:04.600]   Where did I make mistake?
+[00:44:04.600 --> 00:44:09.200]   We have a class header container.
+[00:44:09.200 --> 00:44:19.200]   [BLANK_AUDIO]
+[00:44:24.820 --> 00:44:27.800]   I have had a container, but it didn't apply the styles.
+[00:44:27.800 --> 00:44:35.800]   [BLANK_AUDIO]
+[00:44:35.800 --> 00:44:40.520]   (speaking in foreign language)
+[00:44:40.520 --> 00:44:41.960]   - One second, please.
+[00:44:43.800 --> 00:44:45.660]   I don't know why it doesn't apply.
+[00:44:46.920 --> 00:44:48.520]   There is no CSS in it.
+[00:44:57.840 --> 00:44:58.680]   Mm-hmm.
+[00:45:03.920 --> 00:45:08.920]   The margin is applied, image is applied,
+[00:45:12.920 --> 00:45:14.360]   header container.
+[00:45:20.640 --> 00:45:24.040]   Oh, I know.
+[00:45:24.040 --> 00:45:26.240]   The quotes, the quotes are wrong.
+[00:45:26.240 --> 00:45:29.520]   You see, I used, when I copied the classes,
+[00:45:29.520 --> 00:45:31.400]   that was like the wrong quotes.
+[00:45:33.280 --> 00:45:36.640]   You see, the different type of quotes are different.
+[00:45:42.960 --> 00:45:45.600]   So be careful when you copy it from anywhere
+[00:45:45.600 --> 00:45:47.920]   by the code editor.
+[00:45:47.920 --> 00:45:50.000]   So right now, it should work, okay?
+[00:45:50.000 --> 00:45:53.480]   Because the quotes were wrong, okay?
+[00:45:53.480 --> 00:45:54.460]   So here we go.
+[00:45:57.360 --> 00:45:58.800]   And let's speed up.
+[00:45:58.800 --> 00:46:02.280]   So right now, we have more or less the same layout,
+[00:46:02.280 --> 00:46:04.760]   left and right, yeah?
+[00:46:04.760 --> 00:46:06.960]   So the next thing is going to go inside
+[00:46:06.960 --> 00:46:09.920]   of this navigation, yeah?
+[00:46:09.920 --> 00:46:12.800]   We have, do the display flex.
+[00:46:14.480 --> 00:46:19.400]   Then we have here, we do the list, style none.
+[00:46:21.600 --> 00:46:25.600]   Then we have inside of the text,
+[00:46:28.120 --> 00:46:29.480]   try text declaration.
+[00:46:31.320 --> 00:46:33.400]   No, it's not gonna work here.
+[00:46:33.400 --> 00:46:35.960]   I need to apply to every single element of A,
+[00:46:35.960 --> 00:46:37.640]   the main navigation link.
+[00:46:37.640 --> 00:46:41.680]   It's gonna be text, declaration none,
+[00:46:41.680 --> 00:46:44.520]   to remove this underline.
+[00:46:47.880 --> 00:46:51.720]   (speaking in foreign language)
+[00:46:51.720 --> 00:46:55.640]   (speaking in foreign language)
+[00:47:03.720 --> 00:47:06.440]   - So color, black.
+[00:47:08.880 --> 00:47:13.880]   So for every text decoration, not color, black.
+[00:47:18.960 --> 00:47:20.020]   Color, black.
+[00:47:20.020 --> 00:47:26.160]   color black, color black.
+[00:47:26.160 --> 00:47:29.580]   Okay. So then for the URL,
+[00:47:29.580 --> 00:47:34.260]   we select the URL and we do the display flex.
+[00:47:34.260 --> 00:47:37.580]   Okay. Display flex.
+[00:47:37.580 --> 00:47:41.860]   Then we add the gap, 20 pixels.
+[00:47:41.860 --> 00:47:43.260]   Do that more.
+[00:47:43.260 --> 00:47:48.860]   [inaudible]
+[00:47:48.860 --> 00:47:52.100]   Then overall thing is going to be
+[00:47:52.100 --> 00:47:55.980]   align items center.
+[00:47:58.300 --> 00:48:02.020]   The same goes for the buttons.
+[00:48:02.020 --> 00:48:08.860]   We do the least style none.
+[00:48:08.860 --> 00:48:15.420]   Display flex, align item center,
+[00:48:15.420 --> 00:48:18.860]   gap, let's say 20 pixels.
+[00:48:18.860 --> 00:48:22.380]   Okay. Like this. See.
+[00:48:22.380 --> 00:48:30.420]   [inaudible]
+[00:48:30.420 --> 00:48:55.780]   [inaudible]
+[00:48:55.780 --> 00:49:12.260]   [inaudible]
+[00:49:12.260 --> 00:49:16.020]   So we do margin bottom, right?
+[00:49:16.020 --> 00:49:20.140]   40 pixels. Then we have the header.
+[00:49:20.140 --> 00:49:22.540]   We do the border.
+[00:49:22.540 --> 00:49:28.860]   Yeah. Border, let's say border bottom,
+[00:49:28.860 --> 00:49:34.100]   one pixel solid gray.
+[00:49:34.100 --> 00:49:41.380]   Like this. Maybe even reduce the color.
+[00:49:42.300 --> 00:49:47.380]   Light gray, more or less.
+[00:49:47.380 --> 00:50:05.980]   [inaudible]
+[00:50:05.980 --> 00:50:08.220]   Okay. Then we're going to
+[00:50:08.220 --> 00:50:10.740]   apply this for the same styles everywhere, right?
+[00:50:10.740 --> 00:50:13.580]   So for now, I'm going to copy
+[00:50:13.580 --> 00:50:18.780]   these styles, put it in the header container first.
+[00:50:20.860 --> 00:50:23.860]   We go in the header container.
+[00:50:23.860 --> 00:50:30.860]   I add this. Then I go header navigation.
+[00:50:31.620 --> 00:50:38.500]   I copy, place this.
+[00:50:40.900 --> 00:50:46.260]   Then I go to main navigation.
+[00:50:51.300 --> 00:50:57.020]   I copy this, least style none.
+[00:50:58.980 --> 00:51:03.980]   That's the creation, main navigation link.
+[00:51:06.100 --> 00:51:08.580]   Same thing here.
+[00:51:08.580 --> 00:51:11.900]   Main navigation, text power.
+[00:51:11.900 --> 00:51:14.580]   Where else? Header controls.
+[00:51:15.100 --> 00:51:20.820]   Copy. Header controls.
+[00:51:22.260 --> 00:51:27.860]   Save, refresh, and we'll have this.
+[00:51:27.860 --> 00:51:32.820]   I forgot also the header border line, right?
+[00:51:32.820 --> 00:51:35.540]   It was border, one pixels,
+[00:51:35.540 --> 00:51:41.420]   solid light gray.
+[00:51:41.420 --> 00:51:44.020]   So I just copy this.
+[00:51:44.020 --> 00:51:49.860]   So the header, save, refresh, like this.
+[00:51:49.860 --> 00:51:55.380]   So the next thing is go inside the each button,
+[00:51:55.380 --> 00:51:57.020]   the header control element.
+[00:51:57.020 --> 00:51:59.060]   We'll have the buttons inside.
+[00:51:59.060 --> 00:52:01.140]   We basically, what do we do?
+[00:52:01.140 --> 00:52:03.180]   We do the padding.
+[00:52:03.180 --> 00:52:07.900]   Go small padding, slight bigger padding on the right side.
+[00:52:07.900 --> 00:52:10.140]   Let's for example here.
+[00:52:10.140 --> 00:52:13.940]   No, no, no, no. It's second one. Yeah.
+[00:52:13.940 --> 00:52:19.580]   So padding, we go with the 10 pixels.
+[00:52:20.980 --> 00:52:25.340]   Let's look. Maybe a bit bigger.
+[00:52:25.340 --> 00:52:31.500]   Let's say 16 pixels. Okay.
+[00:52:31.500 --> 00:52:34.820]   So 16 people's on all sides,
+[00:52:34.820 --> 00:52:38.620]   but probably on top of bottom is going to be 10 pixels.
+[00:52:38.620 --> 00:52:41.220]   Something like this. Okay.
+[00:52:41.220 --> 00:52:43.660]   Pad and 10 pixels.
+[00:52:43.660 --> 00:52:45.980]   Then we have a border.
+[00:52:45.980 --> 00:52:48.260]   We don't need the border.
+[00:52:48.260 --> 00:52:51.260]   Then we have the color.
+[00:52:51.460 --> 00:52:55.460]   I'm going to just like I on it.
+[00:52:55.460 --> 00:53:00.380]   Color, dark, blue.
+[00:53:00.380 --> 00:53:04.460]   Oh, no, it's a background color.
+[00:53:04.460 --> 00:53:09.940]   Background, color, dark, blue.
+[00:53:09.940 --> 00:53:23.380]   Color, white, font, weight, bolt.
+[00:53:23.380 --> 00:53:25.900]   Maybe not bolt.
+[00:53:25.900 --> 00:53:30.700]   Let's go with the 400. Okay.
+[00:53:30.700 --> 00:53:32.180]   Like this.
+[00:53:32.180 --> 00:53:37.980]   Let me just adjust it a bit.
+[00:53:37.980 --> 00:53:41.980]   Like this.
+[00:53:41.980 --> 00:53:52.980]   Anyway, border radius of 20 pixels too much.
+[00:53:52.980 --> 00:53:57.980]   Something like this.
+[00:54:00.980 --> 00:54:07.980]   Okay, then I just copy this one.
+[00:54:07.980 --> 00:54:13.980]   Go to the buttons over here, but you see we have a different content.
+[00:54:13.980 --> 00:54:17.980]   So in this case, we need to add additional one.
+[00:54:17.980 --> 00:54:29.980]   Header, header, controls, button, main.
+[00:54:29.980 --> 00:54:32.980]   Okay.
+[00:54:32.980 --> 00:54:35.980]   And we're going to put these rules.
+[00:54:35.980 --> 00:54:39.980]   Because we don't need to repeat the same styles for the different buttons.
+[00:54:39.980 --> 00:54:43.980]   So in this case, we're going to copy this class.
+[00:54:43.980 --> 00:54:46.980]   We have the two classes inside.
+[00:54:46.980 --> 00:54:54.980]   We have the class header controls button and we have a header controls button made.
+[00:54:54.980 --> 00:55:19.980]   We have the class header controls button and we have the class header controls button.
+[00:55:19.980 --> 00:55:44.980]   We have the class header controls button and we have the class header controls button.
+[00:55:44.980 --> 00:55:55.980]   We have the class header controls button and we have the class header controls button.
+[00:55:55.980 --> 00:56:19.980]   Okay, so the last thing is like about this button.
+[00:56:19.980 --> 00:56:23.980]   I just apply the background color transparent.
+[00:56:23.980 --> 00:56:27.980]   I just move the border at the color and increase the phone weight.
+[00:56:27.980 --> 00:56:31.980]   So I got this.
+[00:56:31.980 --> 00:56:35.980]   So now remaining things is this one.
+[00:56:35.980 --> 00:56:39.980]   Yeah, if you look here, they have just basically different font.
+[00:56:39.980 --> 00:56:44.980]   But the cool thing is you can apply the font that we're going to do tomorrow.
+[00:56:44.980 --> 00:56:48.980]   You can apply every like this font family to everything.
+[00:56:48.980 --> 00:57:08.980]   It's just like font family, aerial, SunServe and it's going to apply to every single text inside because it's everything.
+[00:57:08.980 --> 00:57:11.980]   Okay.
+[00:57:11.980 --> 00:57:14.980]   Yeah, so tomorrow we're going to finish this one.
+[00:57:14.980 --> 00:57:16.980]   We're going to add the carrots.
+[00:57:16.980 --> 00:57:19.980]   We're going to get the SVG image over here.
+[00:57:19.980 --> 00:57:21.980]   And it will be mostly done.
+[00:57:21.980 --> 00:57:22.980]   That's it.
+[00:57:22.980 --> 00:57:30.980]   So right now today, the most important for you to understand how exactly to use the flexbox to position elements in a row.
+[00:57:30.980 --> 00:57:47.980]   Okay, so we're going to continue to finish this series of things today.
+[00:57:47.980 --> 00:58:15.980]   [speaking Chinese]
+[00:58:15.980 --> 00:58:17.980]   Thank you.
+[00:58:17.980 --> 00:58:27.980]   [BLANK_AUDIO]
+output_txt: saving output to '.analysis-cache\video1\transcript.txt'
+output_srt: saving output to '.analysis-cache\video1\transcript.srt'
+output_json: saving output to '.analysis-cache\video1\transcript.json'
+
+whisper_print_timings:     load time =   445.61 ms
+whisper_print_timings:     fallbacks =   6 p /   5 h
+whisper_print_timings:      mel time =   935.53 ms
+whisper_print_timings:   sample time = 11405.76 ms / 36748 runs (     0.31 ms per run)
+whisper_print_timings:   encode time =  5124.53 ms /   159 runs (    32.23 ms per run)
+whisper_print_timings:   decode time =  2883.75 ms /   852 runs (     3.38 ms per run)
+whisper_print_timings:   batchd time = 30343.88 ms / 35158 runs (     0.86 ms per run)
+whisper_print_timings:   prompt time =  1854.17 ms / 30517 runs (     0.06 ms per run)
+whisper_print_timings:    total time = 54129.32 ms

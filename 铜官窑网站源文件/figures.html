@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人形纹数字展厅 · 铜官窑</title>
+<link rel="stylesheet" href="poetry-interactive.css">
+<link rel="stylesheet" href="gallery-switch.css">
+<script src="cloudinary-images.js" defer></script>
+  <script src="poetry-interactive.js?v=20261201-vessels" defer></script>
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="stylesheet" href="brightness.css">
+<link rel="stylesheet" href="responsive.css?v=20260928-refined-final">
+<link rel="stylesheet" href="vessels.css?v=20261201">
+<script src="vessels.js?v=20261201" defer></script>
+<link rel="stylesheet" href="figures.css?v=20261201">
+</head>
+<body class="poetry-body"><main>
+    <section class="poetry-hall" id="figure-gallery" data-photos="images/figures/" data-refined="images/figures/patterns/" data-collection="tongguan-figures-collection" data-vessel-design lang="zh-CN" aria-labelledby="fg-inscription-title">
+        <nav class="gallery-switch" aria-label="选择纹饰展厅">
+            <a href="index.html#poetic-inscriptions">02 诗词纹展厅</a>
+            <a href="index.html#flower-bird">01 花鸟纹展厅</a>
+            <a href="vessels.html">05 器形纹展厅</a>
+            <a href="#figure-gallery" aria-current="location">03 人形纹展厅</a>
+        </nav>
+        <nav class="hall-nav" aria-label="人形纹展厅导航">
+            <a class="hall-brand" href="index.html"><span class="hall-brand__seal">人</span><span>铜 官 窑<small>TONGGUAN KILN</small></span></a>
+            <div class="hall-nav__links">
+                <a href="#fg-poetry-explore">探索 <span>EXPLORE</span></a>
+                <a href="#fg-poetry-extraction">纹样 <span>PATTERNS</span></a>
+                <button type="button" data-open-collection>收藏 <span>COLLECTION · <b data-collection-count>0</b></span></button>
+            </div>
+        </nav>
+
+        <header class="hall-intro">
+            <div class="hall-intro__number">03<span></span></div>
+            <div class="hall-intro__copy">
+                <h2 id="fg-inscription-title">人形纹</h2>
+                <p class="hall-eyebrow">FIGURE MOTIFS</p>
+                <p class="hall-intro__description">舞者与乐人凝于器上，<br>在衣褶与釉光中，遇见千年身影。</p>
+                <p class="hall-intro__english">Dancers and musicians in ceramic relief,<br>gestures preserved through time.</p>
+            </div>
+            <p class="hall-motto">人物入瓷<br>舞乐留形<small>FIGURES THROUGH TIME</small></p>
+        </header>
+
+        <div class="hall-explore" id="fg-poetry-explore">
+            <p class="hall-explore__instruction"><span class="hall-light-dot"></span>桌面首屏五项 · 横向滑动浏览全部七张器物影像，点击提取人物纹样 <span>/ HOVER TO DISCOVER · CLICK TO EXTRACT</span></p>
+            <div class="vessel-browse" data-vessel-browse>
+                <span class="vessel-range" data-vessel-range role="status" aria-live="polite">1–5 / 共 7 项</span>
+                <button type="button" data-vessel-scroll="-1" aria-controls="fg-artifacts">上一件</button>
+                <button type="button" data-vessel-scroll="1" aria-controls="fg-artifacts">下一件</button>
+            </div>
+            <div class="hall-artifacts" id="fg-artifacts" aria-label="人形纹器物横向展柜">
+            <button class="artifact" type="button" data-artifact="figure-01" aria-label="探索并提取褐斑贴花舞蹈人物壶的纹饰" aria-pressed="false">
+ <span class="artifact__number">01 / FG-001</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-01.png" alt="褐斑贴花舞蹈人物壶，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-01.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>褐斑贴花舞蹈人物壶</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-02" aria-label="探索并提取模印贴舞乐纹执壶 · 侧面一的纹饰" aria-pressed="false">
+ <span class="artifact__number">02 / FG-002</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-02.png" alt="模印贴舞乐纹执壶 · 侧面一，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-02.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>模印贴舞乐纹执壶 · 侧面一</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-03" aria-label="探索并提取模印贴舞乐纹执壶 · 正面的纹饰" aria-pressed="false">
+ <span class="artifact__number">03 / FG-003</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-03.png" alt="模印贴舞乐纹执壶 · 正面，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-03.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>模印贴舞乐纹执壶 · 正面</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-04" aria-label="探索并提取模印贴舞乐纹执壶 · 侧面二的纹饰" aria-pressed="false">
+ <span class="artifact__number">04 / FG-004</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-04.png" alt="模印贴舞乐纹执壶 · 侧面二，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-04.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>模印贴舞乐纹执壶 · 侧面二</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-05" aria-label="探索并提取青釉褐彩贴花人物纹壶的纹饰" aria-pressed="false">
+ <span class="artifact__number">05 / FG-005</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-05.png" alt="青釉褐彩贴花人物纹壶，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-05.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>青釉褐彩贴花人物纹壶</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-06" aria-label="探索并提取舞蹈人物纹壶 · 另一照片的纹饰" aria-pressed="false">
+ <span class="artifact__number">06 / FG-006</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-06.png" alt="舞蹈人物纹壶 · 另一照片，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-06.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>舞蹈人物纹壶 · 另一照片</span><small>FIGURE MOTIF</small></span></button>
+            <button class="artifact" type="button" data-artifact="figure-07" aria-label="探索并提取贴花舞乐人物纹残壶的纹饰" aria-pressed="false">
+ <span class="artifact__number">07 / FG-007</span><span class="artifact__stage">
+ <img class="artifact__body" loading="lazy" src="images/figures/clean/figure-07.png" alt="贴花舞乐人物纹残壶，AI 辅助去背景展示图">
+ <img class="artifact__lit" loading="lazy" src="images/figures/clean/figure-07.png" alt="">
+ <span class="artifact__hint">发现器上人物<span>点击提取 ↗</span></span></span>
+ <span class="artifact__plinth"><span>贴花舞乐人物纹残壶</span><small>FIGURE MOTIF</small></span></button>
+            </div>
+            <p class="hall-source-note">七张照片包含同一器物的不同角度，并不代表七件独立文物。拖动、触控滑动或使用前后按钮浏览；方向键切换，Enter 提取。名称依据素材标注。</p>
+        </div>
+
+        <section class="extraction" id="fg-poetry-extraction" aria-labelledby="fg-extraction-title">
+            <div class="extraction__guide">
+                <p class="hall-eyebrow">THE DIGITAL ARCHIVE</p>
+                <h3 id="fg-extraction-title">提取器上纹样</h3>
+                <p class="extraction__subtitle">PATTERN EXTRACTION</p>
+                <ol class="extraction__steps">
+                    <li class="is-current" data-step="explore">01 <span>探索器物</span></li>
+                    <li data-step="discover">02 <span>发现纹饰</span></li>
+                    <li data-step="extract">03 <span>提取纹样</span></li>
+                    <li data-step="detail">04 <span>细节观察</span></li>
+                    <li data-step="save">05 <span>收藏纹样</span></li>
+                </ol>
+                <p class="extraction__status" role="status" aria-live="polite">将鼠标移到器物上，或用 Tab 选中后按 Enter。</p>
+            </div>
+
+            <div class="extraction__object">
+                <span class="archive-code" data-selected-code>FG-001</span>
+                <img data-selected-vessel src="images/figures/clean/figure-01.png" alt="褐斑贴花舞蹈人物壶">
+                <h4 data-selected-name>褐斑贴花舞蹈人物壶</h4>
+                <p class="hall-source-note" data-photo-credit></p>
+                <a class="hall-text-link" data-source-link href="images/figures/figure-01.jpg">查看原始照片 ↗</a>
+            </div>
+
+            <div class="extraction__pattern">
+                <div class="pattern-controls" aria-label="纹饰显示方式">
+                    <button type="button" data-pattern-mode="refined" aria-pressed="true">纹样提取</button>
+                    <button type="button" data-pattern-mode="gold" aria-pressed="false">金色显纹</button>
+                    <button type="button" data-pattern-mode="ink" aria-pressed="false">原照对照</button>
+                </div>
+                <div class="pattern-scan" data-pattern-scan>
+                    <span class="pattern-scan__corner pattern-scan__corner--tl"></span>
+                    <span class="pattern-scan__corner pattern-scan__corner--br"></span>
+                    <p class="pattern-scan__empty">等待唤醒<span>选择上方器物，查看透明纹饰</span></p>
+                    <img data-extracted-pattern alt="所选器物的透明纹饰纹样" hidden>
+                    <span class="pattern-scan__line" aria-hidden="true"></span>
+                </div>
+                <p class="pattern-provenance">AI-REFINED · 纹样设计版<span>依据照片清理纹样，供设计使用；可切换原照对照。器物与人物纹样经 AI 辅助去背景，细节请以原照为准。</span></p>
+                <div class="archive-actions">
+                    <button class="archive-action" type="button" data-save-pattern disabled><span>＋ 收藏纹样</span><small>SAVE PATTERN</small></button>
+                    <a class="archive-action" data-download hidden download><span>↓ 下载透明纹样</span><small>TRANSPARENT PNG</small></a>
+                </div>
+            </div>
+
+            <div class="extraction__detail">
+                <h4>高清纹样展示 <span>↗</span></h4>
+                <p class="hall-eyebrow">PATTERN DETAILS</p>
+                <button class="detail-photo" type="button" data-open-detail aria-label="放大查看原照片中的笔触和釉面">
+                    <img data-detail-photo src="images/figures/figure-01.jpg" alt="褐斑贴花舞蹈人物壶纹饰局部原图">
+                    <span>＋ 数字放大镜</span>
+                </button>
+                <div class="detail-labels"><span>笔触 / BRUSHWORK</span><span>釉面 / GLAZE</span></div>
+                
+                <div class="color-swatches" data-color-swatches></div>
+                <p class="hall-source-note">从纹饰区域取色。釉面反光会影响提取，可对照原图。</p>
+            </div>
+        </section>
+
+        <footer class="hall-footer"><a href="index.html#poetic-inscriptions">← 切换诗词纹</a><a href="index.html">← 返回首页</a><p>横向探索器上的人物与舞乐。</p><button type="button" data-open-collection>我的纹样档案 ↗</button></footer>
+        <noscript><p>请开启 JavaScript 以使用光束、纹饰提取和收藏功能。仍可点击“查看原始照片”浏览素材。</p></noscript>
+
+        <dialog class="hall-dialog" data-detail-dialog aria-labelledby="fg-microscope-title">
+            <div class="hall-dialog__header"><div><p class="hall-eyebrow">DIGITAL MICROSCOPE</p><h3 id="fg-microscope-title">笔触与釉面 · 原像素观察</h3></div><button type="button" data-close-dialog aria-label="关闭放大镜">×</button></div>
+            <label class="microscope-control">放大倍率 <input type="range" min="1" max="4" step="0.25" value="1" data-zoom><output data-zoom-value>1×</output></label>
+            <div class="microscope-view"><img data-zoom-image src="images/figures/figure-01.jpg" alt="原始纹饰区域，可滚动查看放大细节"></div>
+            <p class="hall-source-note">放大原始照片，不以 AI 补绘细节。放大后可滚动观察。</p>
+        </dialog>
+        <dialog class="hall-dialog" data-collection-dialog aria-labelledby="fg-collection-title">
+            <div class="hall-dialog__header"><div><p class="hall-eyebrow">YOUR PERSONAL ARCHIVE</p><h3 id="fg-collection-title">我的纹样档案</h3></div><button type="button" data-close-dialog aria-label="关闭收藏">×</button></div>
+            <p class="hall-source-note">收藏保存在当前浏览器中；也可以下载透明 PNG 留存。</p>
+            <div class="collection-list" data-collection-list></div>
+        </dialog>
+        <script type="application/json" class="gallery-data">[{"id":"figure-01","name":"褐斑贴花舞蹈人物壶","code":"FG-001","source":"figure-01.jpg","vessel":"images/figures/clean/figure-01.png","detail":"images/figures/figure-01.jpg","credit":"小红书 · JOHNNYC.ART","colors":[]},{"id":"figure-02","name":"模印贴舞乐纹执壶 · 侧面一","code":"FG-002","source":"figure-02.jpg","vessel":"images/figures/clean/figure-02.png","detail":"images/figures/figure-02.jpg","credit":"小红书 · 十牛","colors":[]},{"id":"figure-03","name":"模印贴舞乐纹执壶 · 正面","code":"FG-003","source":"figure-03.jpg","vessel":"images/figures/clean/figure-03.png","detail":"images/figures/figure-03.jpg","credit":"小红书 · 十牛","colors":[]},{"id":"figure-04","name":"模印贴舞乐纹执壶 · 侧面二","code":"FG-004","source":"figure-04.jpg","vessel":"images/figures/clean/figure-04.png","detail":"images/figures/figure-04.jpg","credit":"小红书 · 十牛","colors":[]},{"id":"figure-05","name":"青釉褐彩贴花人物纹壶","code":"FG-005","source":"figure-05.jpg","vessel":"images/figures/clean/figure-05.png","detail":"images/figures/figure-05.jpg","credit":"小红书 · 行走的海风","colors":[]},{"id":"figure-06","name":"舞蹈人物纹壶 · 另一照片","code":"FG-006","source":"figure-06.jpg","vessel":"images/figures/clean/figure-06.png","detail":"images/figures/figure-06.jpg","credit":"小红书 · 蓝莲花行记","colors":[]},{"id":"figure-07","name":"贴花舞乐人物纹残壶","code":"FG-007","source":"figure-07.jpg","vessel":"images/figures/clean/figure-07.png","detail":"images/figures/figure-07.jpg","credit":"小红书 · 蓝莲花行记","colors":[]}]</script>
+    </section>
+
+</main></body></html>

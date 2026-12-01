@@ -1,0 +1,832 @@
+[
+  {
+    "source": "asset-overview.jpg",
+    "local_path": "asset-overview.webp",
+    "original_bytes": 113323,
+    "bytes": 116170,
+    "width": 1000,
+    "height": 950,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/bird-ewer.jpg",
+    "local_path": "images/birds/bird-ewer.webp",
+    "original_bytes": 105651,
+    "bytes": 38980,
+    "width": 1080,
+    "height": 1441,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/cloud-jar.jpg",
+    "local_path": "images/birds/cloud-jar.webp",
+    "original_bytes": 245814,
+    "bytes": 147696,
+    "width": 1080,
+    "height": 1365,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-detail.jpg",
+    "local_path": "images/birds/extracted/bird-ewer-detail.webp",
+    "original_bytes": 57676,
+    "bytes": 17694,
+    "width": 589,
+    "height": 492,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-gold-aligned.png",
+    "local_path": "images/birds/extracted/bird-ewer-gold-aligned.webp",
+    "original_bytes": 125589,
+    "bytes": 62296,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-gold.png",
+    "local_path": "images/birds/extracted/bird-ewer-gold.webp",
+    "original_bytes": 25828,
+    "bytes": 12164,
+    "width": 580,
+    "height": 478,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-ink-aligned.png",
+    "local_path": "images/birds/extracted/bird-ewer-ink-aligned.webp",
+    "original_bytes": 132349,
+    "bytes": 90402,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-ink.png",
+    "local_path": "images/birds/extracted/bird-ewer-ink.webp",
+    "original_bytes": 249731,
+    "bytes": 148370,
+    "width": 580,
+    "height": 478,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/bird-ewer-vessel.png",
+    "local_path": "images/birds/extracted/bird-ewer-vessel.webp",
+    "original_bytes": 283425,
+    "bytes": 179320,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-detail.jpg",
+    "local_path": "images/birds/extracted/cloud-jar-detail.webp",
+    "original_bytes": 132883,
+    "bytes": 72872,
+    "width": 469,
+    "height": 589,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-gold-aligned.png",
+    "local_path": "images/birds/extracted/cloud-jar-gold-aligned.webp",
+    "original_bytes": 413967,
+    "bytes": 219642,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-gold.png",
+    "local_path": "images/birds/extracted/cloud-jar-gold.webp",
+    "original_bytes": 72845,
+    "bytes": 36964,
+    "width": 459,
+    "height": 576,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-ink-aligned.png",
+    "local_path": "images/birds/extracted/cloud-jar-ink-aligned.webp",
+    "original_bytes": 487538,
+    "bytes": 404754,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-ink.png",
+    "local_path": "images/birds/extracted/cloud-jar-ink.webp",
+    "original_bytes": 583647,
+    "bytes": 387830,
+    "width": 459,
+    "height": 576,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/cloud-jar-vessel.png",
+    "local_path": "images/birds/extracted/cloud-jar-vessel.webp",
+    "original_bytes": 654141,
+    "bytes": 398896,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-detail.jpg",
+    "local_path": "images/birds/extracted/fish-bowl-detail.webp",
+    "original_bytes": 125940,
+    "bytes": 44868,
+    "width": 831,
+    "height": 677,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-gold-aligned.png",
+    "local_path": "images/birds/extracted/fish-bowl-gold-aligned.webp",
+    "original_bytes": 182215,
+    "bytes": 91880,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-gold.png",
+    "local_path": "images/birds/extracted/fish-bowl-gold.webp",
+    "original_bytes": 96228,
+    "bytes": 50502,
+    "width": 815,
+    "height": 672,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-ink-aligned.png",
+    "local_path": "images/birds/extracted/fish-bowl-ink-aligned.webp",
+    "original_bytes": 194240,
+    "bytes": 133376,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-ink.png",
+    "local_path": "images/birds/extracted/fish-bowl-ink.webp",
+    "original_bytes": 673285,
+    "bytes": 430804,
+    "width": 815,
+    "height": 672,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/fish-bowl-vessel.png",
+    "local_path": "images/birds/extracted/fish-bowl-vessel.webp",
+    "original_bytes": 372278,
+    "bytes": 231108,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-detail.jpg",
+    "local_path": "images/birds/extracted/flower-bowl-detail.webp",
+    "original_bytes": 46580,
+    "bytes": 17748,
+    "width": 412,
+    "height": 352,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-gold-aligned.png",
+    "local_path": "images/birds/extracted/flower-bowl-gold-aligned.webp",
+    "original_bytes": 48337,
+    "bytes": 22152,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-gold.png",
+    "local_path": "images/birds/extracted/flower-bowl-gold.webp",
+    "original_bytes": 39172,
+    "bytes": 21626,
+    "width": 390,
+    "height": 349,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-ink-aligned.png",
+    "local_path": "images/birds/extracted/flower-bowl-ink-aligned.webp",
+    "original_bytes": 133166,
+    "bytes": 89274,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-ink.png",
+    "local_path": "images/birds/extracted/flower-bowl-ink.webp",
+    "original_bytes": 223970,
+    "bytes": 143138,
+    "width": 390,
+    "height": 349,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/flower-bowl-vessel.png",
+    "local_path": "images/birds/extracted/flower-bowl-vessel.webp",
+    "original_bytes": 281447,
+    "bytes": 167346,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-detail.jpg",
+    "local_path": "images/birds/extracted/leaf-bowl-detail.webp",
+    "original_bytes": 29563,
+    "bytes": 14304,
+    "width": 270,
+    "height": 270,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-gold-aligned.png",
+    "local_path": "images/birds/extracted/leaf-bowl-gold-aligned.webp",
+    "original_bytes": 16873,
+    "bytes": 5896,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-gold.png",
+    "local_path": "images/birds/extracted/leaf-bowl-gold.webp",
+    "original_bytes": 12678,
+    "bytes": 5730,
+    "width": 255,
+    "height": 255,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-ink-aligned.png",
+    "local_path": "images/birds/extracted/leaf-bowl-ink-aligned.webp",
+    "original_bytes": 61753,
+    "bytes": 37220,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-ink.png",
+    "local_path": "images/birds/extracted/leaf-bowl-ink.webp",
+    "original_bytes": 107230,
+    "bytes": 67684,
+    "width": 255,
+    "height": 255,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/leaf-bowl-vessel.png",
+    "local_path": "images/birds/extracted/leaf-bowl-vessel.webp",
+    "original_bytes": 181729,
+    "bytes": 109094,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/review.jpg",
+    "local_path": "images/birds/extracted/review.webp",
+    "original_bytes": 170220,
+    "bytes": 181400,
+    "width": 1800,
+    "height": 700,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/waterbird-detail.jpg",
+    "local_path": "images/birds/extracted/waterbird-detail.webp",
+    "original_bytes": 42284,
+    "bytes": 16870,
+    "width": 422,
+    "height": 367,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/extracted/waterbird-gold-aligned.png",
+    "local_path": "images/birds/extracted/waterbird-gold-aligned.webp",
+    "original_bytes": 122642,
+    "bytes": 62754,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/waterbird-gold.png",
+    "local_path": "images/birds/extracted/waterbird-gold.webp",
+    "original_bytes": 25013,
+    "bytes": 11902,
+    "width": 410,
+    "height": 362,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/waterbird-ink-aligned.png",
+    "local_path": "images/birds/extracted/waterbird-ink-aligned.webp",
+    "original_bytes": 133384,
+    "bytes": 104456,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/waterbird-ink.png",
+    "local_path": "images/birds/extracted/waterbird-ink.webp",
+    "original_bytes": 198715,
+    "bytes": 123752,
+    "width": 410,
+    "height": 362,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/extracted/waterbird-vessel.png",
+    "local_path": "images/birds/extracted/waterbird-vessel.webp",
+    "original_bytes": 319644,
+    "bytes": 202576,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/birds/fish-bowl.jpg",
+    "local_path": "images/birds/fish-bowl.webp",
+    "original_bytes": 147181,
+    "bytes": 61242,
+    "width": 1080,
+    "height": 1439,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/flower-bowl.jpg",
+    "local_path": "images/birds/flower-bowl.webp",
+    "original_bytes": 46434,
+    "bytes": 22752,
+    "width": 500,
+    "height": 500,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/leaf-bowl.jpg",
+    "local_path": "images/birds/leaf-bowl.webp",
+    "original_bytes": 39883,
+    "bytes": 19664,
+    "width": 640,
+    "height": 427,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/birds/waterbird.jpg",
+    "local_path": "images/birds/waterbird.webp",
+    "original_bytes": 125747,
+    "bytes": 55072,
+    "width": 1080,
+    "height": 1621,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/bowl.png",
+    "local_path": "images/poetry/bowl.webp",
+    "original_bytes": 429213,
+    "bytes": 292340,
+    "width": 943,
+    "height": 691,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/ewer-broken.jpg",
+    "local_path": "images/poetry/ewer-broken.webp",
+    "original_bytes": 86384,
+    "bytes": 64952,
+    "width": 1000,
+    "height": 1504,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/ewer-museum.jpg",
+    "local_path": "images/poetry/ewer-museum.webp",
+    "original_bytes": 246029,
+    "bytes": 136052,
+    "width": 1080,
+    "height": 1440,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/ewer-view-one.jpg",
+    "local_path": "images/poetry/ewer-view-one.webp",
+    "original_bytes": 61786,
+    "bytes": 31398,
+    "width": 1080,
+    "height": 651,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/ewer-view-three.jpg",
+    "local_path": "images/poetry/ewer-view-three.webp",
+    "original_bytes": 50793,
+    "bytes": 25290,
+    "width": 1080,
+    "height": 651,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/ewer-view-two.jpg",
+    "local_path": "images/poetry/ewer-view-two.webp",
+    "original_bytes": 60585,
+    "bytes": 31406,
+    "width": 1080,
+    "height": 651,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/bowl-detail.jpg",
+    "local_path": "images/poetry/extracted/bowl-detail.webp",
+    "original_bytes": 38562,
+    "bytes": 21004,
+    "width": 264,
+    "height": 314,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/bowl-gold-aligned.png",
+    "local_path": "images/poetry/extracted/bowl-gold-aligned.webp",
+    "original_bytes": 25927,
+    "bytes": 9546,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/bowl-gold.png",
+    "local_path": "images/poetry/extracted/bowl-gold.webp",
+    "original_bytes": 19324,
+    "bytes": 9338,
+    "width": 268,
+    "height": 318,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/bowl-ink-aligned.png",
+    "local_path": "images/poetry/extracted/bowl-ink-aligned.webp",
+    "original_bytes": 77638,
+    "bytes": 46092,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/bowl-ink.png",
+    "local_path": "images/poetry/extracted/bowl-ink.webp",
+    "original_bytes": 185549,
+    "bytes": 130092,
+    "width": 268,
+    "height": 318,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/bowl-vessel.png",
+    "local_path": "images/poetry/extracted/bowl-vessel.webp",
+    "original_bytes": 373810,
+    "bytes": 227062,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/broken-detail.jpg",
+    "local_path": "images/poetry/extracted/broken-detail.webp",
+    "original_bytes": 77039,
+    "bytes": 30402,
+    "width": 487,
+    "height": 548,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/broken-gold-aligned.png",
+    "local_path": "images/poetry/extracted/broken-gold-aligned.webp",
+    "original_bytes": 120816,
+    "bytes": 57874,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/broken-gold.png",
+    "local_path": "images/poetry/extracted/broken-gold.webp",
+    "original_bytes": 51690,
+    "bytes": 24588,
+    "width": 482,
+    "height": 550,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/broken-ink-aligned.png",
+    "local_path": "images/poetry/extracted/broken-ink-aligned.webp",
+    "original_bytes": 125645,
+    "bytes": 78402,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/broken-ink.png",
+    "local_path": "images/poetry/extracted/broken-ink.webp",
+    "original_bytes": 349235,
+    "bytes": 210498,
+    "width": 482,
+    "height": 550,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/broken-vessel.png",
+    "local_path": "images/poetry/extracted/broken-vessel.webp",
+    "original_bytes": 369418,
+    "bytes": 229274,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-detail.jpg",
+    "local_path": "images/poetry/extracted/heart-one-detail.webp",
+    "original_bytes": 27148,
+    "bytes": 16326,
+    "width": 234,
+    "height": 210,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-gold-aligned.png",
+    "local_path": "images/poetry/extracted/heart-one-gold-aligned.webp",
+    "original_bytes": 24361,
+    "bytes": 8688,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-gold.png",
+    "local_path": "images/poetry/extracted/heart-one-gold.webp",
+    "original_bytes": 17752,
+    "bytes": 8938,
+    "width": 236,
+    "height": 213,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-ink-aligned.png",
+    "local_path": "images/poetry/extracted/heart-one-ink-aligned.webp",
+    "original_bytes": 58044,
+    "bytes": 28792,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-ink.png",
+    "local_path": "images/poetry/extracted/heart-one-ink.webp",
+    "original_bytes": 101383,
+    "bytes": 68852,
+    "width": 236,
+    "height": 213,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-one-vessel.png",
+    "local_path": "images/poetry/extracted/heart-one-vessel.webp",
+    "original_bytes": 207663,
+    "bytes": 121536,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-detail.jpg",
+    "local_path": "images/poetry/extracted/heart-two-detail.webp",
+    "original_bytes": 25504,
+    "bytes": 14584,
+    "width": 224,
+    "height": 230,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-gold-aligned.png",
+    "local_path": "images/poetry/extracted/heart-two-gold-aligned.webp",
+    "original_bytes": 16274,
+    "bytes": 5712,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-gold.png",
+    "local_path": "images/poetry/extracted/heart-two-gold.webp",
+    "original_bytes": 11681,
+    "bytes": 5620,
+    "width": 227,
+    "height": 231,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-ink-aligned.png",
+    "local_path": "images/poetry/extracted/heart-two-ink-aligned.webp",
+    "original_bytes": 45840,
+    "bytes": 23594,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-ink.png",
+    "local_path": "images/poetry/extracted/heart-two-ink.webp",
+    "original_bytes": 99938,
+    "bytes": 66764,
+    "width": 227,
+    "height": 231,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/heart-two-vessel.png",
+    "local_path": "images/poetry/extracted/heart-two-vessel.webp",
+    "original_bytes": 166812,
+    "bytes": 94166,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/mask-review.jpg",
+    "local_path": "images/poetry/extracted/mask-review.webp",
+    "original_bytes": 137034,
+    "bytes": 144338,
+    "width": 1500,
+    "height": 750,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/museum-detail.jpg",
+    "local_path": "images/poetry/extracted/museum-detail.webp",
+    "original_bytes": 114627,
+    "bytes": 58942,
+    "width": 525,
+    "height": 600,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": false
+  },
+  {
+    "source": "images/poetry/extracted/museum-gold-aligned.png",
+    "local_path": "images/poetry/extracted/museum-gold-aligned.webp",
+    "original_bytes": 161881,
+    "bytes": 78896,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/museum-gold.png",
+    "local_path": "images/poetry/extracted/museum-gold.webp",
+    "original_bytes": 63853,
+    "bytes": 31400,
+    "width": 527,
+    "height": 601,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/museum-ink-aligned.png",
+    "local_path": "images/poetry/extracted/museum-ink-aligned.webp",
+    "original_bytes": 162706,
+    "bytes": 110986,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/museum-ink.png",
+    "local_path": "images/poetry/extracted/museum-ink.webp",
+    "original_bytes": 521891,
+    "bytes": 344768,
+    "width": 527,
+    "height": 601,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/extracted/museum-vessel.png",
+    "local_path": "images/poetry/extracted/museum-vessel.webp",
+    "original_bytes": 412701,
+    "bytes": 268912,
+    "width": 600,
+    "height": 760,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/poetry-display-clean.png",
+    "local_path": "images/poetry/poetry-display-clean.webp",
+    "original_bytes": 1712768,
+    "bytes": 1182524,
+    "width": 2172,
+    "height": 724,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  },
+  {
+    "source": "images/poetry/poetry-display.png",
+    "local_path": "images/poetry/poetry-display.webp",
+    "original_bytes": 1790839,
+    "bytes": 1217426,
+    "width": 2172,
+    "height": 724,
+    "encoder": "@squoosh/lib 0.5.3",
+    "lossless": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "verified_images": 102,
+  "static_replacements": {
+    "birds.html": 22,
+    "gallery-switch.css": 0,
+    "index.css": 3,
+    "index.html": 58,
+    "poetry-interactive.css": 1,
+    "poetry-interactive.js": 0,
+    "poetry.css": 0,
+    "poetry.html": 19,
+    "script.js": 0
+  }
+}

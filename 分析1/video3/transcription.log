@@ -1,0 +1,322 @@
+whisper_init_from_file_with_params_no_state: loading model from '.analysis-tools/ggml-small.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 1
+whisper_init_with_params_no_state: dtw        = 0
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) RaptorLake-S Mobile Graphics Controller (Intel Corporation) | uma: 1 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = NVIDIA GeForce RTX 4060 Laptop GPU (NVIDIA) | uma: 0 | fp16: 1 | bf16: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: KHR_coopmat
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 2
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 768
+whisper_model_load: n_audio_head  = 12
+whisper_model_load: n_audio_layer = 12
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 768
+whisper_model_load: n_text_head   = 12
+whisper_model_load: n_text_layer  = 12
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 3 (small)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:      Vulkan1 total size =   487.01 MB
+whisper_model_load: model size    =  487.01 MB
+whisper_backend_init_gpu: device 0: Vulkan0 (type: 2)
+whisper_backend_init_gpu: found GPU device 0: Vulkan0 (type: 2, cnt: 0)
+whisper_backend_init_gpu: device 1: Vulkan1 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: Vulkan1 (type: 1, cnt: 1)
+whisper_backend_init_gpu: using Vulkan1 backend
+whisper_init_state: kv self size  =   18.87 MB
+whisper_init_state: kv cross size =   56.62 MB
+whisper_init_state: kv pad  size  =    4.72 MB
+whisper_init_state: compute buffer (conv)   =   23.38 MB
+whisper_init_state: compute buffer (encode) =   33.85 MB
+whisper_init_state: compute buffer (cross)  =   29.24 MB
+whisper_init_state: compute buffer (decode) =   98.21 MB
+
+system_info: n_threads = 6 / 32 | WHISPER : COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | 
+
+main: processing '.analysis-cache\video3\audio.wav' (35720192 samples, 2232.5 sec), 6 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:14.760]   So they were going to cover one of the important topics for the static websites, because right now you're dealing only with the static things, because next week we're going to add animations.
+[00:00:14.760 --> 00:00:18.560]   And more movements to the website and more interaction.
+[00:00:18.560 --> 00:00:48.080]   So and today we're going to cover the images.
+[00:00:48.080 --> 00:00:59.080]   Alright, so we start with the roster images, the most familiar, like type of images that you probably work with is going to be a roster type of images.
+[00:00:59.080 --> 00:01:21.080]   The examples of roster images is like in terms of format, we have GPEG and PNG, right, so the one thing about the roster images on a closer look when you zoom in all the way down, right, you basically see the pixelated images because the roster is basically a collection of pixels.
+[00:01:21.080 --> 00:01:31.080]   Alright, so we're going to talk about this type of image, so you guys might be able to see a lot of these images on our website.
+[00:01:31.080 --> 00:01:38.080]   First of all, let's take a look at some of the most familiar images, like GCEG and PNG, right.
+[00:01:38.080 --> 00:01:54.080]   We're going to take a look at this picture, I don't know if you can see it, but I don't know if you can see it, but I don't know if you can see it, but you can see it.
+[00:01:54.080 --> 00:02:21.080]   Okay, the examples of roster images could be photos, high detailed illustrations, like paintings for example.
+[00:02:21.080 --> 00:02:27.080]   So these work could be like the primary examples of a roster image.
+[00:02:27.080 --> 00:02:54.080]   Okay, so this type of image has is like advantages and disadvantages.
+[00:02:54.080 --> 00:03:10.080]   Such advantages of having a roster image is high detailed and wide range of colors. It's the most common one that you already worked before, and it's easier to work with.
+[00:03:10.080 --> 00:03:25.080]   The accounts, the disadvantage will be a big file size most of the time and cannot be scaled, right, as soon as you scale it or zoom in, it becomes pixelated.
+[00:03:25.080 --> 00:03:29.000]   (speaking in foreign language)
+[00:03:29.000 --> 00:03:32.920]   (speaking in foreign language)
+[00:03:58.640 --> 00:03:59.480]   All right.
+[00:04:01.560 --> 00:04:05.240]   So in another one, like we deal with a vector,
+[00:04:05.240 --> 00:04:07.480]   this is another type of images.
+[00:04:07.480 --> 00:04:12.480]   So the vector type is usually the most common one is SEG
+[00:04:13.000 --> 00:04:16.000]   that we're going to work with today, an AI format,
+[00:04:16.000 --> 00:04:18.800]   which is like not artificial intelligence in this case,
+[00:04:18.800 --> 00:04:22.120]   it's like Adobe Austria.
+[00:04:22.120 --> 00:04:27.120]   So, and the distinguish like how to say difference
+[00:04:27.980 --> 00:04:32.720]   between them is it's mathematical based, right?
+[00:04:32.720 --> 00:04:35.280]   So in this case, if you open on your computer,
+[00:04:35.280 --> 00:04:38.400]   any vector image, right, and you try to scale it,
+[00:04:38.400 --> 00:04:41.100]   it won't be pixelated.
+[00:04:41.100 --> 00:04:44.120]   The reason for that, because it's mathematically based,
+[00:04:44.120 --> 00:04:47.680]   so it's going to calculate how much you zoom in, right?
+[00:04:47.680 --> 00:04:49.320]   And it's going to trace it back.
+[00:04:49.320 --> 00:04:51.960]   So in this case, you will not get the pixels
+[00:04:51.960 --> 00:04:55.160]   and it's really good format for scaling.
+[00:04:56.440 --> 00:05:00.360]   (speaking in foreign language)
+[00:05:00.360 --> 00:05:04.280]   (speaking in foreign language)
+[00:05:04.280 --> 00:05:08.200]   (speaking in foreign language)
+[00:05:08.200 --> 00:05:12.120]   (speaking in foreign language)
+[00:05:12.120 --> 00:05:16.120]   (speaking in foreign language)
+[00:05:39.040 --> 00:05:39.880]   - Okay.
+[00:05:41.280 --> 00:05:44.480]   So the example, so the usage of the vector image
+[00:05:44.480 --> 00:05:47.920]   could be most of the time and icons,
+[00:05:47.920 --> 00:05:49.840]   right, set of icons, iconography,
+[00:05:49.840 --> 00:05:52.160]   it's usually used in the vector base
+[00:05:52.160 --> 00:05:54.400]   and the simple illustrations,
+[00:05:54.400 --> 00:05:56.560]   usually flat illustrations and the flat type,
+[00:05:56.560 --> 00:05:58.200]   the flat type of illustrations.
+[00:05:59.320 --> 00:06:03.320]   (speaking in foreign language)
+[00:06:03.320 --> 00:06:07.240]   (speaking in foreign language)
+[00:06:07.240 --> 00:06:11.240]   (speaking in foreign language)
+[00:06:11.240 --> 00:06:15.160]   (speaking in foreign language)
+[00:06:39.640 --> 00:06:40.480]   - Okay, yes.
+[00:06:40.480 --> 00:06:45.480]   So the pros and cons of the vector-based images
+[00:06:46.120 --> 00:06:48.760]   is gonna be the pros, like the advantages.
+[00:06:48.760 --> 00:06:51.000]   It's a small file size.
+[00:06:51.000 --> 00:06:52.720]   It can be scaled, it could be zoom-in
+[00:06:52.720 --> 00:06:54.220]   and won't get pixelated.
+[00:06:55.680 --> 00:06:57.280]   The negative side of it,
+[00:06:57.280 --> 00:06:59.760]   the difficult vector is not easy to calculate.
+[00:06:59.760 --> 00:07:04.000]   So if you plan to have a high-detailed image,
+[00:07:04.000 --> 00:07:06.800]   so it's very good with a raster around the vector,
+[00:07:06.800 --> 00:07:10.580]   because if you have high-detailed vector image,
+[00:07:10.580 --> 00:07:12.080]   as I already said, is based,
+[00:07:12.080 --> 00:07:14.440]   the vector images are based on calculation.
+[00:07:14.440 --> 00:07:19.440]   So your computer spent, in all time computing the thing,
+[00:07:19.680 --> 00:07:22.160]   the illustration, for example.
+[00:07:22.160 --> 00:07:24.240]   So if you have high-detailed vector image,
+[00:07:24.240 --> 00:07:28.720]   it will take longer for you to render.
+[00:07:28.720 --> 00:07:31.600]   Then you also have limitations in color,
+[00:07:31.600 --> 00:07:34.080]   and you also need extra knowledge to work with.
+[00:07:35.640 --> 00:07:39.560]   (speaking in foreign language)
+[00:07:39.560 --> 00:07:43.560]   (speaking in foreign language)
+[00:07:43.560 --> 00:07:47.560]   (speaking in foreign language)
+[00:07:47.560 --> 00:07:51.480]   (speaking in foreign language)
+[00:07:51.480 --> 00:07:55.400]   (speaking in foreign language)
+[00:07:55.400 --> 00:07:59.400]   (speaking in foreign language)
+[00:07:59.400 --> 00:08:03.320]   (speaking in foreign language)
+[00:08:03.320 --> 00:08:07.240]   (speaking in foreign language)
+[00:08:07.240 --> 00:08:11.160]   (speaking in foreign language)
+[00:08:11.160 --> 00:08:15.080]   (speaking in foreign language)
+[00:08:15.080 --> 00:08:19.000]   (speaking in foreign language)
+[00:08:19.000 --> 00:08:22.920]   (speaking in foreign language)
+[00:08:22.920 --> 00:08:26.840]   (speaking in foreign language)
+[00:08:50.520 --> 00:08:54.000]   - They will also have different like raster formats.
+[00:08:54.000 --> 00:08:56.200]   Like it's like, if those ones that you see
+[00:08:56.200 --> 00:08:59.040]   it's a common raster formats could GPAC, PNG.
+[00:08:59.040 --> 00:09:00.720]   There are a bunch of other ones.
+[00:09:01.720 --> 00:09:03.720]   Like G for GIFs, right?
+[00:09:03.720 --> 00:09:07.920]   Is related to the raster type of form for image.
+[00:09:07.920 --> 00:09:10.480]   GPAC or GPG, PNG.
+[00:09:10.480 --> 00:09:12.840]   And the ones that we are introduced like you remember
+[00:09:12.840 --> 00:09:16.040]   the first time when we touch upon the tooling is a WebP.
+[00:09:16.040 --> 00:09:19.760]   So the WebP consider also to be a raster format.
+[00:09:19.760 --> 00:09:23.680]   (speaking in foreign language)
+[00:09:23.680 --> 00:09:27.600]   (speaking in foreign language)
+[00:09:27.600 --> 00:09:31.520]   (speaking in foreign language)
+[00:09:31.520 --> 00:09:35.440]   (speaking in foreign language)
+[00:09:58.640 --> 00:10:00.940]   - All right, so the G for GIF,
+[00:10:00.940 --> 00:10:03.520]   it's a Graphic Interchange Format, right?
+[00:10:03.520 --> 00:10:07.240]   Is the image is not multi-colored, yeah?
+[00:10:07.240 --> 00:10:09.720]   And we need the simplest transparency.
+[00:10:09.720 --> 00:10:12.380]   And usually it could be also animated.
+[00:10:17.120 --> 00:10:20.780]   (speaking in foreign language)
+[00:10:23.680 --> 00:10:26.720]   Then we have GPAT, Join Photographic Expert Group.
+[00:10:26.720 --> 00:10:30.780]   It's a full color image, usually used for photos, yeah?
+[00:10:30.780 --> 00:10:38.780]   And with a smooth transition of brightness and contrast like for example drawing with a lot of color in details.
+[00:10:38.780 --> 00:10:59.780]   Then we'll have the PNG portable network graphics that stands for it images with transparency in translucency so usually if you have the raster image that requires to be transparent so without the background usually save it in PNG format.
+[00:10:59.780 --> 00:11:22.780]   Then we also have web be the web be is a modern standard that is developed by Google.
+[00:11:22.780 --> 00:11:37.780]   Then we also have web be the web be is a modern standard that is developed by Google. Right. So is remember like the tooling that we're going to soon sooner is a compressed loose image.
+[00:11:37.780 --> 00:11:54.780]   So same the PNG format to be well usually like you know it takes 26% loses image better so it means like we have the same exact quality but it's usually 26% lower right in size.
+[00:11:54.780 --> 00:11:57.780]   If you deal with GPEG it could be up to like 34%.
+[00:11:57.780 --> 00:12:10.780]   So it also supported transparency. So in this case, if you do with raster images, it always good idea to go with the web be by default on the website.
+[00:12:10.780 --> 00:12:39.780]   So what you know how to do is you go with the web be is a better way to go with the web be is a better way to go with the web be is a better way to do it.
+[00:12:39.780 --> 00:12:55.780]   So, and finally, the vector formats that we're going to use mostly time and we're going to practice today is going to be a vector format of SPG, which which is stands for the scalable vector graphics scalable it means you can scale if you
+[00:12:55.780 --> 00:13:06.780]   won't get the later vector is basically direction or like a mathematical term and the graphics graphics. So, and it also the cool thing is it also could be animated.
+[00:13:06.780 --> 00:13:15.780]   Yeah, you can change the color of each element that we're going to try today. Right. And if it's necessary to scale the image if you scale without losing.
+[00:13:15.780 --> 00:13:44.780]   Okay, so when to use when.
+[00:13:44.780 --> 00:13:56.780]   So, if you have photographic images, the best choice would always be with web be like sometimes if you need the optimal as like compression ratio, right.
+[00:13:56.780 --> 00:14:08.780]   It's, you can go with you, but you bet. But by default, you go with the web be for the photographic images. The words that you can go with the photographic high detail images if you use like G for SVG.
+[00:14:08.780 --> 00:14:17.780]   Right. And for graphics like illustrations logos and icons, especially a low detail illustrations.
+[00:14:17.780 --> 00:14:31.780]   You always go with SVG by default, PNG and weapon. Right. But just like rule of thumb for you to use on your website. So in your current projects for raster photographic images, you always convert to web be.
+[00:14:31.780 --> 00:14:49.780]   And for illustrations logos and icons, you always go with SVG.
+[00:14:49.780 --> 00:15:02.780]   And then if you are, of course, the best choice is SVG. I think you don't have to use SVG. I'm going to show you.
+[00:15:02.780 --> 00:15:20.780]   I'm going to show you.
+[00:15:20.780 --> 00:15:36.780]   I'm going to show you.
+[00:15:36.780 --> 00:16:00.780]   I'm going to show you.
+[00:16:00.780 --> 00:16:08.780]   So now we know the main format that you can find on the web for the images we have raster and vector type of images.
+[00:16:08.780 --> 00:16:19.780]   So now we need to classify them by the utility. How are they are going to be used on your website. So there are two also categories that you can categories every single image.
+[00:16:19.780 --> 00:16:37.780]   It's going to be a content image and decorative image like decoration and main content.
+[00:16:37.780 --> 00:16:53.780]   So for the content image is usually the content image if it didn't load, or if you didn't display the user loses a lot of context, right, and a lot of needed information or important information.
+[00:16:53.780 --> 00:17:15.780]   So these type of images would call a content images. For example, you have e-commerce website where you sell the chocolate, right. So if these images didn't load, right, it means the customer, the potential customer and the user loses a lot of value, right, on this like website.
+[00:17:15.780 --> 00:17:23.780]   And the same goes for the logos, right, if the logos didn't load, because they are content images.
+[00:17:23.780 --> 00:17:34.780]   Like he couldn't identify of the like this website. So it means he also didn't get the important information or important visual queue about where exactly he is on which website.
+[00:17:34.780 --> 00:17:45.780]   So actually from the name tag, you can identify the content image of the website and the content image of the website.
+[00:17:45.780 --> 00:17:53.780]   So the content image of the website is going to be the most important information. For example, we are now doing a website like this.
+[00:17:53.780 --> 00:18:11.780]   In this selection, we are selling the chocolate. And the image of the chocolate is gone. It is on the website. So if you don't have it, you have a lot of important information and you don't know what the website is.
+[00:18:11.780 --> 00:18:26.780]   For example, the logo of your website is coming out. People also don't know which brand I am selling.
+[00:18:26.780 --> 00:18:36.780]   So decorative images are the images that are purely exist for decoration or highlighting the main content.
+[00:18:36.780 --> 00:18:49.780]   So in this case, the decorative images could be a background image, right? The background image could not like, you know, deliver like a main importance of the content that you open the website on, right?
+[00:18:49.780 --> 00:18:58.780]   But it's still kind of, you know, give it like artistic style. So these one are not important in a way if it didn't load, right?
+[00:18:58.780 --> 00:19:10.780]   So the person would still understand what this website is about. Yeah. And what is they're trying to tell. So in this case, the background image is going to be decorative.
+[00:19:10.780 --> 00:19:20.780]   The next one will be the icons, right? So for example, here we have three cards. We have secure stores protected by insurance industry best practices.
+[00:19:20.780 --> 00:19:35.780]   These cards, for whatever reason, these icons didn't load, right? We would not lose the meaning, right? Of these cards, right? Because these icons only highlight the meaning, right? Make it visual.
+[00:19:35.780 --> 00:19:47.780]   And the same goes for the icons for the bullet list. So it's still decoration. It's not the main content.
+[00:19:47.780 --> 00:19:54.780]   The picture of the bullet list is not only the important information. For example, your background image, right?
+[00:19:54.780 --> 00:19:59.780]   And then there's your icon, right? The icon.
+[00:19:59.780 --> 00:20:06.780]   So if you say your icon is gone, your background image doesn't add up, but it doesn't affect the length of the month, right?
+[00:20:06.830 --> 00:20:10.750]   (speaking in foreign language)
+[00:20:10.800 --> 00:20:14.800]   (speaking in foreign language)
+[00:20:38.640 --> 00:20:41.920]   - So, remember we introduced the application called Squish.
+[00:20:43.200 --> 00:20:48.200]   So, the Squish application is mainly for compression
+[00:20:49.040 --> 00:20:50.800]   and working with the Raster images.
+[00:21:00.320 --> 00:21:05.320]   So, over here as I switch, you basically have to use the Squish
+[00:21:07.640 --> 00:21:11.560]   (speaking in foreign language)
+[00:21:17.160 --> 00:21:20.120]   First of all, comparing, let's say here, the BNG,
+[00:21:20.120 --> 00:21:24.280]   one points (speaking in foreign language)
+[00:21:25.360 --> 00:21:28.640]   this is 95, 90% lower.
+[00:21:28.640 --> 00:21:33.280]   So, in this case, one way I'm going to evaluate your projects
+[00:21:33.280 --> 00:21:35.880]   is your aspiration, right?
+[00:21:35.880 --> 00:21:37.920]   So, when we evaluate your projects,
+[00:21:42.000 --> 00:21:46.080]   make sure the Raster images that you use on your projects
+[00:21:46.080 --> 00:21:51.080]   all convert to web B with a compare.
+[00:21:52.440 --> 00:21:55.600]   And for the tasks, in order to compare,
+[00:21:59.320 --> 00:22:03.000]   (speaking in foreign language)
+[00:22:03.000 --> 00:22:14.800]   So finally, uh, let's get to the SDG.
+[00:22:14.800 --> 00:22:33.800]   Right, we're actually in the fight.
+[00:22:33.800 --> 00:22:44.560]   So SG told you, uh, this is all about myself on the left side, you see how SG is presented
+[00:22:44.560 --> 00:22:46.520]   in the format of visual.
+[00:22:46.520 --> 00:22:50.080]   This is how it's going to be rendered on the right side.
+[00:22:50.080 --> 00:22:53.160]   This is the code for SVG, right?
+[00:22:53.160 --> 00:22:59.760]   If you use Adobe Illustrator, if you export your vector file, you actually can try to
+[00:22:59.760 --> 00:23:02.560]   open this vector file that you expert in SVG.
+[00:23:02.560 --> 00:23:05.160]   You can drag and drop to the VS code.
+[00:23:05.160 --> 00:23:21.040]   And when you open it, right, you actually see SVG code.
+[00:23:21.040 --> 00:23:24.720]   So for example, let's actually say I go to the any website.
+[00:23:24.720 --> 00:23:50.040]   I go SVG icon.
+[00:23:50.040 --> 00:23:51.040]   Okay.
+[00:23:51.040 --> 00:24:06.240]   For example, I go with, uh, let's see, let's find something.
+[00:24:06.240 --> 00:24:28.920]   Okay, SVG now, this file.
+[00:24:28.920 --> 00:24:34.440]   So this file SVG file, as you can see the icon.
+[00:24:34.440 --> 00:24:45.560]   I just go drag and drop into the VS code.
+[00:24:45.560 --> 00:25:03.000]   Okay, here we go.
+[00:25:03.000 --> 00:25:04.120]   Here we go.
+[00:25:04.120 --> 00:25:06.680]   You see, this is the code for SVG.
+[00:25:06.680 --> 00:25:08.800]   This is how it looks like.
+[00:25:08.800 --> 00:25:14.600]   And if you look closer, you actually will identify one thing.
+[00:25:14.600 --> 00:25:22.440]   It's exactly look like an HTML.
+[00:25:22.440 --> 00:25:30.280]   You see, you have opening tag, you have closing tag, you have nested.
+[00:25:30.280 --> 00:25:34.840]   Tags also inside.
+[00:25:34.840 --> 00:25:40.880]   And the most important that you have the attributes over here, which consists of the property
+[00:25:40.880 --> 00:26:01.520]   and the value.
+[00:26:01.520 --> 00:26:06.400]   And also the thing is, because it's exactly the structure is HTML.
+[00:26:06.400 --> 00:26:11.480]   So it means that it also could apply the styles or in this case CSS, right?
+[00:26:11.480 --> 00:26:16.800]   So for example, the color, the opacity, like also like the transformation to have a certain
+[00:26:16.800 --> 00:26:17.800]   degree, right?
+[00:26:17.800 --> 00:26:41.120]   So these ones are CSS rules.
+[00:26:41.120 --> 00:26:50.760]   So in this case, if we know that this structure of SVG is exactly as an HTML, so nothing is
+[00:26:50.760 --> 00:26:55.080]   stopping us, to be honest, to have created our own visuals.
+[00:26:55.080 --> 00:27:03.940]   Let's say project 6.
+[00:27:03.940 --> 00:27:33.160]   All right, so I create index.html, HTML, so header, may, and footer, then I have a container
+[00:27:33.160 --> 00:27:34.160]   inside.
+[00:27:34.160 --> 00:27:39.680]   I typed in the type SVG as a tag, we'll see.
+[00:27:39.680 --> 00:27:48.460]   All right, then if you come in back, you basically can create the same exact thing by providing
+[00:27:48.460 --> 00:27:53.920]   the width as an attribute and all the other rules that are going to break down.
+[00:27:53.920 --> 00:28:18.100]   So for example, here, if I exactly type, like here, then we have inside width, line, can
+[00:28:18.100 --> 00:28:30.460]   be self-course intact, okay?
+[00:28:30.460 --> 00:28:31.980]   So it's self-course intact.
+[00:28:31.980 --> 00:28:54.840]   Inside a rectangle, I have field, then we have width of 20, height of 20, then we have
+[00:28:54.840 --> 00:29:02.440]   line stroke.
+[00:29:02.440 --> 00:29:05.440]   I save it.
+[00:29:05.440 --> 00:29:31.440]   Okay, so.
+[00:29:31.440 --> 00:29:49.440]   So right now, basically the code that I just wrote over here, you see, for the SVG instead.
+[00:29:49.440 --> 00:30:18.440]   So we have the SVG, we have the width of 20, right? So the entire width is going to be 20, right, the entire like box of 20 inside of the box will have rectangle of yellow color with the width 20 and height 20.
+[00:30:18.440 --> 00:30:23.440]   So it's going to draw a rectangle over here like this.
+[00:30:23.440 --> 00:30:29.440]   And then we have a line with a stroke color of black.
+[00:30:29.440 --> 00:30:42.440]   Right, this is the black color. And then we have two points. We'll have points x1, y1, x2, and y2, right, because this is the coordinates over here.
+[00:30:42.440 --> 00:30:50.440]   The coordinates starts with the beginning of SVG. So our SVG starts here, as you remember, this is the default style, right?
+[00:30:50.440 --> 00:30:59.440]   If we remove like the margin zero padding zero, this won't be there. So just in case, let's actually do it. So you won't be confused.
+[00:30:59.440 --> 00:31:16.440]   So I create a CSS style. Then I do margin zero padding zero box size and border box.
+[00:31:16.440 --> 00:31:23.440]   And then I link here.
+[00:31:23.440 --> 00:31:38.440]   Here. So we don't have any default styles. And now if we come back here and read the SVG, when you create the SVG here, it basically creates from the point of the coordinates.
+[00:31:38.440 --> 00:31:45.440]   Right now we're dealing with the two dimensions, right? So we have x and we have y.
+[00:31:45.440 --> 00:31:54.440]   So, and our coding starts from the left top corner. So our zero zeros got me all the way here, all the way here. Right.
+[00:31:54.440 --> 00:32:01.440]   So in this case, when you create a rectangle, you start creating rectangle from zero zero.
+[00:32:01.440 --> 00:32:07.440]   Then you give it the width of 20 and the height of 20 pixels. Okay.
+[00:32:07.440 --> 00:32:14.440]   And give it the color of yellow. The same goes for the line. You have two points x1, y1.
+[00:32:14.440 --> 00:32:23.440]   You start from the top right left corner zero zeros here. So the first point you're going to put here.
+[00:32:23.440 --> 00:32:35.440]   And then second point is x to y2. So x2 is going to be 20 here and y2 here. So you put the second point here and they're going to be connected.
+[00:32:35.440 --> 00:32:44.440]   Okay, then let's take a look at the SVG. Its origin is based on the coordinates of x0 and y1.
+[00:32:44.440 --> 00:32:49.440]   You don't really have to know. As long as you know where the starting point is.
+[00:32:49.440 --> 00:32:52.440]   And then its point of view is its length.
+[00:32:52.440 --> 00:32:55.440]   The length you set is just right.
+[00:32:55.440 --> 00:33:04.440]   Okay, so for example, when we usually draw this curve, it's all based on the coordinates of x0 and y1.
+[00:33:04.440 --> 00:33:10.440]   Okay, so for example, when we draw this curve, it's all based on the coordinates of x0 and y1.
+[00:33:10.440 --> 00:33:15.440]   So it's all based on the coordinates of x0 and y1.
+[00:33:15.440 --> 00:33:23.440]   So for example, when we draw this curve, it's all based on the coordinates of x0 and y1.
+[00:33:23.440 --> 00:33:26.440]   It's all based on the coordinates of x0 and y1.
+[00:33:26.490 --> 00:33:30.410]   (speaking in foreign language)
+[00:33:30.410 --> 00:33:34.570]   (speaking in foreign language)
+[00:33:34.570 --> 00:33:38.570]   (speaking in foreign language)
+[00:33:38.570 --> 00:33:42.490]   (speaking in foreign language)
+[00:33:42.490 --> 00:33:46.410]   (speaking in foreign language)
+[00:33:46.460 --> 00:33:50.300]   (speaking in foreign language)
+[00:33:50.300 --> 00:33:54.140]   (speaking in foreign language)
+[00:33:54.140 --> 00:33:58.060]   (speaking in foreign language)
+[00:33:58.060 --> 00:34:02.060]   (speaking in foreign language)
+[00:34:02.060 --> 00:34:05.980]   (speaking in foreign language)
+[00:34:05.980 --> 00:34:09.900]   (speaking in foreign language)
+[00:34:09.900 --> 00:34:18.300]   y is the first point, x is the first point, y is the second point, x is the second point.
+[00:34:18.300 --> 00:34:26.520]   y is the second point, y is the second point, y is the second point, y is the second point, y is the second point.
+[00:34:26.520 --> 00:34:30.300]   y is the second point, y is the second point, y is the second point, y is the second point, y is the second point, y is the second point.
+[00:34:30.300 --> 00:34:33.800]   y is the second point, y is the second point, y is the second point, y is the second point.
+[00:34:33.800 --> 00:34:36.680]   So, in the end, we can see that the second point is 20.
+[00:34:36.680 --> 00:34:44.920]   Okay. So, right now, before we proceed to the other path.
+[00:34:44.920 --> 00:35:04.260]   We were to practice the test is going to draw.
+[00:35:04.260 --> 00:35:14.000]   Okay. So, this is the code. I'm going to leave it here, people to come to the board.
+[00:35:14.000 --> 00:35:21.300]   And we're going to get like more complex things like this.
+[00:35:21.300 --> 00:35:27.600]   Okay. So, right now, the one thing that you need to know in order to make everything correct.
+[00:35:27.600 --> 00:35:37.760]   In terms of the attributes goes x, y, width, and height. So, this is four things that you actually need to work with in order to create something like this.
+[00:35:37.760 --> 00:35:52.720]   Okay. So, right now, your main task is open your or the HTML file and try to create this like over here.
+[00:35:52.720 --> 00:36:06.240]   You launch it if everything's good, then we can continue to do our exercise.
+[00:36:06.240 --> 00:36:27.360]   Okay. Okay. And we're at the 30.
+[00:36:27.360 --> 00:36:55.360]   So, the first thing that you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this.
+[00:36:55.360 --> 00:37:11.360]   So, this is the first thing that you need to do in order to create something like this is the first thing you need to do in order to create something like this.
+[00:37:11.360 --> 00:37:27.360]   So, this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this is the first thing you need to do in order to create something like this.
+output_txt: saving output to '.analysis-cache\video3\transcript.txt'
+output_srt: saving output to '.analysis-cache\video3\transcript.srt'
+output_json: saving output to '.analysis-cache\video3\transcript.json'
+
+whisper_print_timings:     load time =   441.55 ms
+whisper_print_timings:     fallbacks =   3 p /   8 h
+whisper_print_timings:      mel time =   723.21 ms
+whisper_print_timings:   sample time =  9948.02 ms / 29290 runs (     0.34 ms per run)
+whisper_print_timings:   encode time =  4663.91 ms /   133 runs (    35.07 ms per run)
+whisper_print_timings:   decode time =  4667.09 ms /  1468 runs (     3.18 ms per run)
+whisper_print_timings:   batchd time = 25473.77 ms / 27322 runs (     0.93 ms per run)
+whisper_print_timings:   prompt time =  1099.00 ms / 16381 runs (     0.07 ms per run)
+whisper_print_timings:    total time = 47847.93 ms
