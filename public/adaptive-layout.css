@@ -1,4 +1,19 @@
 /* Final responsive layer shared by the homepage and all exhibition pages. */
+/* Warm gallery lighting: brighter photographs, richer glaze, readable dark panels. */
+:root { --gold:#ffe0a3; --cream:#fff1d9; --muted:#e4d3b5; }
+.hero__art { filter:brightness(1.2) saturate(1.16); }
+.patterns::before, .exhibitions::before { filter:brightness(1.42) saturate(1.16); }
+.poetry-hall::before { filter:brightness(1.42) saturate(1.18); }
+.poetry-hall { color:#f5dfba; }
+.poetry-hall .artifact__body { filter:brightness(1.08) saturate(1.13) drop-shadow(0 12px 14px #0006); }
+.poetry-hall .artifact:hover .artifact__body,
+.poetry-hall .artifact:focus .artifact__body,
+.poetry-hall .artifact.is-selected .artifact__body { filter:brightness(1.15) saturate(1.17) drop-shadow(0 12px 14px #0006); }
+.poetry-hall .artifact__plinth { background:linear-gradient(145deg,#66553a,#37372b 55%,#4a4431); }
+.poetry-hall .hall-source-note, .poetry-hall .hall-eyebrow,
+.poetry-hall .artifact__plinth small { color:#ded0b4; }
+.exhibition__image, .pattern-card img, .footer__art { filter:brightness(1.12) saturate(1.12); }
+.blackstone__ship { filter:brightness(1.15) saturate(1.14); }
 html { -webkit-text-size-adjust:100%; }
 body { width:100%; margin-inline:auto; padding-bottom:90px; }
 *, *::before, *::after { box-sizing:border-box; }
