@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑石号寻宝 · Black Stone Treasure Hunt</title>
+<meta name="description" content="以手势或鼠标探索黑石号，发现铜官窑器物。Explore the Black Stone ship with gestures or a mouse.">
+<link rel="stylesheet" href="blackstone.css">
+<link rel="stylesheet" href="bilingual.css">
+<link rel="stylesheet" href="blackstone-page.css">
+<script src="cloudinary-images.js" defer></script>
+<script src="blackstone.js" defer></script>
+<script src="assets/blackstone/three.min.js" defer></script>
+<script src="blackstone-3d.js" defer></script>
+<script src="bilingual.js" defer></script>
+<link rel="stylesheet" href="adaptive-layout.css?v=20261202-mobile-music">
+<script src="ambient-music.js?v=20261202-mobile-music" defer></script>
+</head>
+<body>
+<a class="treasure-skip" href="#blackstone">跳至寻宝体验<span lang="en">Skip to treasure hunt</span></a>
+<header class="treasure-header">
+ <a href="index.html"><span>铜官窑</span><small lang="en">Tongguan Kiln</small></a>
+ <nav aria-label="页面导航 / Page navigation"><a href="index.html"><span>返回首页</span><small lang="en">Back to home</small></a><a href="index.html#patterns"><span>纹饰展厅</span><small lang="en">Motif galleries</small></a></nav>
+</header>
+<main>
+    <section class="blackstone" id="blackstone" aria-labelledby="blackstone-title">
+      <div class="blackstone__intro">
+        <p class="blackstone__eyebrow">BLACK STONE · 海上寻宝</p>
+        <h2 id="blackstone-title">黑石号寻宝</h2>
+        <p>移动手掌改变航向，沿船身寻找沉睡在货舱里的铜官窑器物。</p>
+        <div class="blackstone__controls" role="group" aria-label="黑石号探索控制">
+          <button type="button" class="button" data-camera-start>开启手势探索</button>
+          <button type="button" class="button button--ghost" data-zoom-out aria-label="缩小船体">−</button>
+          <button type="button" class="button button--ghost" data-zoom-in aria-label="放大船体">＋</button>
+        </div>
+        <p class="blackstone__status" data-gesture-status>拖动船体探索；握拳靠近宝物可解锁。</p>
+      </div>
+      <div class="blackstone__viewport" data-ship-viewport tabindex="0" aria-label="横向探索黑石号船体">
+        <div class="blackstone__world" data-ship-world>
+          <img class="blackstone__ship" src="assets/blackstone/ship-two-sails.webp" alt="参照黑石号模型照片制作的双帆船体情境复原图" draggable="false">
+          <button class="treasure treasure--bow" data-treasure="bow" style="left:27%;top:66%" aria-label="船首宝物：馆藏诗文执壶">✦</button>
+          <button class="treasure treasure--hold" data-treasure="hold" style="left:52%;top:72%" aria-label="中部宝物：残口诗文壶">✦</button>
+          <button class="treasure treasure--stern" data-treasure="stern" style="left:75%;top:69%" aria-label="船尾宝物：诗文碗">✦</button>
+          <div class="ship-particles" data-ship-particles aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="blackstone__camera" data-camera-view hidden><video data-camera-video autoplay muted playsinline aria-label="手势识别摄像头画面"></video><span>手势识别已开启</span></div>
+      <div class="blackstone__cursor" data-hand-cursor hidden aria-hidden="true"></div>
+      <div class="blackstone__legend"><div class="blackstone__legend-item"><b>01</b><span>拖动航行</span></div><div class="blackstone__legend-item"><b>02</b><span>靠近宝物</span></div><div class="blackstone__legend-item"><b>03</b><span>握拳解锁</span></div><div class="blackstone__legend-item"><b>04</b><span>捏住旋转器物</span></div></div>
+      <p class="blackstone__progress" data-treasure-progress aria-live="polite">已发现 0 / 3 件器物</p>
+      <p class="blackstone__note">船体为参照模型照片制作的情境复原图；器物使用本站原有文物照片。摄像头画面仅在本机用于手势识别。</p>
+    </section>
+    <dialog class="blackstone-modal" data-treasure-dialog aria-labelledby="treasure-title">
+      <button class="blackstone-modal__close" type="button" data-treasure-close aria-label="关闭器物观察">×</button>
+      <div class="blackstone-modal__copy">
+        <p class="blackstone__eyebrow">TREASURE FOUND · 器物观察</p>
+        <h2 id="treasure-title" data-treasure-title>诗文碗</h2>
+        <p data-treasure-description></p>
+        <p class="blackstone-modal__hint">拖动器物或在摄像头前捏合手指，旋转 3D 概念复原模型。照片可供查看原始纹饰；模型并非文物实物扫描件。</p>
+        <button type="button" class="button" data-treasure-back>返回船体继续寻宝</button>
+      </div>
+      <div class="blackstone-modal__stage" data-vessel-stage aria-label="可拖动旋转的器物展示">
+        <canvas class="blackstone-modal__canvas" data-vessel-canvas aria-label="器物三维概念复原模型"></canvas>
+        <div class="blackstone-modal__vessel" data-vessel-object><img data-vessel-image src="https://res.cloudinary.com/mwzwfisz/image/upload/bowl-vessel.webp" alt=""></div>
+        <button class="blackstone-modal__toggle" type="button" data-view-toggle>查看原始照片</button>
+        <span class="blackstone-modal__angle" data-vessel-angle>0°</span>
+      </div>
+    </dialog>
+
+</main>
+<footer class="treasure-footer"><a href="index.html">返回首页<span lang="en">Back to home</span></a></footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+/* 器形纹沿用共享展厅，仅覆盖横向展柜。 */
+#figure-gallery { border-top: 1px solid #77603d; }
+#figure-gallery .hall-explore { margin-top: 28px; }
+#figure-gallery .hall-explore__instruction { font-size: 14px; line-height: 1.8; }
+#figure-gallery .vessel-browse { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin: 18px 0 4px; }
+#figure-gallery .vessel-browse button { min-height: 44px; padding: 8px 18px; border: 1px solid #706047; border-radius: 2px; font-size: 14px; }
+#figure-gallery .vessel-browse button:hover:not(:disabled) { background: #d3b583; color: #17140f; }
+#figure-gallery .vessel-browse button:disabled { opacity: .35; }
+#figure-gallery .vessel-range { margin-right: auto; color: #c5b99f; font-size: 14px; }
+#figure-gallery .hall-artifacts { --vessel-gap: 20px; display: flex; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch; gap: var(--vessel-gap); overflow-x: auto; overflow-y: hidden; padding: 38px 0 20px; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-color: #ac8d5a #24251e; scrollbar-width: thin; cursor: grab; }
+#figure-gallery .artifact { flex: 0 0 calc((100% - 4 * var(--vessel-gap)) / 5); min-width: 0; display: flex; flex-direction: column; scroll-snap-align: start; scroll-margin: 0; }
+#figure-gallery .artifact__stage { height: clamp(180px, 18vw, 290px); margin: 4px 0 14px; }
+#figure-gallery .artifact__number { opacity: .8; font-size: 11px; }
+#figure-gallery .artifact__plinth { flex: 1; min-height: 90px; padding: 16px 8px; font-size: 16px; line-height: 1.5; }
+#figure-gallery .artifact__plinth small { font-size: 11px; line-height: 1.5; letter-spacing: .4px; }
+#figure-gallery .artifact img { user-select: none; -webkit-user-drag: none; }
+#figure-gallery .hall-artifacts.is-dragging { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+#figure-gallery .is-dragging .artifact { cursor: grabbing; }
+#figure-gallery .is-dragging .artifact__hint { opacity: 0; }
+#figure-gallery .artifact__inscription { filter: brightness(0) saturate(100%) invert(78%) sepia(36%) saturate(558%) hue-rotate(354deg) brightness(98%); }
+#figure-gallery [data-extracted-pattern].is-gold { filter: brightness(0) saturate(100%) invert(78%) sepia(36%) saturate(558%) hue-rotate(354deg) brightness(98%); }
+#figure-gallery .pattern-scan.is-revealing > img { animation-name: vessel-pattern-arrive; }
+@keyframes vessel-pattern-arrive {
+  from { opacity: 0; transform: translateY(28px) scale(.85); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+#figure-gallery .hall-source-note { font-size: 12px; line-height: 1.8; }
+#figure-gallery .pattern-controls button { font-size: 14px; }
+@media (max-width: 1050px) {
+  #figure-gallery .artifact { flex-basis: calc((100% - 2 * var(--vessel-gap)) / 3); }
+  #figure-gallery .artifact__stage { height: 240px; }
+}
+@media (max-width: 650px) {
+  #figure-gallery .hall-artifacts { --vessel-gap: 16px; }
+  #figure-gallery .artifact { flex-basis: 76%; }
+  #figure-gallery .artifact__stage { height: 260px; }
+  #figure-gallery .vessel-browse { gap: 8px; flex-wrap: wrap; }
+  #figure-gallery .vessel-browse button { padding-inline: 12px; }
+  #figure-gallery .hall-explore__instruction > span:last-child { display: none; }
+}
+
+#figure-gallery .hall-source-note { font-size:14px; }
