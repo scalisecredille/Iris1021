@@ -1,0 +1,20 @@
+/* Shared geometry across standalone and home-page galleries. */
+.poetry-hall { box-sizing:border-box; width:100%; max-width:1440px; margin-inline:auto; padding:28px clamp(18px,3vw,44px) 0; }
+.poetry-hall .hall-intro { min-height:320px; margin-block:36px; }
+.poetry-hall .hall-explore { margin-top:28px; }
+.poetry-hall .gallery-switch { min-height:90px; align-items:stretch; }
+.poetry-hall .gallery-switch a { display:flex; flex-direction:column; justify-content:center; text-align:center; }
+.poetry-hall .hall-artifacts { display:flex; flex-wrap:nowrap; gap:20px; overflow-x:auto; justify-content:flex-start; align-items:stretch; scroll-snap-type:x mandatory; padding:38px 0 20px; }
+.poetry-hall[id] .hall-artifacts .artifact { flex:0 0 calc((100% - 80px)/5); min-width:0; scroll-snap-align:start; }
+.poetry-hall[id] .artifact .artifact__stage { height:280px; margin:4px 0 14px; }
+.poetry-hall[id] .artifact__plinth { min-height:116px; padding:16px 8px; font-size:16px; line-height:1.5; }
+.poetry-hall .extraction { margin-top:52px; padding-block:36px; }
+.poetry-hall .bi-pair { display:inline-flex; flex-direction:column; gap:5px; max-width:100%; }
+.poetry-hall .bi-zh { display:block; order:0; }
+.poetry-hall .bi-en { display:block; order:1; font-size:14px; line-height:1.5; }
+.poetry-hall .hall-source-note { font-size:14px; line-height:1.8; }
+.poetry-hall .hall-footer { min-height:120px; gap:20px; }
+.hall-nav__links { flex-wrap:wrap; }
+.hall-dialog { max-width:min(960px,92vw); }
+@media(max-width:1050px){.poetry-hall[id] .hall-artifacts .artifact{flex-basis:calc((100% - 40px)/3)}.poetry-hall .hall-intro{min-height:280px}}
+@media(max-width:650px){.poetry-hall[id] .hall-artifacts .artifact{flex-basis:76%}.poetry-hall .hall-intro{min-height:0;margin-block:28px}.poetry-hall[id] .artifact .artifact__stage{height:260px}.poetry-hall .gallery-switch{gap:8px}.poetry-hall .gallery-switch a{flex:1 1 42%;padding:12px 8px}}

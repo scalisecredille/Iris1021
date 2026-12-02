@@ -8,7 +8,7 @@ for(const name of ['figures.html','index.html']){
  const json=section.match(/<script type="application\/json" class="gallery-data">([\s\S]*?)<\/script>/);
  const catalog=JSON.parse(json[1]);assert.equal(catalog.length,7);
  for(const o of catalog){
-  for(const asset of [o.vessel,o.detail,'images/figures/'+o.source,'images/figures/patterns/'+o.id+'.png'])assert.ok(fs.existsSync(path.join(root,asset)),asset);
+  for(const asset of [o.vessel,o.detail,'images/figures/'+o.source,'images/figures/patterns/'+o.id+'.webp'])assert.ok(fs.existsSync(path.join(root,asset)),asset);
   assert.ok(section.includes('data-artifact="'+o.id+'"'));
  }
  for(const m of html.matchAll(/(?:src|href)="([^"]+)"/g)){

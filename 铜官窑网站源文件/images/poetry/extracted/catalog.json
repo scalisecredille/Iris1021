@@ -3,7 +3,7 @@
     "id": "broken",
     "name": "残口诗文壶",
     "code": "PT-001",
-    "source": "ewer-broken.jpg",
+    "source": "ewer-broken.webp",
     "colors": [
       "#a38f6a",
       "#af9a74",
@@ -15,7 +15,7 @@
     "id": "bowl",
     "name": "诗文碗",
     "code": "PT-002",
-    "source": "bowl.png",
+    "source": "bowl.webp",
     "colors": [
       "#b19d7d",
       "#91734f",
@@ -27,7 +27,7 @@
     "id": "museum",
     "name": "馆藏诗文执壶",
     "code": "PT-003",
-    "source": "ewer-museum.jpg",
+    "source": "ewer-museum.webp",
     "colors": [
       "#a16c23",
       "#79480f",
@@ -39,7 +39,7 @@
     "id": "heart-one",
     "name": "方寸心诗文壶 · 侧视",
     "code": "PT-004",
-    "source": "ewer-view-two.jpg",
+    "source": "ewer-view-two.webp",
     "colors": [
       "#b28862",
       "#a57c57",
@@ -51,7 +51,7 @@
     "id": "heart-two",
     "name": "方寸心诗文壶 · 正视",
     "code": "PT-005",
-    "source": "ewer-view-three.jpg",
+    "source": "ewer-view-three.webp",
     "colors": [
       "#bca179",
       "#b2946c",

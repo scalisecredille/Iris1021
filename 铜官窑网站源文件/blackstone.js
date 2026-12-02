@@ -11,9 +11,9 @@
   const cameraView = root.querySelector("[data-camera-view]");
   const video = root.querySelector("[data-camera-video]");
   const treasures = {
-    bow: { title: "馆藏诗文执壶", image: "images/poetry/extracted/museum-vessel.webp", description: "从诗文纹饰入手观察器身、釉色和题字。船首的发光线索带你进入器物观察。" },
-    hold: { title: "残口诗文壶", image: "images/poetry/extracted/broken-vessel.webp", description: "残缺的口沿保留了器物的历史痕迹。靠近船舱，观察壶身上的诗文。" },
-    stern: { title: "诗文碗", image: "images/poetry/extracted/bowl-vessel.webp", description: "从船尾发现诗文碗。转动观察碗的轮廓，再放大阅读原始照片中的题字。" }
+    bow: { title: "馆藏诗文执壶", image: "https://res.cloudinary.com/mwzwfisz/image/upload/museum-vessel.webp", description: "从诗文纹饰入手观察器身、釉色和题字。船首的发光线索带你进入器物观察。" },
+    hold: { title: "残口诗文壶", image: "https://res.cloudinary.com/mwzwfisz/image/upload/broken-vessel.webp", description: "残缺的口沿保留了器物的历史痕迹。靠近船舱，观察壶身上的诗文。" },
+    stern: { title: "诗文碗", image: "https://res.cloudinary.com/mwzwfisz/image/upload/bowl-vessel.webp", description: "从船尾发现诗文碗。转动观察碗的轮廓，再放大阅读原始照片中的题字。" }
   };
   let pan = 0, zoom = 1, angle = 0, pointer = null, cameraStream = null, landmarker = null;
   const found = new Set();
@@ -183,6 +183,15 @@
       cameraLoop();
     } catch (error) { setStatus("无法开启手势：" + error.message + "。可用鼠标或触屏继续探索。"); }
     finally { button.disabled = false; }
+  });
+  window.addEventListener("pagehide", () => {
+    cameraStream?.getTracks().forEach(track => track.stop());
+    cameraStream = null;
+    video.srcObject = null;
+    cameraView.hidden = true;
+    cursor.hidden = true;
+    root.querySelector("[data-camera-start]").textContent = "开启手势探索";
+    setStatus("摄像头已关闭；可继续拖动船体并点击宝物。");
   });
   window.addEventListener("resize", renderShip);
   pan = bounds() / 2; renderShip();

@@ -49,20 +49,20 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
     function updatePattern() {
         scan.classList.toggle('is-refined', mode === 'refined');
         if (vesselDesign) {
-            pattern.src = mode === 'ink' ? photoPath + selected.source : refinedPath + selected.id + '.png';
+            pattern.src = mode === 'ink' ? photoPath + selected.source : refinedPath + selected.id + '.webp';
             pattern.classList.toggle('is-gold', mode === 'gold');
             pattern.alt = selected.name + (mode === 'ink' ? '，原始照片对照' : '，AI 辅助清理的透明纹样设计版');
             download.href = pattern.src;
-            download.download = selected.code + (mode === 'ink' ? '-original.jpg' : '-' + mode + '.png');
+            download.download = selected.code + (mode === 'ink' ? '-original.webp' : '-' + mode + '.webp');
             download.querySelector('span').textContent = mode === 'ink' ? '↓ 下载原始照片' : '↓ 下载透明纹样';
-            download.querySelector('small').textContent = mode === 'ink' ? 'ORIGINAL PHOTO' : 'TRANSPARENT PNG';
+            download.querySelector('small').textContent = mode === 'ink' ? 'ORIGINAL PHOTO' : 'TRANSPARENT WebP';
             return;
         }
-        pattern.src = mode === 'refined' ? refinedPath + selected.id + '.png' : window.tongguanImage(layerPath + selected.id + '-' + mode + '.webp');
+        pattern.src = mode === 'refined' ? refinedPath + selected.id + '.webp' : window.tongguanImage(layerPath + selected.id + '-' + mode + '.webp');
         pattern.alt = selected.name + (mode === 'refined' ? '，AI 修饰设计版' : mode === 'gold' ? '，原纹饰蒙版的金色展示' : '，原照片像素纹饰');
         download.href = pattern.src;
-        download.download = selected.code + '-' + mode + (mode === 'refined' ? '.png' : '.webp');
-        download.querySelector('small').textContent = mode === 'refined' ? 'TRANSPARENT PNG · 设计版' : 'ORIGINAL WebP · 原提取';
+        download.download = selected.code + '-' + mode + (mode === 'refined' ? '.webp' : '.webp');
+        download.querySelector('small').textContent = mode === 'refined' ? 'TRANSPARENT WebP · 设计版' : 'ORIGINAL WebP · 原提取';
     }
 
     function showObject(item) {
@@ -118,7 +118,7 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
             const to = scan.getBoundingClientRect();
             const flight = document.createElement('img');
             flight.className = 'ink-flight';
-            flight.src = imagePath(vesselDesign ? refinedPath + item.id + '.png' : layerPath + item.id + '-gold-aligned.webp');
+            flight.src = imagePath(vesselDesign ? refinedPath + item.id + '.webp' : layerPath + item.id + '-gold-aligned.webp');
             if (vesselDesign) flight.style.filter = 'brightness(0) saturate(100%) invert(78%) sepia(36%) saturate(558%) hue-rotate(354deg) brightness(98%)';
             flight.alt = '';
             flight.setAttribute('aria-hidden', 'true');
@@ -211,7 +211,7 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
             const row = document.createElement('article');
             row.className = 'collection-item';
             const image = document.createElement('img');
-            image.src = refinedPath + id + '.png';
+            image.src = refinedPath + id + '.webp';
             image.alt = item.name + '纹饰';
             const copy = document.createElement('div');
             const title = document.createElement('h4');
@@ -219,9 +219,9 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
             const code = document.createElement('p');
             code.textContent = item.code + ' · AI 修饰设计版';
             const link = document.createElement('a');
-            link.href = refinedPath + id + '.png';
-            link.download = item.code + '-refined.png';
-            link.textContent = vesselDesign ? '下载透明纹样 PNG ↓' : '下载修饰版透明 PNG ↓';
+            link.href = refinedPath + id + '.webp';
+            link.download = item.code + '-refined.webp';
+            link.textContent = vesselDesign ? '下载透明纹样 WebP ↓' : '下载修饰版透明 WebP ↓';
             copy.append(title, code, link);
             row.append(image, copy);
             list.append(row);
@@ -234,10 +234,11 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
     if (vesselDesign) download.addEventListener('click', async event => {
         if (mode !== 'gold') return;
         event.preventDefault();
-        const name = selected.code + '-gold.png';
+        const name = selected.code + '-gold.webp';
         const source = pattern.src;
         try {
             const image = new Image();
+            image.crossOrigin = 'anonymous';
             image.src = source;
             await image.decode();
             const canvas = document.createElement('canvas');
@@ -248,15 +249,15 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
             context.globalCompositeOperation = 'source-in';
             context.fillStyle = '#d3b583';
             context.fillRect(0, 0, canvas.width, canvas.height);
-            const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
-            if (!blob) throw new Error('PNG export failed');
+            const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', 1));
+            if (!blob || blob.type !== 'image/webp') throw new Error('WebP export failed');
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url; link.download = name;
             document.body.append(link); link.click(); link.remove();
             setTimeout(() => URL.revokeObjectURL(url), 30000);
         } catch {
-            status.textContent = '金色导出未完成，请切换“纹样提取”下载透明 PNG。';
+            status.textContent = '金色导出未完成，请切换“纹样提取”下载透明 WebP。';
         }
     });
     hall.querySelector('[data-open-detail]').addEventListener('click', () => {

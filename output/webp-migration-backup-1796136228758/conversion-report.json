@@ -1,0 +1,1218 @@
+[
+  {
+    "source": "asset-overview.jpg",
+    "target": "asset-overview.webp",
+    "width": 1000,
+    "height": 950,
+    "bytes": 506872,
+    "pixelExact": true
+  },
+  {
+    "source": "assets\\hero-mobile.png",
+    "target": "assets\\hero-mobile.webp",
+    "width": 941,
+    "height": 1672,
+    "bytes": 1635442,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\bird-ewer.jpg",
+    "target": "images\\birds\\bird-ewer.webp",
+    "width": 1080,
+    "height": 1441,
+    "bytes": 351188,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\cloud-jar.jpg",
+    "target": "images\\birds\\cloud-jar.webp",
+    "width": 1080,
+    "height": 1365,
+    "bytes": 748048,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-detail.jpg",
+    "target": "images\\birds\\extracted\\bird-ewer-detail.webp",
+    "width": 589,
+    "height": 492,
+    "bytes": 142220,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-gold-aligned.png",
+    "target": "images\\birds\\extracted\\bird-ewer-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 62230,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-gold.png",
+    "target": "images\\birds\\extracted\\bird-ewer-gold.webp",
+    "width": 580,
+    "height": 478,
+    "bytes": 12054,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-ink-aligned.png",
+    "target": "images\\birds\\extracted\\bird-ewer-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 89066,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-ink.png",
+    "target": "images\\birds\\extracted\\bird-ewer-ink.webp",
+    "width": 580,
+    "height": 478,
+    "bytes": 147800,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\bird-ewer-vessel.png",
+    "target": "images\\birds\\extracted\\bird-ewer-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 177762,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-detail.jpg",
+    "target": "images\\birds\\extracted\\cloud-jar-detail.webp",
+    "width": 469,
+    "height": 589,
+    "bytes": 334196,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-gold-aligned.png",
+    "target": "images\\birds\\extracted\\cloud-jar-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 219554,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-gold.png",
+    "target": "images\\birds\\extracted\\cloud-jar-gold.webp",
+    "width": 459,
+    "height": 576,
+    "bytes": 36450,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-ink-aligned.png",
+    "target": "images\\birds\\extracted\\cloud-jar-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 402596,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-ink.png",
+    "target": "images\\birds\\extracted\\cloud-jar-ink.webp",
+    "width": 459,
+    "height": 576,
+    "bytes": 384212,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\cloud-jar-vessel.png",
+    "target": "images\\birds\\extracted\\cloud-jar-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 396882,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-detail.jpg",
+    "target": "images\\birds\\extracted\\fish-bowl-detail.webp",
+    "width": 831,
+    "height": 677,
+    "bytes": 328496,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-gold-aligned.png",
+    "target": "images\\birds\\extracted\\fish-bowl-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 91836,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-gold.png",
+    "target": "images\\birds\\extracted\\fish-bowl-gold.webp",
+    "width": 815,
+    "height": 672,
+    "bytes": 48524,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-ink-aligned.png",
+    "target": "images\\birds\\extracted\\fish-bowl-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 131306,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-ink.png",
+    "target": "images\\birds\\extracted\\fish-bowl-ink.webp",
+    "width": 815,
+    "height": 672,
+    "bytes": 423594,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\fish-bowl-vessel.png",
+    "target": "images\\birds\\extracted\\fish-bowl-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 229746,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-detail.jpg",
+    "target": "images\\birds\\extracted\\flower-bowl-detail.webp",
+    "width": 412,
+    "height": 352,
+    "bytes": 126066,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-gold-aligned.png",
+    "target": "images\\birds\\extracted\\flower-bowl-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 21944,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-gold.png",
+    "target": "images\\birds\\extracted\\flower-bowl-gold.webp",
+    "width": 390,
+    "height": 349,
+    "bytes": 21642,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-ink-aligned.png",
+    "target": "images\\birds\\extracted\\flower-bowl-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 88308,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-ink.png",
+    "target": "images\\birds\\extracted\\flower-bowl-ink.webp",
+    "width": 390,
+    "height": 349,
+    "bytes": 141904,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\flower-bowl-vessel.png",
+    "target": "images\\birds\\extracted\\flower-bowl-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 165842,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-detail.jpg",
+    "target": "images\\birds\\extracted\\leaf-bowl-detail.webp",
+    "width": 270,
+    "height": 270,
+    "bytes": 69388,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-gold-aligned.png",
+    "target": "images\\birds\\extracted\\leaf-bowl-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 5718,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-gold.png",
+    "target": "images\\birds\\extracted\\leaf-bowl-gold.webp",
+    "width": 255,
+    "height": 255,
+    "bytes": 5730,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-ink-aligned.png",
+    "target": "images\\birds\\extracted\\leaf-bowl-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 36662,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-ink.png",
+    "target": "images\\birds\\extracted\\leaf-bowl-ink.webp",
+    "width": 255,
+    "height": 255,
+    "bytes": 67638,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\leaf-bowl-vessel.png",
+    "target": "images\\birds\\extracted\\leaf-bowl-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 107766,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\review.jpg",
+    "target": "images\\birds\\extracted\\review.webp",
+    "width": 1800,
+    "height": 700,
+    "bytes": 821110,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-detail.jpg",
+    "target": "images\\birds\\extracted\\waterbird-detail.webp",
+    "width": 422,
+    "height": 367,
+    "bytes": 116008,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-gold-aligned.png",
+    "target": "images\\birds\\extracted\\waterbird-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 62664,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-gold.png",
+    "target": "images\\birds\\extracted\\waterbird-gold.webp",
+    "width": 410,
+    "height": 362,
+    "bytes": 11916,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-ink-aligned.png",
+    "target": "images\\birds\\extracted\\waterbird-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 104596,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-ink.png",
+    "target": "images\\birds\\extracted\\waterbird-ink.webp",
+    "width": 410,
+    "height": 362,
+    "bytes": 123058,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\extracted\\waterbird-vessel.png",
+    "target": "images\\birds\\extracted\\waterbird-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 199886,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\fish-bowl.jpg",
+    "target": "images\\birds\\fish-bowl.webp",
+    "width": 1080,
+    "height": 1439,
+    "bytes": 537548,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\flower-bowl.jpg",
+    "target": "images\\birds\\flower-bowl.webp",
+    "width": 500,
+    "height": 500,
+    "bytes": 170470,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\leaf-bowl.jpg",
+    "target": "images\\birds\\leaf-bowl.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 134366,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\bird-ewer.png",
+    "target": "images\\birds\\refined\\bird-ewer.webp",
+    "width": 1382,
+    "height": 1138,
+    "bytes": 1113206,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\cloud-jar.png",
+    "target": "images\\birds\\refined\\cloud-jar.webp",
+    "width": 1120,
+    "height": 1405,
+    "bytes": 1015450,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\fish-bowl.png",
+    "target": "images\\birds\\refined\\fish-bowl.webp",
+    "width": 1381,
+    "height": 1139,
+    "bytes": 1226038,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\flower-bowl.png",
+    "target": "images\\birds\\refined\\flower-bowl.webp",
+    "width": 1326,
+    "height": 1187,
+    "bytes": 932778,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\leaf-bowl.png",
+    "target": "images\\birds\\refined\\leaf-bowl.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 758218,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\refined\\waterbird.png",
+    "target": "images\\birds\\refined\\waterbird.webp",
+    "width": 1335,
+    "height": 1178,
+    "bytes": 1017904,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\birds\\waterbird.jpg",
+    "target": "images\\birds\\waterbird.webp",
+    "width": 1080,
+    "height": 1621,
+    "bytes": 445090,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-01.png",
+    "target": "images\\figures\\clean\\figure-01.webp",
+    "width": 1163,
+    "height": 1352,
+    "bytes": 1618872,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-02.png",
+    "target": "images\\figures\\clean\\figure-02.webp",
+    "width": 1197,
+    "height": 1314,
+    "bytes": 1385662,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-03.png",
+    "target": "images\\figures\\clean\\figure-03.webp",
+    "width": 1261,
+    "height": 1247,
+    "bytes": 1539438,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-04.png",
+    "target": "images\\figures\\clean\\figure-04.webp",
+    "width": 1200,
+    "height": 1310,
+    "bytes": 1621698,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-05.png",
+    "target": "images\\figures\\clean\\figure-05.webp",
+    "width": 1299,
+    "height": 1211,
+    "bytes": 1182878,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-06.png",
+    "target": "images\\figures\\clean\\figure-06.webp",
+    "width": 1179,
+    "height": 1334,
+    "bytes": 1471408,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\clean\\figure-07.png",
+    "target": "images\\figures\\clean\\figure-07.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 1370702,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-01.jpg",
+    "target": "images\\figures\\figure-01.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 834530,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-02.jpg",
+    "target": "images\\figures\\figure-02.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 333258,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-03.jpg",
+    "target": "images\\figures\\figure-03.webp",
+    "width": 624,
+    "height": 617,
+    "bytes": 246990,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-04.jpg",
+    "target": "images\\figures\\figure-04.webp",
+    "width": 662,
+    "height": 710,
+    "bytes": 298694,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-05.jpg",
+    "target": "images\\figures\\figure-05.webp",
+    "width": 1500,
+    "height": 1000,
+    "bytes": 829382,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-06.jpg",
+    "target": "images\\figures\\figure-06.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 657674,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\figure-07.jpg",
+    "target": "images\\figures\\figure-07.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 729270,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-01.png",
+    "target": "images\\figures\\patterns\\figure-01.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1502080,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-02.png",
+    "target": "images\\figures\\patterns\\figure-02.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1406658,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-03.png",
+    "target": "images\\figures\\patterns\\figure-03.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 1332632,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-04.png",
+    "target": "images\\figures\\patterns\\figure-04.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1558818,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-05.png",
+    "target": "images\\figures\\patterns\\figure-05.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1058026,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-06.png",
+    "target": "images\\figures\\patterns\\figure-06.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1287228,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\figures\\patterns\\figure-07.png",
+    "target": "images\\figures\\patterns\\figure-07.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1340572,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\bowl.png",
+    "target": "images\\poetry\\bowl.webp",
+    "width": 943,
+    "height": 691,
+    "bytes": 290874,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\ewer-broken.jpg",
+    "target": "images\\poetry\\ewer-broken.webp",
+    "width": 1000,
+    "height": 1504,
+    "bytes": 481420,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\ewer-museum.jpg",
+    "target": "images\\poetry\\ewer-museum.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 866060,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\ewer-view-one.jpg",
+    "target": "images\\poetry\\ewer-view-one.webp",
+    "width": 1080,
+    "height": 651,
+    "bytes": 190912,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\ewer-view-three.jpg",
+    "target": "images\\poetry\\ewer-view-three.webp",
+    "width": 1080,
+    "height": 651,
+    "bytes": 147716,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\ewer-view-two.jpg",
+    "target": "images\\poetry\\ewer-view-two.webp",
+    "width": 1080,
+    "height": 651,
+    "bytes": 166836,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-detail.jpg",
+    "target": "images\\poetry\\extracted\\bowl-detail.webp",
+    "width": 264,
+    "height": 314,
+    "bytes": 94888,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-gold-aligned.png",
+    "target": "images\\poetry\\extracted\\bowl-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 9332,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-gold.png",
+    "target": "images\\poetry\\extracted\\bowl-gold.webp",
+    "width": 268,
+    "height": 318,
+    "bytes": 9340,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-ink-aligned.png",
+    "target": "images\\poetry\\extracted\\bowl-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 44932,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-ink.png",
+    "target": "images\\poetry\\extracted\\bowl-ink.webp",
+    "width": 268,
+    "height": 318,
+    "bytes": 126714,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\bowl-vessel.png",
+    "target": "images\\poetry\\extracted\\bowl-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 226160,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-detail.jpg",
+    "target": "images\\poetry\\extracted\\broken-detail.webp",
+    "width": 487,
+    "height": 548,
+    "bytes": 206836,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-gold-aligned.png",
+    "target": "images\\poetry\\extracted\\broken-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 57894,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-gold.png",
+    "target": "images\\poetry\\extracted\\broken-gold.webp",
+    "width": 482,
+    "height": 550,
+    "bytes": 24180,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-ink-aligned.png",
+    "target": "images\\poetry\\extracted\\broken-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 77966,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-ink.png",
+    "target": "images\\poetry\\extracted\\broken-ink.webp",
+    "width": 482,
+    "height": 550,
+    "bytes": 209568,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\broken-vessel.png",
+    "target": "images\\poetry\\extracted\\broken-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 225506,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-detail.jpg",
+    "target": "images\\poetry\\extracted\\heart-one-detail.webp",
+    "width": 234,
+    "height": 210,
+    "bytes": 54428,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-gold-aligned.png",
+    "target": "images\\poetry\\extracted\\heart-one-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 8566,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-gold.png",
+    "target": "images\\poetry\\extracted\\heart-one-gold.webp",
+    "width": 236,
+    "height": 213,
+    "bytes": 8938,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-ink-aligned.png",
+    "target": "images\\poetry\\extracted\\heart-one-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 27754,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-ink.png",
+    "target": "images\\poetry\\extracted\\heart-one-ink.webp",
+    "width": 236,
+    "height": 213,
+    "bytes": 68340,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-one-vessel.png",
+    "target": "images\\poetry\\extracted\\heart-one-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 120390,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-detail.jpg",
+    "target": "images\\poetry\\extracted\\heart-two-detail.webp",
+    "width": 224,
+    "height": 230,
+    "bytes": 54762,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-gold-aligned.png",
+    "target": "images\\poetry\\extracted\\heart-two-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 5616,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-gold.png",
+    "target": "images\\poetry\\extracted\\heart-two-gold.webp",
+    "width": 227,
+    "height": 231,
+    "bytes": 5620,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-ink-aligned.png",
+    "target": "images\\poetry\\extracted\\heart-two-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 22982,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-ink.png",
+    "target": "images\\poetry\\extracted\\heart-two-ink.webp",
+    "width": 227,
+    "height": 231,
+    "bytes": 65050,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\heart-two-vessel.png",
+    "target": "images\\poetry\\extracted\\heart-two-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 93452,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\mask-review.jpg",
+    "target": "images\\poetry\\extracted\\mask-review.webp",
+    "width": 1500,
+    "height": 750,
+    "bytes": 678318,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-detail.jpg",
+    "target": "images\\poetry\\extracted\\museum-detail.webp",
+    "width": 525,
+    "height": 600,
+    "bytes": 305354,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-gold-aligned.png",
+    "target": "images\\poetry\\extracted\\museum-gold-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 78838,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-gold.png",
+    "target": "images\\poetry\\extracted\\museum-gold.webp",
+    "width": 527,
+    "height": 601,
+    "bytes": 30700,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-ink-aligned.png",
+    "target": "images\\poetry\\extracted\\museum-ink-aligned.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 109402,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-ink.png",
+    "target": "images\\poetry\\extracted\\museum-ink.webp",
+    "width": 527,
+    "height": 601,
+    "bytes": 344142,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\extracted\\museum-vessel.png",
+    "target": "images\\poetry\\extracted\\museum-vessel.webp",
+    "width": 600,
+    "height": 760,
+    "bytes": 264674,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\poetry-display-clean.png",
+    "target": "images\\poetry\\poetry-display-clean.webp",
+    "width": 2172,
+    "height": 724,
+    "bytes": 1176006,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\poetry-display.png",
+    "target": "images\\poetry\\poetry-display.webp",
+    "width": 2172,
+    "height": 724,
+    "bytes": 1215744,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\refined\\bowl.png",
+    "target": "images\\poetry\\refined\\bowl.webp",
+    "width": 1151,
+    "height": 1366,
+    "bytes": 640036,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\refined\\broken.png",
+    "target": "images\\poetry\\refined\\broken.webp",
+    "width": 1174,
+    "height": 1340,
+    "bytes": 631774,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\refined\\heart-one.png",
+    "target": "images\\poetry\\refined\\heart-one.webp",
+    "width": 1320,
+    "height": 1191,
+    "bytes": 931118,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\refined\\heart-two.png",
+    "target": "images\\poetry\\refined\\heart-two.webp",
+    "width": 1243,
+    "height": 1265,
+    "bytes": 368470,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\poetry\\refined\\museum.png",
+    "target": "images\\poetry\\refined\\museum.webp",
+    "width": 1174,
+    "height": 1340,
+    "bytes": 646858,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-01.png",
+    "target": "images\\vessels\\clean\\vessel-01.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1325222,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-02.png",
+    "target": "images\\vessels\\clean\\vessel-02.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1382262,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-03.png",
+    "target": "images\\vessels\\clean\\vessel-03.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1370594,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-04.png",
+    "target": "images\\vessels\\clean\\vessel-04.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1232824,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-05.png",
+    "target": "images\\vessels\\clean\\vessel-05.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1126110,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-06.png",
+    "target": "images\\vessels\\clean\\vessel-06.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1082374,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-07.png",
+    "target": "images\\vessels\\clean\\vessel-07.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1327068,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-08.png",
+    "target": "images\\vessels\\clean\\vessel-08.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1280272,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\clean\\vessel-09.png",
+    "target": "images\\vessels\\clean\\vessel-09.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1015120,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-01.png",
+    "target": "images\\vessels\\patterns\\vessel-01.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 801476,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-02.png",
+    "target": "images\\vessels\\patterns\\vessel-02.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1099878,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-03.png",
+    "target": "images\\vessels\\patterns\\vessel-03.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1163606,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-04.png",
+    "target": "images\\vessels\\patterns\\vessel-04.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 845144,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-05.png",
+    "target": "images\\vessels\\patterns\\vessel-05.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 709648,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-06.png",
+    "target": "images\\vessels\\patterns\\vessel-06.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 672704,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-07.png",
+    "target": "images\\vessels\\patterns\\vessel-07.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1071878,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-08.png",
+    "target": "images\\vessels\\patterns\\vessel-08.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 739904,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\patterns\\vessel-09.png",
+    "target": "images\\vessels\\patterns\\vessel-09.webp",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 546788,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-01.png",
+    "target": "images\\vessels\\refined\\vessel-01.webp",
+    "width": 517,
+    "height": 528,
+    "bytes": 302156,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-02.png",
+    "target": "images\\vessels\\refined\\vessel-02.webp",
+    "width": 522,
+    "height": 504,
+    "bytes": 335918,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-03.png",
+    "target": "images\\vessels\\refined\\vessel-03.webp",
+    "width": 821,
+    "height": 824,
+    "bytes": 761540,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-04.png",
+    "target": "images\\vessels\\refined\\vessel-04.webp",
+    "width": 765,
+    "height": 741,
+    "bytes": 538754,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-05.png",
+    "target": "images\\vessels\\refined\\vessel-05.webp",
+    "width": 676,
+    "height": 603,
+    "bytes": 434534,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-06.png",
+    "target": "images\\vessels\\refined\\vessel-06.webp",
+    "width": 680,
+    "height": 543,
+    "bytes": 382022,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-07.png",
+    "target": "images\\vessels\\refined\\vessel-07.webp",
+    "width": 481,
+    "height": 471,
+    "bytes": 276892,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-08.png",
+    "target": "images\\vessels\\refined\\vessel-08.webp",
+    "width": 445,
+    "height": 529,
+    "bytes": 236896,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\refined\\vessel-09.png",
+    "target": "images\\vessels\\refined\\vessel-09.webp",
+    "width": 649,
+    "height": 414,
+    "bytes": 256186,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-01.jpg",
+    "target": "images\\vessels\\vessel-01.webp",
+    "width": 847,
+    "height": 744,
+    "bytes": 443886,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-02.jpg",
+    "target": "images\\vessels\\vessel-02.webp",
+    "width": 911,
+    "height": 743,
+    "bytes": 505858,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-03.jpg",
+    "target": "images\\vessels\\vessel-03.webp",
+    "width": 1047,
+    "height": 1149,
+    "bytes": 1156180,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-04.jpg",
+    "target": "images\\vessels\\vessel-04.webp",
+    "width": 1044,
+    "height": 1212,
+    "bytes": 1162032,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-05.jpg",
+    "target": "images\\vessels\\vessel-05.webp",
+    "width": 1012,
+    "height": 1080,
+    "bytes": 491946,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-06.jpg",
+    "target": "images\\vessels\\vessel-06.webp",
+    "width": 954,
+    "height": 1223,
+    "bytes": 415772,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-07.jpg",
+    "target": "images\\vessels\\vessel-07.webp",
+    "width": 890,
+    "height": 744,
+    "bytes": 510110,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-08.jpg",
+    "target": "images\\vessels\\vessel-08.webp",
+    "width": 999,
+    "height": 741,
+    "bytes": 505874,
+    "pixelExact": true
+  },
+  {
+    "source": "images\\vessels\\vessel-09.jpg",
+    "target": "images\\vessels\\vessel-09.webp",
+    "width": 1080,
+    "height": 1440,
+    "bytes": 1180216,
+    "pixelExact": true
+  }
+]

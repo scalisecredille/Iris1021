@@ -4,6 +4,27 @@
   const dictionary = new Map();
   const add = (zh, en, ...aliases) => [zh, en, ...aliases].forEach(key => dictionary.set(key, [zh, en]));
 
+  // Additional galleries share the same Chinese-first renderer.
+  [
+    ['03 人形纹展厅','03 Figure Gallery'],['05 器形纹展厅','05 Vessel Gallery'],
+    ['人形纹','Figure Motifs'],['器形纹','Vessel Motifs'],['上一件','Previous item'],['下一件','Next item'],
+    ['发现器上人物','Discover the figure'],['纹样提取','Extracted Motif'],['原照对照','Original Photograph'],
+    ['褐斑贴花舞蹈人物壶','Ewer with Applied Dancer'],['模印贴舞乐纹执壶 · 侧面一','Music and Dance Ewer · Side One'],
+    ['模印贴舞乐纹执壶 · 正面','Music and Dance Ewer · Front'],['模印贴舞乐纹执壶 · 侧面二','Music and Dance Ewer · Side Two'],
+    ['青釉褐彩贴花人物纹壶','Celadon Ewer with Applied Figure'],['舞蹈人物纹壶 · 另一照片','Dancer Ewer · Another Photograph'],['贴花舞乐人物纹残壶','Damaged Ewer with Applied Musicians'],
+    ['放射线纹盘','Radiating Line Plate'],['四瓣旋纹盘','Four-petal Spiral Plate'],['褐绿彩曲线纹盘','Brown and Green Curved-line Plate'],['同心弧线纹盘','Concentric Arc Plate'],['卷叶纹盘','Leaf Scroll Plate'],['褐绿彩流线纹盘','Brown and Green Flowing-line Plate'],['七旋纹盘','Seven-spiral Plate'],['褐绿彩云纹盘','Brown and Green Cloud Plate'],['青釉褐绿彩云气纹瓷碗','Celadon Bowl with Brown and Green Clouds'],
+    ['横向探索器上的人物与舞乐。','Explore the figures, music and dance on ceramics.'],['横向探索盘碗器形与纹饰。','Explore the shapes and motifs of bowls and plates.'],
+    ['收藏保存在当前浏览器中；也可以下载透明 WebP 留存。','Saved in this browser. Download a transparent WebP to keep a copy.'],
+    ['保留原照供观察人物衣褶、釉面与残损，放大不会补绘原照细节。','Examine clothing, glaze and damage in the original photograph. Zooming does not reconstruct details.'],
+    ['七张照片包含同一器物的不同角度，并不代表七件独立文物。拖动、触控滑动或使用前后按钮浏览；方向键切换，Enter 提取。名称依据素材标注。','The seven photographs include different views of the same objects. Drag, swipe or use the buttons to browse; use arrow keys to navigate and Enter to extract. Names follow the supplied material.'],
+    ['拖动、触控滑动或使用前后按钮浏览；键盘方向键可切换器物。名称按照片特征标注，展示编号为本站索引。','Drag, swipe or use the buttons to browse. Arrow keys navigate the objects. Names describe the photographs; numbers are site references.'],
+    ['下载透明纹样 WebP ↓','Download transparent motif WebP ↓'],
+    ['提取器上纹样','Extract the Vessel Motif'],['选择上方器物，查看透明纹饰','Select an object above to view its transparent motif'],
+    ['从纹饰区域取色。釉面反光会影响提取，可对照原图。','Colours are sampled from the motif. Glaze reflections affect extraction; compare with the original.'],
+    ['AI-REFINED · 纹样设计版','AI-refined Motif Design'],
+    ['依据照片清理纹样，供设计使用；可切换原照对照。器物与人物纹样经 AI 辅助去背景，细节请以原照为准。','Motifs are cleaned from photographs for design use. AI assists background removal; consult the originals for authentic details.'],
+    ['依据照片清理纹样，供设计使用；可切换原照对照。器物展示图清理了背景与托架，局部遮挡处经补全。','Motifs are cleaned for design use. Backgrounds and supports were removed and obscured areas reconstructed; compare with the originals.']
+  ].forEach(pair=>add(...pair));
   // Global navigation and main exhibition.
   add("跳至主要内容", "Skip to content");
   add("铜官窑", "Tongguan Kiln");
@@ -116,7 +137,7 @@
   add("放大原始照片，不以 AI 补绘细节。放大后可滚动观察。", "Zoom into the original photograph without AI generated detail. Scroll to inspect it.");
   add("收藏保存在当前浏览器中；也可以下载透明 WebP 留存。", "Your collection is saved in this browser. You can also download a transparent WebP.");
   add("档案尚空。探索一件器物，提取并收藏它的纹饰。", "Your archive is empty. Explore a vessel, extract a motif and save it.");
-  add("下载修饰版透明 PNG ↓", "Download Refined Transparent PNG ↓");
+  add("下载修饰版透明 WebP ↓", "Download Refined Transparent WebP ↓");
   add("已存入本机纹样档案，可从顶部“收藏”查看。", "Saved to your local pattern archive. Open Collection in the top navigation.");
   add("已加入本次浏览的收藏；浏览器禁止持久保存，请下载 WebP 留存。", "Saved for this visit. Download the WebP to keep a copy.");
   add("已取消此纹样的收藏。", "This pattern has been removed from your collection.");
@@ -194,6 +215,11 @@
   for (const [key, [zh, en]] of Object.entries(galleryNames)) {
     setPair(document.querySelector(`.hero__gallery--${key} a > span`), zh, en);
   }
+  document.querySelectorAll('.pattern-provenance').forEach(element => {
+    const note=element.querySelector('span');
+    const title=element.firstChild;
+    if(title && title.nodeType===Node.TEXT_NODE && title.textContent.includes('AI-REFINED')) title.replaceWith(makePair('AI 修饰设计版','AI-refined Design'));
+  });
   document.querySelectorAll(".extraction__guide").forEach(guide => {
     const category = guide.querySelector(".hall-eyebrow");
     const heading = guide.querySelector("h3");
@@ -212,6 +238,8 @@
     const exact = dictionary.get(value);
     if (exact) return exact;
     let m;
+    if ((m = value.match(/^(\d+)–(\d+) \/ 共 (\d+) [件项]$/))) return [value, `${m[1]}–${m[2]} / ${m[3]} items`];
+    if (value.startsWith('照片来源：')) return [value, 'Photo credit: ' + value.slice(5)];
     if ((m = value.match(/^已发现 (\d+) \/ 3 件器物$/))) return [value, `${m[1]} of 3 artefacts found`];
     if (value.includes("3 / 3 件器物已发现")) return [value, "All 3 artefacts found · Treasure archive complete"];
     if ((m = value.match(/^船体缩放 (\d+)%；/))) return [value, `Ship zoom ${m[1]}%. Drag or move your palm to keep exploring.`];
