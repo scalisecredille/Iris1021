@@ -7,11 +7,12 @@
 <link rel="stylesheet" href="poetry-interactive.css">
 <link rel="stylesheet" href="gallery-switch.css">
 <script src="cloudinary-images.js" defer></script>
-  <script src="poetry-interactive.js?v=20260928-refined-final" defer></script>
+  <script src="gallery-sound.js?v=20261202" defer></script>
+<script src="poetry-interactive.js?v=20261202-sound-scroll" defer></script>
 <link rel="preconnect" href="https://res.cloudinary.com">
 <link rel="stylesheet" href="brightness.css">
 <link rel="stylesheet" href="responsive.css?v=20260928-refined-final">
-<link rel="stylesheet" href="bilingual.css"><script src="bilingual.js" defer></script><link rel="stylesheet" href="gallery-unified.css"></head>
+<link rel="stylesheet" href="bilingual.css"><script src="bilingual.js" defer></script><link rel="stylesheet" href="gallery-unified.css?v=20261202-sound-scroll"></head>
 <body class="poetry-body"><main>
     <!-- 诗词纹数字展厅：Flex 主布局，独立 WebP 题字层与原生 JavaScript 交互 -->
     <section class="poetry-hall" id="poetic-inscriptions" data-photos="images/poetry/" data-refined="images/poetry/refined/" data-collection="tongguan-poetry-collection" lang="zh-CN" aria-labelledby="inscription-title">
@@ -46,8 +47,8 @@
             <button class="artifact" type="button" data-artifact="broken" aria-label="探索并提取残口诗文壶的题字" aria-pressed="false">
                 <span class="artifact__number">01 / PT-001</span>
                 <span class="artifact__stage">
-                    <img class="artifact__body" src="https://res.cloudinary.com/mwzwfisz/image/upload/broken-vessel.webp" alt="残口诗文壶，原照片去背景">
-                    <img class="artifact__lit" src="https://res.cloudinary.com/mwzwfisz/image/upload/broken-vessel.webp" alt="">
+                    <img class="artifact__body" src="images/poetry/clean/broken-v2.webp" alt="残口诗文壶，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/clean/broken-v2.webp" alt="">
                     <img class="artifact__inscription" src="https://res.cloudinary.com/mwzwfisz/image/upload/broken-gold-aligned.webp" alt="">
                     <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
                 </span>
@@ -66,8 +67,8 @@
             <button class="artifact artifact--featured" type="button" data-artifact="museum" aria-label="探索并提取馆藏诗文执壶的题字" aria-pressed="false">
                 <span class="artifact__number">03 / PT-003</span>
                 <span class="artifact__stage">
-                    <img class="artifact__body" src="https://res.cloudinary.com/mwzwfisz/image/upload/museum-vessel.webp" alt="馆藏诗文执壶，原照片去背景">
-                    <img class="artifact__lit" src="https://res.cloudinary.com/mwzwfisz/image/upload/museum-vessel.webp" alt="">
+                    <img class="artifact__body" src="images/poetry/clean/museum-v2.webp" alt="馆藏诗文执壶，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/clean/museum-v2.webp" alt="">
                     <img class="artifact__inscription" src="https://res.cloudinary.com/mwzwfisz/image/upload/museum-gold-aligned.webp" alt="">
                     <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
                 </span>
@@ -76,8 +77,8 @@
             <button class="artifact" type="button" data-artifact="heart-one" aria-label="探索并提取方寸心诗文壶 · 侧视的题字" aria-pressed="false">
                 <span class="artifact__number">04 / PT-004</span>
                 <span class="artifact__stage">
-                    <img class="artifact__body" src="https://res.cloudinary.com/mwzwfisz/image/upload/heart-one-vessel.webp" alt="方寸心诗文壶 · 侧视，原照片去背景">
-                    <img class="artifact__lit" src="https://res.cloudinary.com/mwzwfisz/image/upload/heart-one-vessel.webp" alt="">
+                    <img class="artifact__body" src="images/poetry/clean/heart-one-v2.webp" alt="方寸心诗文壶 · 侧视，原照片去背景">
+                    <img class="artifact__lit" src="images/poetry/clean/heart-one-v2.webp" alt="">
                     <img class="artifact__inscription" src="https://res.cloudinary.com/mwzwfisz/image/upload/heart-one-gold-aligned.webp" alt="">
                     <span class="artifact__hint">发现诗文纹<span>点击提取 ↗</span></span>
                 </span>
@@ -114,7 +115,7 @@
 
             <div class="extraction__object">
                 <span class="archive-code" data-selected-code>PT-003</span>
-                <img data-selected-vessel src="https://res.cloudinary.com/mwzwfisz/image/upload/museum-vessel.webp" alt="馆藏诗文执壶">
+                <img data-selected-vessel src="images/poetry/clean/museum-v2.webp" alt="馆藏诗文执壶">
                 <h4 data-selected-name>馆藏诗文执壶</h4>
                 <a class="hall-text-link" data-source-link href="https://res.cloudinary.com/mwzwfisz/image/upload/ewer-museum.webp">查看原始照片 ↗</a>
             </div>

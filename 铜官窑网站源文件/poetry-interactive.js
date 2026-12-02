@@ -92,6 +92,7 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
     }
 
     async function extract(item, button) {
+        window.tongguanChime?.(catalog.indexOf(item));
         const run = ++extractionRun;
         if (flyingInk) flyingInk.remove();
         hall.querySelectorAll('[data-artifact]').forEach(card => {
@@ -112,30 +113,6 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
         status.textContent = '正在从' + item.name + '中分离原始纹饰…';
         button.classList.add('is-extracting');
 
-        // 独立 WebP 纹饰层从原器位置移动到档案区；不是重新输入的文字。
-        if (!reducedMotion.matches) {
-            const from = button.querySelector('.artifact__stage').getBoundingClientRect();
-            const to = scan.getBoundingClientRect();
-            const flight = document.createElement('img');
-            flight.className = 'ink-flight';
-            flight.src = imagePath(vesselDesign ? refinedPath + item.id + '.webp' : layerPath + item.id + '-gold-aligned.webp');
-            if (vesselDesign) flight.style.filter = 'brightness(0) saturate(100%) invert(78%) sepia(36%) saturate(558%) hue-rotate(354deg) brightness(98%)';
-            flight.alt = '';
-            flight.setAttribute('aria-hidden', 'true');
-            Object.assign(flight.style, { left: from.left + 'px', top: from.top + 'px', width: from.width + 'px', height: from.height + 'px' });
-            document.body.append(flight);
-            flyingInk = flight;
-            const dx = to.left + to.width / 2 - from.left - from.width / 2;
-            const dy = to.top + to.height / 2 - from.top - from.height / 2;
-            const animation = flight.animate([
-                { transform: 'translate(0, 0) scale(1)', opacity: 0 },
-                { transform: 'translate(15px, -50px) scale(1.12)', opacity: 1, offset: .3 },
-                { transform: `translate(${dx}px, ${dy}px) scale(.85)`, opacity: .15 }
-            ], { duration: 1050, easing: 'cubic-bezier(.22,.65,.22,1)' });
-            await animation.finished.catch(() => {});
-            flight.remove();
-            if (flyingInk === flight) flyingInk = null;
-        }
         if (run !== extractionRun) return;
         button.classList.remove('is-extracting');
         pattern.hidden = false;
@@ -146,13 +123,32 @@ document.querySelectorAll('.poetry-hall').forEach(hall => {
         download.hidden = false;
         status.textContent = '已载入 ' + item.code + (vesselDesign ? '。可切换金色显纹或原照对照，收藏并下载透明纹样。' : '。修饰版可下载用于设计，也可切换原提取对照。');
         const panel = hall.querySelector('.extraction');
-        if (panel.getBoundingClientRect().top > innerHeight * .55) {
-            panel.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'start' });
-        }
+        panel.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'start' });
     }
+
+    const returnButton = document.createElement('button');
+    returnButton.type = 'button';
+    returnButton.className = 'gallery-return';
+    returnButton.innerHTML = '<span>↑ 返回器物展柜</span><small>BACK TO POTTERY</small>';
+    hall.querySelector('.extraction__guide').prepend(returnButton);
+    returnButton.addEventListener('click', () => {
+        const card = [...hall.querySelectorAll('[data-artifact]')].find(card => card.dataset.artifact === selected.id);
+        card?.focus({ preventScroll: true });
+        hall.querySelector('.hall-explore').scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'start' });
+    });
 
     hall.querySelectorAll('[data-artifact]').forEach(button => {
         const item = catalog.find(entry => entry.id === button.dataset.artifact);
+        button.querySelector('.artifact__hint')?.remove();
+        if (!button.querySelector('.artifact__inscription')) {
+            const overlay = document.createElement('img');
+            overlay.className = 'artifact__inscription';
+            overlay.src = imagePath(vesselDesign ? refinedPath + item.id + '.webp' : layerPath + item.id + '-gold-aligned.webp');
+            overlay.alt = '';
+            overlay.setAttribute('aria-hidden', 'true');
+            button.querySelector('.artifact__stage').append(overlay);
+        }
+
         button.addEventListener('pointermove', event => {
             const stage = button.querySelector('.artifact__stage');
             const rect = stage.getBoundingClientRect();

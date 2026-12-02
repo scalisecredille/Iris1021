@@ -1,0 +1,1 @@
+Built-in image_gen background-extraction edits. Prompt: Remove exterior background patches and halos; preserve ceramic silhouette, original inscriptions, glaze, lighting and composition. Original photos retained for reference. AI edited display copies; not pixel-identical archival reproductions.
