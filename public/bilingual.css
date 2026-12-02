@@ -1,0 +1,127 @@
+/* The Chinese line carries the hierarchy; the English line acts as a quiet caption. */
+body { font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+.bi-pair { display: inline-flex; flex-direction: column; align-items: flex-start; max-width: 100%; line-height: 1.25; vertical-align: middle; white-space: normal; }
+.bi-zh { display: block; font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif; font-weight: inherit; letter-spacing: .035em; overflow-wrap: anywhere; }
+.bi-en { display: block; margin-top: .2em; font-family: Georgia, "Times New Roman", serif; font-size: max(9px, .68em); font-weight: 400; letter-spacing: .055em; line-height: 1.3; opacity: .82; overflow-wrap: anywhere; }
+.bi-host { line-height: 1.35; }
+
+/* Main navigation and the photographic opening. */
+.header__inner { min-height: 84px; }
+.brand .bi-zh { font-size: 1.06em; }
+.brand .bi-en { font-size: .65em; }
+.header__links a { display: inline-flex; align-items: center; min-height: 49px; }
+.header__links .bi-en { font-size: .59em; letter-spacing: .025em; }
+.button--login { min-height: 42px; padding: 5px 13px; font-family: inherit; font-size: 13px; }
+.button--login .bi-en { font-size: .7em; }
+.header__menu .bi-en { font-size: .7em; }
+.hero__title { max-width: 63%; text-shadow: 0 2px 18px #0008; }
+.hero__title .bi-zh { font-family: "Songti SC", "SimSun", serif; font-weight: 600; letter-spacing: .08em; }
+.hero__title .bi-en { margin-top: .28em; font-size: .39em; letter-spacing: .045em; }
+.hero__gallery a > span { display: block; }
+.hero__gallery .bi-zh { font-family: "Songti SC", "SimSun", serif; font-weight: 600; line-height: 1.16; }
+.hero__gallery .bi-en { margin-top: .28em; font-size: .48em; line-height: 1.2; letter-spacing: 0; }
+.hero__gallery i { font-size: .68em; margin-top: .8em; }
+.hero__prompt .bi-pair, .patterns__heading .bi-pair { align-items: center; }
+.hero__prompt .bi-zh { font-size: 1em; }
+.hero__prompt .bi-en { font-size: .58em; }
+
+/* Main gallery and editorial cards. */
+.patterns__intro .bi-en, .patterns__closing .bi-en { font-size: .62em; }
+.patterns__heading h2 { line-height: 1.08; }
+.patterns__heading h2 .bi-zh { font-family: "Songti SC", "SimSun", serif; font-weight: 500; }
+.patterns__heading h2 .bi-en { font-size: .38em; }
+.patterns__heading p .bi-en { font-size: .62em; }
+.exhibitions__title .bi-en { font-size: .49em; }
+.exhibition h3 { display: flex; justify-content: center; align-items: flex-start; gap: 10px; }
+.exhibition h3 .bi-pair { align-items: center; }
+.exhibition h3 .bi-en { font-size: .55em; }
+.exhibition h3 > span:last-child:not(.bi-pair) { flex: none; }
+.footer__links a .bi-pair { align-items: center; }
+.footer__links .bi-en { font-size: .78em; }
+.dialog h2 .bi-en { font-size: .54em; }
+.dialog__description .bi-en, .search__results .bi-en { font-size: .78em; }
+.search label { display: block; }
+.search input { font-family: "Microsoft YaHei", sans-serif; }
+
+/* The two existing galleries already use paired Chinese and English in places. */
+.gallery-switch a .bi-pair { align-items: center; }
+.gallery-switch a .bi-en { font-size: .72em; }
+.poetry-hall .bi-en { color: #bba98c; }
+.hall-nav__links a, .hall-nav__links button { display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; line-height: 1.2; }
+.hall-nav__links span { margin-top: 4px; font-size: .72em; color: #a79475; }
+.hall-intro__copy .hall-eyebrow { font-size: 14px; }
+.hall-intro__english { font-size: .7em; }
+.hall-explore__instruction { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 8px; }
+.hall-explore__instruction > span:last-child { display: block; flex-basis: 100%; margin: 4px 0 0 20px; font: 11px/1.4 Georgia, serif; color: #a9977e; letter-spacing: .08em; }
+.artifact__hint .bi-pair { align-items: center; }
+.artifact__hint .bi-en { font-size: .66em; }
+.artifact__plinth small { display: none; }
+.artifact__plinth .bi-pair { align-items: center; }
+.artifact__plinth .bi-en { font-size: .7em; }
+.extraction__guide h3 .bi-en { font-size: .43em; }
+.extraction__steps .bi-en { font-size: .72em; }
+.extraction__status .bi-en { font-size: .77em; }
+.extraction__object h4 .bi-pair { align-items: center; }
+.extraction__object h4 .bi-en { font-size: .65em; }
+.pattern-controls .bi-en { font-size: .72em; }
+.pattern-scan__empty .bi-en { font-size: .68em; }
+.pattern-provenance > .bi-pair { align-items: center; }
+.pattern-provenance .bi-en { font-size: .95em; }
+.archive-action small { display: none; }
+.archive-action .bi-pair { align-items: center; }
+.archive-action .bi-en { font-size: .7em; }
+.detail-labels .bi-en { font-size: .72em; }
+.hall-footer .bi-en { font-size: .72em; }
+.hall-dialog__header > div { display: flex; flex-direction: column; }
+.hall-dialog__header h3 { order: 0; }
+.hall-dialog__header .hall-eyebrow { order: 1; margin-top: 5px; }
+.hall-dialog .bi-en { font-size: .78em; }
+
+/* Ship interaction keeps the same two-line language hierarchy. */
+.blackstone__intro h2 .bi-en { font-size: .36em; letter-spacing: .04em; }
+.blackstone__intro > p .bi-pair { align-items: center; }
+.blackstone__intro > p .bi-en { font-size: .7em; }
+.blackstone__controls .bi-pair { align-items: center; }
+.blackstone__controls .bi-en { font-size: .65em; }
+.blackstone__status .bi-en { font-size: .72em; }
+.blackstone__legend .bi-en { font-size: .72em; }
+.blackstone__legend-item { display: flex; align-items: flex-start; gap: 8px; }
+.blackstone__legend-item b { color: #d9a95e; font-weight: 800; }
+.blackstone__progress .bi-pair { align-items: center; }
+.blackstone__progress .bi-en { font-size: .7em; }
+.blackstone__note .bi-en { font-size: .9em; }
+.blackstone__camera .bi-pair { align-items: center; }
+.blackstone-modal__copy h2 .bi-en { font-size: .38em; }
+.blackstone-modal__copy p .bi-en { font-size: .75em; }
+.blackstone-modal__copy .button .bi-pair, .blackstone-modal__toggle .bi-pair { align-items: center; }
+.blackstone-modal__copy .button .bi-en, .blackstone-modal__toggle .bi-en { font-size: .7em; }
+.gallery-switch a[aria-current="location"] .bi-en { color: #5b4229; opacity: 1; }
+.hall-source-note .bi-en, .extraction__status .bi-en { font-size: 10px; }
+.blackstone__note .bi-en { font-size: 12px; }
+
+@media (min-width: 1000px) {
+  .header__inner { height: clamp(74px, 5vw, 96px); }
+  .header__links { gap: clamp(8px, 1.15vw, 20px); font-size: clamp(11px, .82vw, 16px); }
+  .brand { font-size: clamp(13px, .97vw, 19px); }
+}
+@media (max-width: 999px) {
+  .header__links { gap: 10px; }
+  .header__links a { min-height: 44px; padding: 7px 0; }
+}
+@media (max-width: 767px) {
+  .hero__title { max-width: 84%; }
+  .hero__title .bi-en { font-size: .42em; }
+  .hero__gallery a { grid-template-columns: 1.7em minmax(0, 1fr); gap: .45em; }
+  .hero__gallery a > span { display: block !important; grid-column: 2; grid-row: 1; min-width: 0; }
+  .hero__gallery a::after { content: none !important; }
+  .hero__gallery i { grid-column: 1; grid-row: 1; margin: 0; font-size: .86em; }
+  .hero__gallery .bi-en { font-size: .68em; letter-spacing: 0; }
+  .hero__prompt .bi-en { font-size: .72em; }
+  .patterns__intro .bi-en, .patterns__closing .bi-en { font-size: .74em; }
+  .patterns__heading h2 .bi-en { font-size: .42em; }
+  .exhibition h3 .bi-en { font-size: .66em; }
+  .hall-nav__links a, .hall-nav__links button { min-height: 44px; align-items: center; }
+  .artifact__plinth .bi-en { font-size: .78em; }
+  .blackstone__legend { gap: 12px 20px; }
+  .blackstone__legend .bi-en { font-size: .8em; }
+}

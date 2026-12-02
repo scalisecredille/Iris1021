@@ -1,0 +1,51 @@
+.blackstone{position:relative;isolation:isolate;overflow:hidden;padding:clamp(3.5rem,7vw,7rem) max(24px,calc((100vw - 1440px)/2));color:#f2e8d5;background:radial-gradient(ellipse at 55% 66%,#274d5b 0,#102f40 38%,#0b1620 82%);font-family:system-ui,"Microsoft YaHei",sans-serif}
+.blackstone *{box-sizing:border-box}
+.blackstone__intro{position:relative;z-index:2;max-width:920px;margin:0 auto 30px;text-align:center}
+.blackstone__eyebrow{margin:0 0 12px;color:#d9a95e;font-size:14px;letter-spacing:.22em;font-weight:700}
+.blackstone__intro h2{margin:0;color:#f2e8d5;font-size:clamp(40px,6vw,78px);line-height:1.12;letter-spacing:.08em}
+.blackstone__intro>p:not(.blackstone__eyebrow){margin:18px auto;line-height:1.7;color:#e0d5c0;font-size:clamp(16px,2vw,21px)}
+.blackstone__controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.blackstone__controls .button{border:1px solid #d9a95e;background:#d9a95e;color:#14212a;min-height:46px;padding:9px 21px;border-radius:24px;cursor:pointer;font-weight:700}
+.blackstone__controls .button--ghost{background:transparent;color:#f2e8d5;min-width:48px;padding:7px}
+.blackstone__controls .button:hover,.blackstone__controls .button:focus-visible{box-shadow:0 0 0 3px #d9a95e66}
+.blackstone__status{min-height:1.7em}
+.blackstone__viewport{position:relative;z-index:1;height:clamp(380px,47vw,650px);overflow:hidden;border:1px solid #cda76844;border-radius:24px;background:linear-gradient(180deg,#0b1620 0%,#173347 56%,#235467 70%,#112e3e 100%);touch-action:none;cursor:grab;user-select:none}
+.blackstone__viewport:active{cursor:grabbing}
+.blackstone__viewport:after{content:"";position:absolute;inset:auto 0 0;height:28%;pointer-events:none;background:repeating-linear-gradient(172deg,transparent 0 23px,#d9a95e10 25px 27px,transparent 30px 52px)}
+.blackstone__world{position:absolute;left:0;top:0;width:clamp(1050px,112vw,1580px);height:auto;aspect-ratio:3/2;transform-origin:0 0;will-change:transform}
+.blackstone__ship{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none;filter:drop-shadow(0 22px 28px #0008)}
+.treasure{position:absolute;z-index:2;display:grid;place-items:center;width:52px;height:52px;border:2px solid #f9e8bb;border-radius:50%;background:#6d421dcc;color:#fff5da;font-size:24px;box-shadow:0 0 0 9px #d9a95e44,0 0 30px 10px #e9b15caa;cursor:pointer;animation:treasurePulse 2s ease-in-out infinite;transform:translate(-50%,-50%)}
+.treasure:hover,.treasure:focus-visible{background:#d9a95e;color:#17212b;outline:2px solid #fff;outline-offset:5px}
+.treasure[data-found="true"]{background:#257e76;box-shadow:0 0 0 7px #56b7b244;animation:none}
+@keyframes treasurePulse{50%{box-shadow:0 0 0 16px #d9a95e11,0 0 48px 18px #e9b15c88}}
+.ship-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.ship-particles i{position:absolute;width:6px;height:6px;border-radius:50%;background:#f5d893;animation:particle .8s ease-out forwards}
+@keyframes particle{to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.25)}}
+.blackstone__legend{display:flex;gap:clamp(8px,2.4vw,32px);justify-content:center;flex-wrap:wrap;margin:24px auto 0;font-size:15px;color:#e3d8c3}
+.blackstone__legend span{color:#d9a95e;font-weight:800}
+.blackstone__progress{text-align:center;color:#f3d6a1;font-size:19px;font-weight:700;letter-spacing:.06em}
+.blackstone__note{max-width:1000px;margin:20px auto 0;text-align:center;font-size:13px;color:#a9b6b9;line-height:1.6}
+.blackstone__camera{position:absolute;z-index:5;right:28px;top:28px;width:150px;border:1px solid #d9a95e88;border-radius:12px;overflow:hidden;background:#0b1620;box-shadow:0 8px 25px #0008}
+.blackstone__camera video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transform:scaleX(-1)}
+.blackstone__camera span{display:block;padding:5px 8px;text-align:center;font-size:11px}
+.blackstone__cursor{position:fixed;z-index:100;width:28px;height:28px;border:3px solid #f7d591;border-radius:50%;background:#d9a95e44;box-shadow:0 0 0 12px #d9a95e22;pointer-events:none;transform:translate(-50%,-50%)}
+.blackstone-modal{position:fixed;inset:0;width:min(1180px,calc(100vw - 32px));max-height:min(850px,calc(100vh - 32px));padding:clamp(24px,4vw,50px);border:1px solid #d9a95e77;border-radius:22px;background:#101e28;color:#f2e8d5;box-shadow:0 24px 100px #000b;font-family:system-ui,"Microsoft YaHei",sans-serif}
+.blackstone-modal::backdrop{background:#030b13d9;backdrop-filter:blur(7px)}
+.blackstone-modal[open]{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(300px,1.2fr);gap:24px;align-items:center}
+.blackstone-modal__close{position:absolute;right:18px;top:12px;border:0;background:none;color:#f2e8d5;font-size:40px;cursor:pointer}
+.blackstone-modal__copy h2{font-size:clamp(32px,4vw,56px);margin:10px 0 20px}
+.blackstone-modal__copy>p{font-size:17px;line-height:1.75;color:#ddd0bb}
+.blackstone-modal__hint{font-size:14px!important;color:#aebfc2!important}
+.blackstone-modal__copy .button{margin-top:20px;padding:12px 24px;border:0;border-radius:25px;background:#d9a95e;color:#14212a;font-weight:700;cursor:pointer}
+.blackstone-modal__stage{position:relative;display:grid;place-items:center;min-height:480px;border-radius:18px;background:radial-gradient(circle,#3a4d4e,#162a35 58%,#0c1b26);overflow:hidden;touch-action:none;cursor:grab;perspective:900px}
+.blackstone-modal__stage:active{cursor:grabbing}
+.blackstone-modal__vessel{height:min(390px,60vh);max-width:90%;transform-style:preserve-3d;transition:transform .08s linear;filter:drop-shadow(0 25px 16px #0009)}
+.blackstone-modal__vessel img{display:block;width:100%;height:100%;object-fit:contain}
+.blackstone-modal__canvas{display:none;width:100%;height:100%;min-height:480px;touch-action:none}
+.blackstone-modal__stage.is-3d .blackstone-modal__canvas{display:block}
+.blackstone-modal__stage.is-3d .blackstone-modal__vessel{display:none}
+.blackstone-modal__toggle{display:none;position:absolute;bottom:16px;left:18px;z-index:2;padding:8px 14px;border:1px solid #d9a95e99;border-radius:20px;background:#11232bcc;color:#f2e8d5;cursor:pointer}
+.blackstone-modal__stage.has-3d .blackstone-modal__toggle{display:block}
+.blackstone-modal__angle{position:absolute;bottom:16px;right:20px;font-size:14px;color:#d9a95e}
+@media(max-width:700px){.blackstone{padding:70px 16px}.blackstone__intro{margin-bottom:18px}.blackstone__viewport{height:470px;border-radius:16px}.blackstone__world{width:1050px}.blackstone__legend{justify-content:flex-start;font-size:12px;line-height:1.5}.treasure{width:45px;height:45px}.blackstone__camera{right:16px;top:16px;width:105px}.blackstone-modal[open]{grid-template-columns:1fr;overflow:auto}.blackstone-modal__stage{min-height:360px;order:-1}.blackstone-modal__canvas{min-height:360px}.blackstone-modal__vessel{height:290px}}
+@media(prefers-reduced-motion:reduce){.treasure,.ship-particles i{animation:none}}

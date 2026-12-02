@@ -1,0 +1,68 @@
+/* Shared geometry across standalone and home-page galleries. */
+.poetry-hall { box-sizing:border-box; width:100%; max-width:1440px; margin-inline:auto; padding:28px clamp(18px,3vw,44px) 0; }
+.poetry-hall .hall-intro { min-height:320px; margin-block:36px; }
+.poetry-hall .hall-explore { margin-top:28px; }
+.poetry-hall .gallery-switch { min-height:90px; align-items:stretch; }
+.poetry-hall .gallery-switch a { display:flex; flex-direction:column; justify-content:center; text-align:center; }
+.poetry-hall .hall-artifacts { display:flex; flex-wrap:nowrap; gap:20px; overflow-x:auto; justify-content:flex-start; align-items:stretch; scroll-snap-type:x mandatory; padding:38px 0 20px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-artifacts .artifact { flex:0 0 calc((100% - 80px)/5); min-width:0; scroll-snap-align:start; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact .artifact__stage { height:280px; margin:4px 0 14px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__plinth { min-height:116px; padding:16px 8px; font-size:16px; line-height:1.5; }
+.poetry-hall .extraction { margin-top:52px; padding-block:36px; }
+.poetry-hall .bi-pair { display:inline-flex; flex-direction:column; gap:5px; max-width:100%; }
+.poetry-hall .bi-zh { display:block; order:0; }
+.poetry-hall .bi-en { display:block; order:1; font-size:14px; line-height:1.5; }
+.poetry-hall .hall-source-note { font-size:14px; line-height:1.8; }
+.poetry-hall .hall-footer { min-height:120px; gap:20px; }
+.hall-nav__links { flex-wrap:wrap; }
+.hall-dialog { max-width:min(960px,92vw); }
+@media(max-width:1050px){.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-artifacts .artifact{flex-basis:calc((100% - 40px)/3)}.poetry-hall .hall-intro{min-height:280px}}
+@media(max-width:650px){.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-artifacts .artifact{flex-basis:76%}.poetry-hall .hall-intro{min-height:0;margin-block:28px}.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact .artifact__stage{height:260px}.poetry-hall .gallery-switch{gap:8px}.poetry-hall .gallery-switch a{flex:1 1 42%;padding:12px 8px}}
+
+/* The display occupies one comfortable viewport; archives continue below it. */
+.poetry-hall .hall-nav { flex-wrap:wrap; }
+.poetry-hall .gallery-sound { display:flex; align-items:center; gap:14px; margin-left:auto; }
+.poetry-hall .gallery-sound button,
+.poetry-hall .gallery-return { display:flex; flex-direction:column; align-items:center; gap:4px; min-height:44px; padding:8px 12px; border:1px solid #a68a5555; border-radius:4px; color:#ddc598; background:#b7985510; }
+.poetry-hall .gallery-sound small,
+.poetry-hall .gallery-return small { display:block; font:10px/1.4 Georgia,serif; letter-spacing:1px; color:#b6a98c; }
+.poetry-hall .gallery-sound label { display:flex; align-items:center; gap:8px; font-size:12px; }
+.poetry-hall .gallery-sound input { width:72px; min-height:32px; accent-color:#c5a56b; cursor:pointer; }
+.poetry-hall .gallery-return { grid-column:1 / -1; justify-self:start; width:fit-content; margin-bottom:14px; font-size:13px; }
+.poetry-hall .extraction { scroll-margin-top:20px; }
+.poetry-hall .gallery-return:hover,
+.poetry-hall .gallery-sound button:hover { border-color:#c5a56b; background:#b7985528; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) { padding-top:16px; scroll-margin-top:16px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .gallery-switch { min-height:0; margin-block:0 12px; gap:10px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .gallery-switch a { padding:10px 16px; font-size:14px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-nav { min-height:0; padding-block:10px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro { min-height:0; margin-block:18px; gap:24px; align-items:center; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro__copy h2 { font-size:clamp(28px,3vw,42px); line-height:1.2; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro__number span { height:48px; margin:8px auto; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro__description { margin-top:8px !important; line-height:1.55; font-size:14px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro__english { margin-top:5px !important; font-size:12px; line-height:1.4; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-motto small { margin-top:8px; padding-top:8px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-explore { margin-top:10px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-explore__instruction { font-size:12px; line-height:1.5; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .vessel-browse { margin-block:8px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-artifacts { padding:22px 2px 14px; gap:20px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact .artifact__stage { height:clamp(150px,calc(100svh - 490px),330px); margin:6px 0 10px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__plinth { min-height:76px; padding:10px 8px; font-size:14px; line-height:1.45; border-top-width:2px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__plinth small { font-size:11px; line-height:1.4; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__number { opacity:.7; font-size:10px; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__hint { display:none !important; }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact__inscription { pointer-events:none; filter:brightness(0) saturate(100%) invert(78%) sepia(36%) saturate(558%) hue-rotate(354deg) brightness(98%) drop-shadow(0 0 6px #e6b96088); }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact.is-selected .artifact__inscription { opacity:1; animation:pottery-gold-float 3.4s ease-in-out infinite; }
+@keyframes pottery-gold-float { 0%,100% { transform:translateY(-8px) scale(1.02); } 50% { transform:translateY(-19px) scale(1.045); } }
+.poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .extraction { margin-top:28px; padding-block:24px; }
+@media(max-width:650px) {
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-intro { gap:12px; margin-block:16px; }
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-motto { display:none; }
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-artifacts .artifact { flex-basis:76%; }
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact .artifact__stage { height:clamp(180px,32svh,290px); }
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .gallery-switch a { padding:8px; font-size:12px; }
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .hall-nav__links { gap:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .poetry-hall:is(#poetic-inscriptions, #flower-bird, #figure-gallery, #vessel-gallery) .artifact.is-selected .artifact__inscription { animation:none; transform:translateY(-8px); }
+}
